@@ -5859,6 +5859,54 @@
     "AbEvents-walpu5.json"
    ],
    "note": "Batch160: QA improve 10 AbEvents; 184 chuoi sua; 0 ERROR"
+  },
+  {
+   "ts": "2026-11-24T23:11:54.676Z",
+   "action": "start",
+   "files": [
+    "AbEvents-walpu6.json",
+    "AbEvents-walpu8.json",
+    "AbEventsResultLog_Refraction2.json",
+    "AbEventsResultLog_Refraction3.json",
+    "AbEventsResultLog_Refraction4.json",
+    "AbEventsResultLog_Refraction5.json",
+    "AbEventsResultLog_Refraction6.json",
+    "AbEventsResultLog_walpu4.json",
+    "AbEventsResultLog-a1c5p1.json",
+    "AbEventsResultLog-a1c5p2.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-11-24T23:33:03.062Z",
+   "action": "skip",
+   "files": [
+    "AbEventsResultLog-a1c5p1.json"
+   ],
+   "note": "File rong {} giong EN/KR; khong co dataList/chuoi de QA; khong sua cau truc"
+  },
+  {
+   "ts": "2026-11-24T23:33:03.142Z",
+   "action": "skip",
+   "files": [
+    "AbEventsResultLog-a1c5p2.json"
+   ],
+   "note": "File rong {} giong EN/KR; khong co dataList/chuoi de QA; khong sua cau truc"
+  },
+  {
+   "ts": "2026-11-25T00:33:57.042Z",
+   "action": "done",
+   "files": [
+    "AbEvents-walpu6.json",
+    "AbEvents-walpu8.json",
+    "AbEventsResultLog_Refraction2.json",
+    "AbEventsResultLog_Refraction3.json",
+    "AbEventsResultLog_Refraction4.json",
+    "AbEventsResultLog_Refraction5.json",
+    "AbEventsResultLog_Refraction6.json",
+    "AbEventsResultLog_walpu4.json"
+   ],
+   "note": "Batch161: QA improve 8 AbEvents/ResultLog + 2 skip rong; 121 chuoi sua; 0 ERROR"
   }
  ],
  "files": {
@@ -6385,16 +6433,42 @@
   "AbEvents-walpu6.json": {
    "group": "story",
    "size": 4259,
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-24T23:11:54.675Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-25T00:33:57.040Z",
+     "action": "done",
+     "note": "Batch161: QA improve 8 AbEvents/ResultLog + 2 skip rong; 121 chuoi sua; 0 ERROR"
+    }
+   ],
+   "finished": "2026-11-25T00:33:57.040Z",
+   "note": "Batch161: QA improve 8 AbEvents/ResultLog + 2 skip rong; 121 chuoi sua; 0 ERROR"
   },
   "AbEvents-walpu8.json": {
    "group": "story",
    "size": 9976,
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-24T23:11:54.675Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-25T00:33:57.040Z",
+     "action": "done",
+     "note": "Batch161: QA improve 8 AbEvents/ResultLog + 2 skip rong; 121 chuoi sua; 0 ERROR"
+    }
+   ],
+   "finished": "2026-11-25T00:33:57.040Z",
+   "note": "Batch161: QA improve 8 AbEvents/ResultLog + 2 skip rong; 121 chuoi sua; 0 ERROR"
   },
   "AbEvents.json": {
    "group": "story",
@@ -6419,16 +6493,42 @@
   "AbEventsResultLog-a1c5p1.json": {
    "group": "story",
    "size": 2,
-   "status": "pending",
+   "status": "skipped",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-24T23:11:54.675Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-24T23:33:03.060Z",
+     "action": "skip",
+     "note": "File rong {} giong EN/KR; khong co dataList/chuoi de QA; khong sua cau truc"
+    }
+   ],
+   "finished": "2026-11-24T23:33:03.060Z",
+   "note": "File rong {} giong EN/KR; khong co dataList/chuoi de QA; khong sua cau truc"
   },
   "AbEventsResultLog-a1c5p2.json": {
    "group": "story",
    "size": 2,
-   "status": "pending",
+   "status": "skipped",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-24T23:11:54.675Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-24T23:33:03.141Z",
+     "action": "skip",
+     "note": "File rong {} giong EN/KR; khong co dataList/chuoi de QA; khong sua cau truc"
+    }
+   ],
+   "finished": "2026-11-24T23:33:03.141Z",
+   "note": "File rong {} giong EN/KR; khong co dataList/chuoi de QA; khong sua cau truc"
   },
   "AbEventsResultLog-a1c5p3.json": {
    "group": "story",
@@ -6502,44 +6602,122 @@
   "AbEventsResultLog_Refraction2.json": {
    "group": "story",
    "size": 4762,
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-24T23:11:54.675Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-25T00:33:57.040Z",
+     "action": "done",
+     "note": "Batch161: QA improve 8 AbEvents/ResultLog + 2 skip rong; 121 chuoi sua; 0 ERROR"
+    }
+   ],
+   "finished": "2026-11-25T00:33:57.040Z",
+   "note": "Batch161: QA improve 8 AbEvents/ResultLog + 2 skip rong; 121 chuoi sua; 0 ERROR"
   },
   "AbEventsResultLog_Refraction3.json": {
    "group": "story",
    "size": 3542,
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-24T23:11:54.675Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-25T00:33:57.040Z",
+     "action": "done",
+     "note": "Batch161: QA improve 8 AbEvents/ResultLog + 2 skip rong; 121 chuoi sua; 0 ERROR"
+    }
+   ],
+   "finished": "2026-11-25T00:33:57.040Z",
+   "note": "Batch161: QA improve 8 AbEvents/ResultLog + 2 skip rong; 121 chuoi sua; 0 ERROR"
   },
   "AbEventsResultLog_Refraction4.json": {
    "group": "story",
    "size": 3388,
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-24T23:11:54.675Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-25T00:33:57.040Z",
+     "action": "done",
+     "note": "Batch161: QA improve 8 AbEvents/ResultLog + 2 skip rong; 121 chuoi sua; 0 ERROR"
+    }
+   ],
+   "finished": "2026-11-25T00:33:57.040Z",
+   "note": "Batch161: QA improve 8 AbEvents/ResultLog + 2 skip rong; 121 chuoi sua; 0 ERROR"
   },
   "AbEventsResultLog_Refraction5.json": {
    "group": "story",
    "size": 1878,
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-24T23:11:54.675Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-25T00:33:57.040Z",
+     "action": "done",
+     "note": "Batch161: QA improve 8 AbEvents/ResultLog + 2 skip rong; 121 chuoi sua; 0 ERROR"
+    }
+   ],
+   "finished": "2026-11-25T00:33:57.040Z",
+   "note": "Batch161: QA improve 8 AbEvents/ResultLog + 2 skip rong; 121 chuoi sua; 0 ERROR"
   },
   "AbEventsResultLog_Refraction6.json": {
    "group": "story",
    "size": 7154,
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-24T23:11:54.675Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-25T00:33:57.040Z",
+     "action": "done",
+     "note": "Batch161: QA improve 8 AbEvents/ResultLog + 2 skip rong; 121 chuoi sua; 0 ERROR"
+    }
+   ],
+   "finished": "2026-11-25T00:33:57.040Z",
+   "note": "Batch161: QA improve 8 AbEvents/ResultLog + 2 skip rong; 121 chuoi sua; 0 ERROR"
   },
   "AbEventsResultLog_walpu4.json": {
    "group": "story",
    "size": 856,
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-24T23:11:54.675Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-25T00:33:57.040Z",
+     "action": "done",
+     "note": "Batch161: QA improve 8 AbEvents/ResultLog + 2 skip rong; 121 chuoi sua; 0 ERROR"
+    }
+   ],
+   "finished": "2026-11-25T00:33:57.040Z",
+   "note": "Batch161: QA improve 8 AbEvents/ResultLog + 2 skip rong; 121 chuoi sua; 0 ERROR"
   },
   "AbEvents_Mirror.json": {
    "group": "story",
@@ -44854,5 +45032,5 @@
    "note": "Batch96: dich moi 10 file update (Walpu10EventText, AbEvents/ActionEvents/BattleSpeechBubbleDlg/PanicInfo walpu10, UI_Mission_MD8, Announcer_Hokma, 3 voice Wedge); ~450 chuoi dich; 0 ERROR"
   }
  },
- "updated": "2026-11-24T23:09:31.468Z"
+ "updated": "2026-11-25T00:33:57.042Z"
 }
