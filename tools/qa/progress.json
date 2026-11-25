@@ -5975,6 +5975,47 @@
     "ActionEvents_night-clean-up-re.json"
    ],
    "note": "Batch163: QA improve 10 ActionEvents; 654 chuoi sua; 0 ERROR; 0 newline WARN; punctuation mismatches=0"
+  },
+  {
+   "ts": "2026-11-25T16:49:14.611Z",
+   "action": "start",
+   "files": [
+    "ActionEvents_night-clean-up.json",
+    "ActionEvents_Refraction2.json",
+    "ActionEvents_Refraction3.json",
+    "ActionEvents_Refraction4.json",
+    "ActionEvents_Refraction5.json",
+    "ActionEvents_Refraction6.json",
+    "ActionEvents_tkt.json",
+    "ActionEvents_twth.json",
+    "ActionEvents_Ycgd.json",
+    "ActionEvents-a1c5p1.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-11-25T17:24:26.367Z",
+   "action": "skip",
+   "files": [
+    "ActionEvents-a1c5p1.json"
+   ],
+   "note": "File rong {} giong EN/KR; khong co dataList/chuoi de QA; khong sua cau truc"
+  },
+  {
+   "ts": "2026-11-25T20:16:30.843Z",
+   "action": "done",
+   "files": [
+    "ActionEvents_night-clean-up.json",
+    "ActionEvents_Refraction2.json",
+    "ActionEvents_Refraction3.json",
+    "ActionEvents_Refraction4.json",
+    "ActionEvents_Refraction5.json",
+    "ActionEvents_Refraction6.json",
+    "ActionEvents_tkt.json",
+    "ActionEvents_twth.json",
+    "ActionEvents_Ycgd.json"
+   ],
+   "note": "Batch164: QA improve 9 ActionEvents + 1 skip rong; khoang 190 gia tri sua; 0 ERROR; punctuation mismatches=0"
   }
  ],
  "files": {
@@ -7801,9 +7842,22 @@
   "ActionEvents-a1c5p1.json": {
    "group": "story",
    "size": 2,
-   "status": "pending",
+   "status": "skipped",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-25T16:49:14.609Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-25T17:24:26.365Z",
+     "action": "skip",
+     "note": "File rong {} giong EN/KR; khong co dataList/chuoi de QA; khong sua cau truc"
+    }
+   ],
+   "finished": "2026-11-25T17:24:26.365Z",
+   "note": "File rong {} giong EN/KR; khong co dataList/chuoi de QA; khong sua cau truc"
   },
   "ActionEvents-a1c5p2.json": {
    "group": "story",
@@ -8033,44 +8087,122 @@
   "ActionEvents_Refraction2.json": {
    "group": "story",
    "size": 1908,
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-25T16:49:14.609Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-25T20:16:30.841Z",
+     "action": "done",
+     "note": "Batch164: QA improve 9 ActionEvents + 1 skip rong; khoang 190 gia tri sua; 0 ERROR; punctuation mismatches=0"
+    }
+   ],
+   "finished": "2026-11-25T20:16:30.841Z",
+   "note": "Batch164: QA improve 9 ActionEvents + 1 skip rong; khoang 190 gia tri sua; 0 ERROR; punctuation mismatches=0"
   },
   "ActionEvents_Refraction3.json": {
    "group": "story",
    "size": 2649,
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-25T16:49:14.609Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-25T20:16:30.841Z",
+     "action": "done",
+     "note": "Batch164: QA improve 9 ActionEvents + 1 skip rong; khoang 190 gia tri sua; 0 ERROR; punctuation mismatches=0"
+    }
+   ],
+   "finished": "2026-11-25T20:16:30.841Z",
+   "note": "Batch164: QA improve 9 ActionEvents + 1 skip rong; khoang 190 gia tri sua; 0 ERROR; punctuation mismatches=0"
   },
   "ActionEvents_Refraction4.json": {
    "group": "story",
    "size": 5288,
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-25T16:49:14.609Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-25T20:16:30.841Z",
+     "action": "done",
+     "note": "Batch164: QA improve 9 ActionEvents + 1 skip rong; khoang 190 gia tri sua; 0 ERROR; punctuation mismatches=0"
+    }
+   ],
+   "finished": "2026-11-25T20:16:30.841Z",
+   "note": "Batch164: QA improve 9 ActionEvents + 1 skip rong; khoang 190 gia tri sua; 0 ERROR; punctuation mismatches=0"
   },
   "ActionEvents_Refraction5.json": {
    "group": "story",
    "size": 4569,
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-25T16:49:14.609Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-25T20:16:30.841Z",
+     "action": "done",
+     "note": "Batch164: QA improve 9 ActionEvents + 1 skip rong; khoang 190 gia tri sua; 0 ERROR; punctuation mismatches=0"
+    }
+   ],
+   "finished": "2026-11-25T20:16:30.841Z",
+   "note": "Batch164: QA improve 9 ActionEvents + 1 skip rong; khoang 190 gia tri sua; 0 ERROR; punctuation mismatches=0"
   },
   "ActionEvents_Refraction6.json": {
    "group": "story",
    "size": 10835,
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-25T16:49:14.609Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-25T20:16:30.841Z",
+     "action": "done",
+     "note": "Batch164: QA improve 9 ActionEvents + 1 skip rong; khoang 190 gia tri sua; 0 ERROR; punctuation mismatches=0"
+    }
+   ],
+   "finished": "2026-11-25T20:16:30.841Z",
+   "note": "Batch164: QA improve 9 ActionEvents + 1 skip rong; khoang 190 gia tri sua; 0 ERROR; punctuation mismatches=0"
   },
   "ActionEvents_Ycgd.json": {
    "group": "story",
    "size": 22225,
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-25T16:49:14.609Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-25T20:16:30.841Z",
+     "action": "done",
+     "note": "Batch164: QA improve 9 ActionEvents + 1 skip rong; khoang 190 gia tri sua; 0 ERROR; punctuation mismatches=0"
+    }
+   ],
+   "finished": "2026-11-25T20:16:30.841Z",
+   "note": "Batch164: QA improve 9 ActionEvents + 1 skip rong; khoang 190 gia tri sua; 0 ERROR; punctuation mismatches=0"
   },
   "ActionEvents_a1c971.json": {
    "group": "story",
@@ -8215,23 +8347,62 @@
   "ActionEvents_night-clean-up.json": {
    "group": "story",
    "size": 5131,
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-25T16:49:14.609Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-25T20:16:30.841Z",
+     "action": "done",
+     "note": "Batch164: QA improve 9 ActionEvents + 1 skip rong; khoang 190 gia tri sua; 0 ERROR; punctuation mismatches=0"
+    }
+   ],
+   "finished": "2026-11-25T20:16:30.841Z",
+   "note": "Batch164: QA improve 9 ActionEvents + 1 skip rong; khoang 190 gia tri sua; 0 ERROR; punctuation mismatches=0"
   },
   "ActionEvents_tkt.json": {
    "group": "story",
    "size": 13135,
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-25T16:49:14.609Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-25T20:16:30.841Z",
+     "action": "done",
+     "note": "Batch164: QA improve 9 ActionEvents + 1 skip rong; khoang 190 gia tri sua; 0 ERROR; punctuation mismatches=0"
+    }
+   ],
+   "finished": "2026-11-25T20:16:30.841Z",
+   "note": "Batch164: QA improve 9 ActionEvents + 1 skip rong; khoang 190 gia tri sua; 0 ERROR; punctuation mismatches=0"
   },
   "ActionEvents_twth.json": {
    "group": "story",
    "size": 5332,
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-25T16:49:14.609Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-25T20:16:30.841Z",
+     "action": "done",
+     "note": "Batch164: QA improve 9 ActionEvents + 1 skip rong; khoang 190 gia tri sua; 0 ERROR; punctuation mismatches=0"
+    }
+   ],
+   "finished": "2026-11-25T20:16:30.841Z",
+   "note": "Batch164: QA improve 9 ActionEvents + 1 skip rong; khoang 190 gia tri sua; 0 ERROR; punctuation mismatches=0"
   },
   "Announcer-a1c10p1.json": {
    "group": "ui",
@@ -45360,5 +45531,5 @@
    "note": "Batch96: dich moi 10 file update (Walpu10EventText, AbEvents/ActionEvents/BattleSpeechBubbleDlg/PanicInfo walpu10, UI_Mission_MD8, Announcer_Hokma, 3 voice Wedge); ~450 chuoi dich; 0 ERROR"
   }
  },
- "updated": "2026-11-25T16:39:42.725Z"
+ "updated": "2026-11-25T20:16:30.843Z"
 }
