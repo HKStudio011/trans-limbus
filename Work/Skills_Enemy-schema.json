@@ -5,16 +5,16 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Cloudwalking",
-          "desc": "[WhenUse] If target has 6+ [Laceration], Coin Power +1",
+          "name": "Vân Hành",
+          "desc": "[WhenUse] Nếu mục tiêu có từ 6 [Laceration] trở lên, Sức mạnh Đồng xu +1",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] Gây +2 Số lượng [Laceration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [AttackDown]"
+                  "desc": "[OnSucceedAttack] Gây 2 [AttackDown]"
                 }
               ]
             },
@@ -24,10 +24,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration] (once per Skill)"
+                  "desc": "[OnSucceedAttack] Gây 2 [Laceration] (1 lần mỗi Kĩ năng)"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Reuse this Coin (once per Skill)"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Sử dụng lại Đồng xu này (1 lần mỗi Kĩ năng)"
                 }
               ]
             }
@@ -40,16 +40,16 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Gloomcloud",
-          "desc": "[WhenUse] If target has 6+ [Laceration], Coin Power +1",
+          "name": "Ám Vân",
+          "desc": "[WhenUse] Nếu mục tiêu có từ 6 [Laceration] trở lên, Sức mạnh Đồng xu +1",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                  "desc": "[OnSucceedAttack] Gây 3 [Laceration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Paralysis]"
+                  "desc": "[OnSucceedAttack] Gây 1 [Paralysis]"
                 }
               ]
             },
@@ -59,10 +59,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Gain +2 [Laceration] Count (once per Skill)"
+                  "desc": "[OnSucceedAttack] Nhận +2 Số lượng [Laceration] (1 lần mỗi Kĩ năng)"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Reuse this Coin (once per Skill)"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Sử dụng lại Đồng xu này (1 lần mỗi Kĩ năng)"
                 }
               ]
             }
@@ -75,20 +75,20 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Battō Shisei",
-          "desc": "[WhenUse] Heal 5 SP\n- At 50%- HP, heal 10 SP instead",
+          "name": "Tư thế Rút kiếm",
+          "desc": "[WhenUse] Hồi 5 Tinh thần\n- Khi HP từ 50% trở xuống, thay vào đó hồi 10 Tinh thần",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [SlashTakeDamageUp]"
+                  "desc": "[OnSucceedAttack] Gây 2 [SlashTakeDamageUp]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [DefenseDown]"
+                  "desc": "[OnSucceedAttack] Gây 2 [DefenseDown]"
                 }
               ]
             }
@@ -101,8 +101,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Kumogiri",
-          "desc": "Prioritize the target that has the highest [Laceration] Potency\n[WhenUse]\n- Gain +1 Atk Weight and Coin Power +1 for every 50 [SharpSensibility]\n- Deal +([SharpSensibility] Stack)% damage\n[WhenUse] Deal +([Laceration] Potency on the main target)% damage (max 50%)\n[DefeatDuel] Gain 3 [Paralysis], deal -75% damage, and damage dealt by this Skill cannot Stagger the target\n[EndSkillAll] Consume all [SharpSensibility]",
+          "name": "Vân Trảm",
+          "desc": "Ưu tiên mục tiêu có Cường độ [Laceration] cao nhất\n[WhenUse]\n- Nhận +1 Trọng lượng Tấn công và Sức mạnh Đồng xu +1 với mỗi 50 [SharpSensibility]\n- Gây +(Giá trị [SharpSensibility])% sát thương\n[WhenUse] Gây +(Cường độ [Laceration] của mục tiêu chính)% sát thương (tối đa 50%)\n[DefeatDuel] Nhận 3 [Paralysis], gây -75% sát thương và sát thương từ Kĩ năng này không thể khiến mục tiêu bị Choáng\n[EndSkillAll] Tiêu hao toàn bộ [SharpSensibility]",
           "coinlist": [
             {
               "coindescs": [
@@ -110,7 +110,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 3 [Laceration]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây 3 [Laceration]"
                 }
               ]
             },
@@ -120,7 +120,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 3 [Laceration]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây 3 [Laceration]"
                 }
               ]
             },
@@ -130,10 +130,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +3 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] Gây +3 Số lượng [Laceration]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] If target has 5+ [Laceration] Count, activate [Laceration] on target 2 times. Target loses 2 [Laceration] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Nếu mục tiêu có từ 5 Số lượng [Laceration] trở lên, kích hoạt [Laceration] trên mục tiêu 2 lần. Mục tiêu mất 2 Số lượng [Laceration]"
                 }
               ]
             }
@@ -146,8 +146,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Amegiri",
-          "desc": "[WhenUse] If target has 6+ [Laceration], Coin Power +1",
+          "name": "Vũ Trảm",
+          "desc": "[WhenUse] Nếu mục tiêu có từ 6 [Laceration] trở lên, Sức mạnh Đồng xu +1",
           "coinlist": [
             {
               "coindescs": [
@@ -155,10 +155,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây +2 Số lượng [Laceration]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 3 [AttackDown]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây 3 [AttackDown]"
                 }
               ]
             },
@@ -168,7 +168,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây 2 [Laceration]"
                 }
               ]
             },
@@ -178,10 +178,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                  "desc": "[OnSucceedAttack] Gây 3 [Laceration]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] If target has 10+ [Laceration] Count, activate [Laceration] on target once. Target loses 1 [Laceration] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Nếu mục tiêu có từ 10 Số lượng [Laceration] trở lên, kích hoạt [Laceration] trên mục tiêu 1 lần. Mục tiêu mất 1 Số lượng [Laceration]"
                 }
               ]
             }
@@ -194,8 +194,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Kurokumogiri",
-          "desc": "[WhenUse] If target has 6+ [Laceration], Coin Power +1",
+          "name": "Hắc Vân Trảm",
+          "desc": "[WhenUse] Nếu mục tiêu có từ 6 [Laceration] trở lên, Sức mạnh Đồng xu +1",
           "coinlist": [
             {
               "coindescs": [
@@ -203,10 +203,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 3 [Laceration]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây 3 [Laceration]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 2 [Paralysis]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây 2 [Paralysis]"
                 }
               ]
             },
@@ -216,7 +216,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây +2 Số lượng [Laceration]"
                 }
               ]
             },
@@ -226,10 +226,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] Gây +2 Số lượng [Laceration]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] If target has 10+ [Laceration] Count, activate [Laceration] on target once. Target loses 1 [Laceration] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Nếu mục tiêu có từ 10 Số lượng [Laceration] trở lên, kích hoạt [Laceration] trên mục tiêu 1 lần. Mục tiêu mất 1 Số lượng [Laceration]"
                 }
               ]
             }
@@ -242,9 +242,9 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Rend Space [Kurokumo]",
-          "desc": "Prioritize the target that has the highest [Laceration] Potency\n[WhenUse]\n- Gain +1 Atk Weight for every 25 [SharpSensibility]\n- Coin Power +1 for every 50 [SharpSensibility]\n- Deal +([SharpSensibility] Stack)% damage\n[WhenUse] Deal +([Laceration] Potency + [Laceration] Count on the main target)% damage (max 100%)\n[DefeatDuel] Gain 4 [Paralysis], deal -75% damage, and damage dealt by this Skill cannot Stagger the target\n[EndSkillAll] Consume all [SharpSensibility]",
-          "flavor": "A sword art devised by the Patriarch of Kurokumo Clan's Second Family. The stroke falls short of perfection, but for one brief instant, it cuts space itself all the same.",
+          "name": "Chém Không Gian [Hắc Vân]",
+          "desc": "Ưu tiên mục tiêu có Cường độ [Laceration] cao nhất\n[WhenUse]\n- Nhận +1 Trọng lượng Tấn công với mỗi 25 [SharpSensibility]\n- Sức mạnh Đồng xu +1 với mỗi 50 [SharpSensibility]\n- Gây +(Giá trị [SharpSensibility])% sát thương\n[WhenUse] Gây +(tổng Cường độ [Laceration] và Số lượng [Laceration] của mục tiêu chính)% sát thương (tối đa 100%)\n[DefeatDuel] Nhận 4 [Paralysis], gây -75% sát thương và sát thương từ Kĩ năng này không thể khiến mục tiêu bị Choáng\n[EndSkillAll] Tiêu hao toàn bộ [SharpSensibility]",
+          "flavor": "Một kiếm thuật do Tổ trưởng Tổ thứ Hai của Hội Hắc Vân sáng tạo. Nhát chém tuy chưa đạt đến mức hoàn hảo, nhưng trong một khoảnh khắc ngắn ngủi, nó vẫn cắt đứt cả không gian.",
           "coinlist": [
             {
               "coindescs": [
@@ -252,7 +252,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 2 [Laceration]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây 2 [Laceration]"
                 }
               ]
             },
@@ -262,7 +262,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây +2 Số lượng [Laceration]"
                 }
               ]
             },
@@ -272,7 +272,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration] and +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] Gây 2 [Laceration] và +2 Số lượng [Laceration]"
                 }
               ]
             },
@@ -282,7 +282,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] If target has 5+ [Laceration] Count, activate [Laceration] on target 2 times. Target loses 2 [Laceration] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Nếu mục tiêu có từ 5 Số lượng [Laceration] trở lên, kích hoạt [Laceration] trên mục tiêu 2 lần. Mục tiêu mất 2 Số lượng [Laceration]"
                 }
               ]
             }
@@ -295,20 +295,20 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Electromotive Pursuit",
-          "desc": "[WhenUse] Coin Power +1 for every [DogThunder] on self (max 3)\n[WhenUse] Deal +15% damage for every 5 ([Laceration] + [Burst]) on target (max 60%)\n[WhenUse] If target has 3+ [ElectricShock], convert all Coins on this Skill to [SuperCoin]s\n[DefeatDuel] Deal -50% damage and damage dealt by this Skill cannot Stagger the target",
+          "name": "Truy Kích Động Áp",
+          "desc": "[WhenUse] Sức mạnh Đồng xu +1 với mỗi [DogThunder] trên bản thân (tối đa 3)\n[WhenUse] Gây +15% sát thương với mỗi tổng 5 ([Laceration] + [Burst]) trên mục tiêu (tối đa 60%)\n[WhenUse] Nếu mục tiêu có từ 3 [ElectricShock] trở lên, chuyển toàn bộ Đồng xu của Kĩ năng này thành [SuperCoin]\n[DefeatDuel] Gây -50% sát thương và sát thương từ Kĩ năng này không thể khiến mục tiêu bị Choáng",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 5 [Burst] next turn"
+                  "desc": "[OnSucceedAttack] Gây 5 [Burst] vào lượt tiếp theo"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +4 [Burst] Count next turn"
+                  "desc": "[OnSucceedAttack] Gây +4 Số lượng [Burst] vào lượt tiếp theo"
                 }
               ]
             }
@@ -321,13 +321,13 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Lightning Rod",
-          "desc": "[WhenUse] Coin Power +1 for every [DogThunder] on self (max 3)\n[WhenUse] Deal +20% damage for every 5 ([Laceration] + [Burst]) on target (max 80%)\n[WhenUse] If target has 3+ [ElectricShock], convert all Coins on this Skill to [SuperCoin]s\n[DefeatDuel] Deal -50% damage and damage dealt by this Skill cannot Stagger the target",
+          "name": "Cột Thu Lôi",
+          "desc": "[WhenUse] Sức mạnh Đồng xu +1 với mỗi [DogThunder] trên bản thân (tối đa 3)\n[WhenUse] Gây +20% sát thương với mỗi tổng 5 ([Laceration] + [Burst]) trên mục tiêu (tối đa 80%)\n[WhenUse] Nếu mục tiêu có từ 3 [ElectricShock] trở lên, chuyển toàn bộ Đồng xu của Kĩ năng này thành [SuperCoin]\n[DefeatDuel] Gây -50% sát thương và sát thương từ Kĩ năng này không thể khiến mục tiêu bị Choáng",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 5 [Burst] and +2 [Burst] Count next turn"
+                  "desc": "[OnSucceedAttack] Gây 5 [Burst] và +2 Số lượng [Burst] vào lượt tiếp theo"
                 }
               ]
             },
@@ -347,8 +347,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Red Bolts",
-          "desc": "[WhenUse] Gain +1 Atk Weight for every 2 [ElectricPolePower] on self (max 5)\n[WhenUse] Final Power +1 and deal +10% damage for every [ElectricPolePower] on self (max 10, max 100% respectively)\n[WhenUse] Deal +15% damage for every 5 ([Laceration] + [Burst]) on the main target (max 60%)\n[DefeatDuel] Deal -50% damage and damage dealt by this Skill cannot Stagger the target\n[EndSkill] [ElectricPolePower] expires",
+          "name": "Xích Lôi",
+          "desc": "[WhenUse] Nhận +1 Trọng lượng Tấn công với mỗi 2 [ElectricPolePower] trên bản thân (tối đa 5)\n[WhenUse] Sức mạnh Cuối cùng +1 và gây +10% sát thương với mỗi [ElectricPolePower] trên bản thân (lần lượt tối đa 10, tối đa 100%)\n[WhenUse] Gây +15% sát thương với mỗi tổng 5 ([Laceration] + [Burst]) trên mục tiêu chính (tối đa 60%)\n[DefeatDuel] Gây -50% sát thương và sát thương từ Kĩ năng này không thể khiến mục tiêu bị Choáng\n[EndSkill] [ElectricPolePower] hết hạn",
           "coinlist": [
             {
               "coindescs": [
@@ -356,7 +356,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 10 [Burst] next turn"
+                  "desc": "[OnSucceedAttack] Gây 10 [Burst] vào lượt tiếp theo"
                 }
               ]
             },
@@ -366,7 +366,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Burst] Count next turn"
+                  "desc": "[OnSucceedAttack] Gây +2 Số lượng [Burst] vào lượt tiếp theo"
                 }
               ]
             }
@@ -379,13 +379,13 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Trash Disposal",
-          "desc": "If target has 4+ [Laceration], Coin Power +1\n[DefeatDuel] Damage dealt by this Skill cannot Stagger the target",
+          "name": "Xử Lý Rác",
+          "desc": "Nếu mục tiêu có từ 4 [Laceration] trở lên, Sức mạnh Đồng xu +1\n[DefeatDuel] Sát thương từ Kĩ năng này không thể khiến mục tiêu bị Choáng",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 4 [Laceration]"
+                  "desc": "[OnSucceedAttack] Gây 4 [Laceration]"
                 }
               ]
             },
@@ -395,13 +395,13 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +1 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] Gây +1 Số lượng [Laceration]"
                 },
                 {
-                  "desc": "On Hit using this Coin, heal 30% of the HP damage dealt"
+                  "desc": "Khi Đồng xu này đánh trúng, hồi HP bằng 30% sát thương HP đã gây ra"
                 },
                 {
-                  "desc": "[OnSucceedAttackHead] Reuse this Coin (3 times per Skill)"
+                  "desc": "[OnSucceedAttackHead] Sử dụng lại Đồng xu này (3 lần mỗi Kĩ năng)"
                 }
               ]
             }
@@ -415,7 +415,7 @@
         {
           "level": 1,
           "name": "333..1973",
-          "desc": "[StartBattle] Gain 4 [Persistent]\n[DefeatDuel] Damage dealt by this Skill cannot Stagger the target",
+          "desc": "[StartBattle] Nhận 4 [Persistent]\n[DefeatDuel] Sát thương từ Kĩ năng này không thể khiến mục tiêu bị Choáng",
           "coinlist": [
             {
               "coindescs": [
@@ -423,7 +423,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Lower user's Stagger Threshold by 5"
+                  "desc": "[OnSucceedAttack] Giảm Ngưỡng Choáng của bản thân đi 5"
                 }
               ]
             },
@@ -433,7 +433,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +3 Bleed Count"
+                  "desc": "[OnSucceedAttack] Gây +3 Số lượng Xuất huyết"
                 }
               ]
             }
@@ -446,16 +446,16 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Night in the Backstreets",
-          "desc": "If target has 2+ [Laceration], Coin Power +1\n[DefeatDuel] Damage dealt by this Skill cannot Stagger the target",
+          "name": "Đêm Nơi Ngõ Hẻm",
+          "desc": "Nếu mục tiêu có từ 2 [Laceration] trở lên, Sức mạnh Đồng xu +1\n[DefeatDuel] Sát thương từ Kĩ năng này không thể khiến mục tiêu bị Choáng",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Heal 8 HP"
+                  "desc": "[OnSucceedAttack] Hồi 8 HP"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] Gây +2 Số lượng [Laceration]"
                 }
               ]
             },
@@ -465,13 +465,13 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Heal 8 HP"
+                  "desc": "[OnSucceedAttack] Hồi 8 HP"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Lower user's Stagger Threshold by 8"
+                  "desc": "[OnSucceedAttack] Giảm Ngưỡng Choáng của bản thân đi 8"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Activate [Laceration] on the target once (reduce [Laceration] Count by 1)"
+                  "desc": "[OnSucceedAttack] Kích hoạt [Laceration] trên mục tiêu 1 lần (giảm 1 Số lượng [Laceration])"
                 }
               ]
             }
