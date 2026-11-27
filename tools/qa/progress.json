@@ -6057,6 +6057,47 @@
     "ActionEvents-tktRe.json"
    ],
    "note": "Batch165: QA improve 9 ActionEvents; 310 chuoi sua; 0 ERROR; 0 newline WARN; numeric mismatches thuc te=0; remaining WARN chi la van ban noi tam trong <...>"
+  },
+  {
+   "ts": "2026-11-27T06:16:35.165Z",
+   "action": "claim",
+   "files": [
+    "ActionEvents-walpu4.json",
+    "ActionEvents-walpu5.json",
+    "ActionEvents-walpu6.json",
+    "ActionEvents-walpu8.json",
+    "ActionEvents-x1p1c1.json",
+    "ChoiceEventEffect-a1c5p1.json",
+    "ChoiceEventEffect-a1c5p2.json",
+    "ChoiceEventEffect-a1c5p3.json",
+    "ChoiceEventEffect-a1c7p3.json",
+    "ChoiceEventEffect-a1c8p2.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-11-27T06:37:40.636Z",
+   "action": "skip",
+   "files": [
+    "ActionEvents-x1p1c1.json",
+    "ChoiceEventEffect-a1c5p1.json",
+    "ChoiceEventEffect-a1c5p2.json",
+    "ChoiceEventEffect-a1c5p3.json"
+   ],
+   "note": "File rong giong EN (dataList[] hoac {}); khong co chuoi de QA; khong sua cau truc"
+  },
+  {
+   "ts": "2026-11-27T16:13:56.397Z",
+   "action": "done",
+   "files": [
+    "ActionEvents-walpu4.json",
+    "ActionEvents-walpu5.json",
+    "ActionEvents-walpu6.json",
+    "ActionEvents-walpu8.json",
+    "ChoiceEventEffect-a1c7p3.json",
+    "ChoiceEventEffect-a1c8p2.json"
+   ],
+   "note": "Batch166: QA improve 6 files; 106 chuoi sua; skip 4 file rong giong EN; 0 ERROR; 0 newline WARN; numeric mismatches=0; remaining WARN chi la van ban trong <...>"
   }
  ],
  "files": {
@@ -8103,37 +8144,102 @@
   "ActionEvents-walpu4.json": {
    "group": "story",
    "size": 13768,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-27T06:16:35.164Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-27T16:13:56.390Z",
+     "action": "done",
+     "note": "Batch166: QA improve 6 files; 106 chuoi sua; skip 4 file rong giong EN; 0 ERROR; 0 newline WARN; numeric mismatches=0; remaining WARN chi la van ban trong <...>"
+    }
+   ],
+   "started": "2026-11-27T06:16:35.164Z",
+   "finished": "2026-11-27T16:13:56.390Z",
+   "note": "Batch166: QA improve 6 files; 106 chuoi sua; skip 4 file rong giong EN; 0 ERROR; 0 newline WARN; numeric mismatches=0; remaining WARN chi la van ban trong <...>"
   },
   "ActionEvents-walpu5.json": {
    "group": "story",
    "size": 4139,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-27T06:16:35.164Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-27T16:13:56.390Z",
+     "action": "done",
+     "note": "Batch166: QA improve 6 files; 106 chuoi sua; skip 4 file rong giong EN; 0 ERROR; 0 newline WARN; numeric mismatches=0; remaining WARN chi la van ban trong <...>"
+    }
+   ],
+   "started": "2026-11-27T06:16:35.164Z",
+   "finished": "2026-11-27T16:13:56.390Z",
+   "note": "Batch166: QA improve 6 files; 106 chuoi sua; skip 4 file rong giong EN; 0 ERROR; 0 newline WARN; numeric mismatches=0; remaining WARN chi la van ban trong <...>"
   },
   "ActionEvents-walpu6.json": {
    "group": "story",
    "size": 7282,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-27T06:16:35.164Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-27T16:13:56.390Z",
+     "action": "done",
+     "note": "Batch166: QA improve 6 files; 106 chuoi sua; skip 4 file rong giong EN; 0 ERROR; 0 newline WARN; numeric mismatches=0; remaining WARN chi la van ban trong <...>"
+    }
+   ],
+   "started": "2026-11-27T06:16:35.164Z",
+   "finished": "2026-11-27T16:13:56.390Z",
+   "note": "Batch166: QA improve 6 files; 106 chuoi sua; skip 4 file rong giong EN; 0 ERROR; 0 newline WARN; numeric mismatches=0; remaining WARN chi la van ban trong <...>"
   },
   "ActionEvents-walpu8.json": {
    "group": "story",
    "size": 16891,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-27T06:16:35.164Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-27T16:13:56.390Z",
+     "action": "done",
+     "note": "Batch166: QA improve 6 files; 106 chuoi sua; skip 4 file rong giong EN; 0 ERROR; 0 newline WARN; numeric mismatches=0; remaining WARN chi la van ban trong <...>"
+    }
+   ],
+   "started": "2026-11-27T06:16:35.164Z",
+   "finished": "2026-11-27T16:13:56.390Z",
+   "note": "Batch166: QA improve 6 files; 106 chuoi sua; skip 4 file rong giong EN; 0 ERROR; 0 newline WARN; numeric mismatches=0; remaining WARN chi la van ban trong <...>"
   },
   "ActionEvents-x1p1c1.json": {
    "group": "story",
    "size": 20,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "skipped",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-27T06:16:35.164Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-27T06:37:40.635Z",
+     "action": "skip",
+     "note": "File rong giong EN (dataList[] hoac {}); khong co chuoi de QA; khong sua cau truc"
+    }
+   ],
+   "started": "2026-11-27T06:16:35.164Z",
+   "finished": "2026-11-27T06:37:40.635Z",
+   "note": "File rong giong EN (dataList[] hoac {}); khong co chuoi de QA; khong sua cau truc"
   },
   "ActionEvents.json": {
    "group": "story",
@@ -12069,37 +12175,102 @@
   "ChoiceEventEffect-a1c5p1.json": {
    "group": "story",
    "size": 2,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "skipped",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-27T06:16:35.164Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-27T06:37:40.635Z",
+     "action": "skip",
+     "note": "File rong giong EN (dataList[] hoac {}); khong co chuoi de QA; khong sua cau truc"
+    }
+   ],
+   "started": "2026-11-27T06:16:35.164Z",
+   "finished": "2026-11-27T06:37:40.635Z",
+   "note": "File rong giong EN (dataList[] hoac {}); khong co chuoi de QA; khong sua cau truc"
   },
   "ChoiceEventEffect-a1c5p2.json": {
    "group": "story",
    "size": 2,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "skipped",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-27T06:16:35.164Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-27T06:37:40.635Z",
+     "action": "skip",
+     "note": "File rong giong EN (dataList[] hoac {}); khong co chuoi de QA; khong sua cau truc"
+    }
+   ],
+   "started": "2026-11-27T06:16:35.164Z",
+   "finished": "2026-11-27T06:37:40.635Z",
+   "note": "File rong giong EN (dataList[] hoac {}); khong co chuoi de QA; khong sua cau truc"
   },
   "ChoiceEventEffect-a1c5p3.json": {
    "group": "story",
    "size": 2,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "skipped",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-27T06:16:35.164Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-27T06:37:40.635Z",
+     "action": "skip",
+     "note": "File rong giong EN (dataList[] hoac {}); khong co chuoi de QA; khong sua cau truc"
+    }
+   ],
+   "started": "2026-11-27T06:16:35.164Z",
+   "finished": "2026-11-27T06:37:40.635Z",
+   "note": "File rong giong EN (dataList[] hoac {}); khong co chuoi de QA; khong sua cau truc"
   },
   "ChoiceEventEffect-a1c7p3.json": {
    "group": "story",
    "size": 1369,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-27T06:16:35.164Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-27T16:13:56.390Z",
+     "action": "done",
+     "note": "Batch166: QA improve 6 files; 106 chuoi sua; skip 4 file rong giong EN; 0 ERROR; 0 newline WARN; numeric mismatches=0; remaining WARN chi la van ban trong <...>"
+    }
+   ],
+   "started": "2026-11-27T06:16:35.164Z",
+   "finished": "2026-11-27T16:13:56.390Z",
+   "note": "Batch166: QA improve 6 files; 106 chuoi sua; skip 4 file rong giong EN; 0 ERROR; 0 newline WARN; numeric mismatches=0; remaining WARN chi la van ban trong <...>"
   },
   "ChoiceEventEffect-a1c8p2.json": {
    "group": "story",
    "size": 1033,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-27T06:16:35.164Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-27T16:13:56.390Z",
+     "action": "done",
+     "note": "Batch166: QA improve 6 files; 106 chuoi sua; skip 4 file rong giong EN; 0 ERROR; 0 newline WARN; numeric mismatches=0; remaining WARN chi la van ban trong <...>"
+    }
+   ],
+   "started": "2026-11-27T06:16:35.164Z",
+   "finished": "2026-11-27T16:13:56.390Z",
+   "note": "Batch166: QA improve 6 files; 106 chuoi sua; skip 4 file rong giong EN; 0 ERROR; 0 newline WARN; numeric mismatches=0; remaining WARN chi la van ban trong <...>"
   },
   "ChoiceEventEffect.json": {
    "group": "story",
@@ -45702,5 +45873,5 @@
    "note": "Batch96: dich moi 10 file update (Walpu10EventText, AbEvents/ActionEvents/BattleSpeechBubbleDlg/PanicInfo walpu10, UI_Mission_MD8, Announcer_Hokma, 3 voice Wedge); ~450 chuoi dich; 0 ERROR"
   }
  },
- "updated": "2026-11-27T05:17:26.995Z"
+ "updated": "2026-11-27T16:13:56.397Z"
 }
