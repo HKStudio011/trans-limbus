@@ -3362,6 +3362,243 @@
       "name": "Bảo tồn Đội hình",
       "desc": "Tất cả Bản sắc đồng minh [PersonalityCharge] nhận -2% sát thương trong lượt này cho mỗi Bản sắc đồng minh [PersonalityCharge] trên chiến trường khi bắt đầu trận chiến (Tối đa -10%)",
       "summary": "Bản sắc đồng minh [PersonalityCharge] nhận ít sát thương hơn"
+    },
+    {
+      "id": 1101602,
+      "name": "La Jouissance phallique",
+      "desc": "Gain 1 [ChargeRougeAlly] Count every time [Laceration] is activated in this Encounter (10 times per turn)\n\nCombat End: At 15+ [ChargeRougeAlly] Count, if this unit is not in [BuffetSinclair] state, consume all [ChargeRougeAlly] Count to gain 3 [BuffetSinclair] next turn\n- Heal SP equal to (3 x [ChargeRougeAlly] Count consumed beyond 15) (max 15)\n\nWhen [BuffetSinclair] expires, consume all [ChargeRougeAlly] Count on self to heal HP equal to ([ChargeRougeAlly] Count consumed x 2)\n\nGain 1 [ChargeRougeAlly] Potency for every 10 cumulative [ChargeRougeAlly] Count this unit consumes in this Encounter\n\nThis unit's Base Attack Skills and Clashable Counter Skills are considered as Skills that gain [Charge] Count",
+      "summary": "Gain [ChargeRougeAlly] Count every time [Laceration] is activated"
+    },
+    {
+      "id": 1101603,
+      "name": "La Fin de l'Enfance",
+      "desc": "Gain [HungrySinclair] based on the following conditions (50 per turn):\n- When this unit consumes [ChargeRougeAlly] Count, gain Stack equal to [ChargeRougeAlly] Count consumed\n- When this unit's Base Skills heal other allies' HP, gain Stack equal to actual amount healed\n- Gain 1 Stack for every 10 cumulative HP allies lost\n- On Base Attack Hit by another \"Le Rouge\" allied Identity, gain 2 Stacks\n- Turn End: Gain 5 Stacks for every other \"Le Rouge\" allied Identity on the field\n\nTurn End: At 100+ [HungrySinclair], and if this unit does not have [TransformSinclair], replace the Skill on the leftmost Skill Slot's bottom row with \"La Voracité\" at the next Turn Start\n\nCombat Start: If this unit equipped \"La Voracité\" or \"La Castration\" for the first time in this Encounter, gain [BuffetThirst] and [TransformSinclair]; then, remove this unit's Stagger Threshold\n- Replace equipped Base Skills with [TransformSinclair] exclusive Skills\n- Base Skills that targeted allies activate Unopposed Attack against random enemies\n- At Attack End of the Skill activated by the said effect, consume all [HungrySinclair]\n\nTurn End: At 150 [HungrySinclair], if this unit has [TransformSinclair], and if this unit does not have \"La Voracité\" on its Dashboard at the next Turn Start, replace a Base Skill with \"La Voracité\" (prioritizes the Skill on the leftmost Slot's bottom row)",
+      "summary": "Gain [HungrySinclair] based on conditions",
+      "flavor": "Who decides where childhood ends?\n\nThe crimson child set out on an adventure all on his lonesome.\nTracing memories, longing for what was lost, the child walked on with friendless steps... and in loneliness, bade farewell to childhood."
+    },
+    {
+      "id": 1101604,
+      "name": "La Moisson",
+      "desc": "When this unit's Base Skill effects consume an ally's HP, the ally cannot become Staggered by the said effects, and its HP does not drop below 1.\n\nCombat End: At 3+ Lust Reson., apply [BuffetThirst] next turn on (Lust Reson. / 3) other allies (rounded up)\n- Prioritizes \"Le Rouge\" allies, in Deployment order\n\nWhen using a [SupportAlly] Skill on an ally, apply 1 [BuffetFriendShield] to the non-immobilized \"Le Rouge\" ally with the highest current HP (once per turn)\nAt Base Attack End by another allied [PersonalityCharge], if the said Skill did not defeat its main target, use \"Je vous aide\" against that enemy (once per turn)",
+      "summary": "When using a [SupportAlly] Skill on an ally, apply [BuffetFriendShield]\nApply [BuffetThirst] on ally next turn based on Lust Reson."
+    },
+    {
+      "id": 1101614,
+      "name": "La Moisson",
+      "desc": "When this unit's Base Skill effects consume an ally's HP, the ally cannot become Staggered by the said effects, and its HP does not drop below 1.\n\nCombat End: At 3+ Lust Reson., apply [BuffetThirst] next turn on (Lust Reson. / 3) other allies (rounded up)\n- Prioritizes \"Le Rouge\" allies, in Deployment order\n- If this unit has [TransformSinclair], apply this effect to +1 more ally (max 4 allies)\n\nIf this unit does not have [TransformSinclair],\n- When using a [SupportAlly] Skill on an ally, apply 1 [BuffetFriendShield] to the non-immobilized \"Le Rouge\" ally with the highest current HP (once per turn)\n- At Base Attack End by another allied [PersonalityCharge], if the said Skill did not defeat its main target, use \"Je vous aide\" against that enemy (once per turn)\n\nIf this unit has [TransformSinclair],\n- Gain [RougeFamilySinclair]\n- Activate [DinnerField] on the current battlefield\n- Turn End: Gain [BuffetThirst] next turn\n- Combat Start: Apply 1 [BuffetFriendShield] to the non-immobilized \"Le Rouge\" ally with the highest current HP\n- At Attack End of a Base Attack Skill against enemies, if the main target has 5 [BoneNailSinclair], use \"La Demande\" (once per turn)",
+      "summary": "When using a [SupportAlly] Skill on an ally, apply [BuffetFriendShield]\nApply [BuffetThirst] on ally next turn based on Lust Reson."
+    },
+    {
+      "id": 1101611,
+      "name": "Les Pouvoirs de la vie",
+      "desc": "When a \"Le Rouge\" ally becomes Staggered due to damage, use \"Le Manque-à-être\" on the said ally (once per turn, excluding forced Stagger)\n\nIf this unit does not have [TransformSinclair],\n- When a non-\"Le Rouge\" ally becomes Staggered due to damage, use \"Le Manque-à-être\" on the said ally (once per Encounter, excluding forced Stagger)\n\nIf this unit has [TransformSinclair],\n- When another \"Le Rouge\" ally takes damage that brings its HP down to 0, HP does not drop below 1, and the said ally heals 50% HP (rounded up, once per Encounter per Identity)"
+    },
+    {
+      "id": 1101621,
+      "name": "Voracious Overindulgence",
+      "desc": "Combat Start: Apply 2 [AttackUp] to the ally with the lowest HP\nThe said ally heals 5% HP at Attack Skill End (min 1, once per turn)"
+    },
+    {
+      "id": 1071702,
+      "name": "Customer Complaints Haunting the Ears",
+      "desc": "Gain 1 [ChargeRougeAlly] Potency for every 10 cumulative [ChargeRougeAlly] Count this unit consumes in this Encounter\n\nTurn Start: If allied Haute Couture::The Crimson God of Le Rouge Sinclair is on the field, gain 1 [HowlingCocoonAlly]\n\nTurn Start: At max [HowlingCocoonAlly] Stack, or if allied Haute Couture::The Crimson God of Le Rouge Sinclair has [TransformSinclair], convert [HowlingCocoonAlly] into [HowlingCocoonTwoAlly]; then, allied Haute Couture::The Crimson God of Le Rouge Sinclair gains the following effects:\n- Gain 1 [RougeFamilySinclair]\n- On Hit using the \"La Demande\" Skill's Coins, gain +1 [ChargeRougeAlly] Count and heal 5% HP"
+    },
+    {
+      "id": 1071703,
+      "name": "Handmade? You want me to hand-stitch this?! HAND-STITCH???!!!",
+      "desc": "Every time this unit loses 3% HP, gain +1 [ChargeRougeAlly] Count (max 20 per turn)\n\nEvery time this unit loses 1.5% HP, gain 1 [NiddlePinGather]\n\nHP consumption effects from this unit's Base Skills do not Stagger or reduce this unit's HP below 1 (At 1 HP, Base Skill effects that consume HP will be activated for free)"
+    },
+    {
+      "id": 1071713,
+      "name": "Handmade? You want me to hand-stitch this?! HAND-STITCH???!!!",
+      "desc": "Every time this unit loses 3% HP, gain +1 [ChargeRougeAlly] Count (max 20 per turn)\n\nEvery time this unit loses 1.5% HP, gain 1 [NiddlePinGather]\n\nHP consumption effects from this unit's Base Skills do not Stagger or reduce this unit's HP below 1 (at 1 HP, Base Skill effects that consume HP will be activated for free)\n\nAt 3 [NeedlekinAlly], use the \"Double stitching past the side seam? Double-needle! Rejected!\" Skill on random enemies at Attack Skill End"
+    },
+    {
+      "id": 1071701,
+      "name": "Too even, you say? Not pick-stitching, you say? Assemble!!!",
+      "desc": "Turn End: Gain 1 [NeedlekinAlly]"
+    },
+    {
+      "id": 1071721,
+      "name": "20 stitches an inch, minimum!!!",
+      "desc": "1 ally with the fastest Speed: On Hit using Base Attack Skills, inflict 2 [Laceration] (once per turn)\n- If the said ally is a \"Le Rouge\" Identity, additionally inflict 1 [NiddlePinAlly]"
+    },
+    {
+      "id": 1061701,
+      "name": "Le Noir: Worsted",
+      "desc": "Defense Skill Clash Power +1 for every [ChargeNoirAlly] Potency on self (max 5)\n\nAt 8+ [NoirBindArmorAlly], after this unit consumes [ChargeNoirAlly] Count using the \"Warning Announcement\" Skill, gain +([ChargeNoirAlly] Count consumed by said Skill) [ChargeNoirAlly] Count at Skill End (once per turn)"
+    },
+    {
+      "id": 1061702,
+      "name": "You Should Listen, You Know?",
+      "desc": "Gain 1 [ChargeNoirAlly] Potency every time this unit consumes 10 cumulative [ChargeNoirAlly] Count in this Encounter\n\nCan gain up to 1 [ReadyToListenHonglu] per turn\n- If this unit has [TimeToListenHonglu], this unit cannot gain [ReadyToListenHonglu]\n\nTurn End: At 2 [ReadyToListenHonglu], consume all Stacks and apply the following effects next turn:\n- Gain 2 [TimeToListenHonglu]\n- Inflict 2 [WarinessHonglu] on all enemies on the field (once per turn; in Focused Encounters, all Parts)"
+    },
+    {
+      "id": 1061712,
+      "name": "You Should Listen, You Know?",
+      "desc": "Gain 1 [ChargeNoirAlly] Potency every time this unit consumes 10 cumulative [ChargeNoirAlly] Count in this Encounter\n\nCan gain up to 1 [ReadyToListenHonglu] per turn\n- If this unit has [TimeToListenHonglu], this unit cannot gain [ReadyToListenHonglu]\n\nTurn End: At 2 [ReadyToListenHonglu], consume all Stacks and apply the following effects next turn:\n- Gain 2 [TimeToListenHonglu]\n- Inflict 2 [WarinessHonglu] on all enemies on the field (once per turn; in Focused Encounters, all Parts)\n<style=\"highlight\">- Reset the activation limit on the \"Before Use\" effect on the \"Customer Announcement\" Skill</style>"
+    },
+    {
+      "id": 1061721,
+      "name": "Tuck Them Under a Blanket",
+      "desc": "The first Identity to use an [SupportProtect] exclusive Skill in a turn gains 1 [Protection] on said Skill Use (once per turn)"
+    },
+    {
+      "id": 1111601,
+      "name": "Wedge-style Spearmanship",
+      "desc": "Increase the Stagger Threshold raise by +10% for [VibrationExplosion] triggered by this unit's Skills\nCombat Start: Gain 1 [PenetrateResultUp] and 1 [PenetrateDamageUp]",
+      "flavor": "There is only so much piercing power to be gained from sharpening a spearhead. Spears forged from Patented alloys or rare materials recovered from the Ruins may offer greater results, but their price can rival several years' worth of an ordinary Fixer Office's budget. A far more economical approach is to harness the surrounding currents of wind and coil them around the weapon, granting it formidable piercing power at a fraction of the cost. The technique is well-established, with many Workshops offering their own implementations.\nWedge Office's spears are the handiwork of one such Workshop. Combined with the Office's distinctive spearwork, which makes masterful use of twisting and rotational movements, these weapons have run countless foes through."
+    },
+    {
+      "id": 1111602,
+      "name": "Unrelenting",
+      "desc": "In this Encounter, when this unit takes damage that brings its HP down to 0, apply the following effects (once per Encounter):\n- Nullify that damage; then, this unit's HP cannot drop below 1 for the turn\n- Turn End: Heal 50% HP\n- Take -20% damage for this Encounter",
+      "summary": "When this unit takes damage that brings their HP down to 0, nullify that damage; then, this unit's HP cannot drop below 1"
+    },
+    {
+      "id": 1111603,
+      "name": "Wedge Office",
+      "desc": "Turn Start: If there are 2+ allied \"Wedge Office[TabExplain]\" Identities (including this unit) on the field, apply [WedgeOffice] Stack on all allied \"Wedge Office[TabExplain]\" Identities equal to the number of the said Identities on the field",
+      "summary": "Apply [WedgeOffice]"
+    },
+    {
+      "id": 1111604,
+      "name": "Assistance of the Wedge",
+      "desc": "On Skill Use by an allied Identity (including this unit), gain 1 [ComboWedge] (once per turn per Identity)\nOn Clash Win by an allied \"Wedge Office[TabExplain]\" or \"Dawn Office[TabExplain]\" Identity, gain 2 [ComboWedge] (once per turn per Identity)\n\nAt this unit's Attack End, if this unit has 25+ [ComboWedge], use \"Assume Wedge Formation\" (once per turn)",
+      "summary": "At 25+ [ComboWedge], use \"Assume Wedge Formation\"",
+      "flavor": "Most Fixer Offices work together to make up for one another's shortcomings.\n\nSome Offices, however, find themselves so perfectly in sync that their partnership grows into something more. As they exchange information and forge deeper bonds of trust, they may eventually come to regard one another as siblings."
+    },
+    {
+      "id": 1111605,
+      "name": "Dawn - Wedge",
+      "desc": "Apply the following when allied Dawn Office[TabExplain] Rep Gregor Identity uses the \"Crack of Dawn\" Skill:\n- [ComboSkill]: Wedge Office[TabExplain] Rep Outis\n · [WhenUse] Deal +30% damage\n · [WhenUse] Allied Wedge Office[TabExplain] Rep Outis gains 1 [ComboWedgeDawn]\n\nTurn Start: Convert one of this unit's Base Skills based on [ComboWedgeDawn] Stack on self\n · At 4 [ComboWedgeDawn], convert the said Skill into \"... All units, engage for collision.\"\n · At 5 [ComboWedgeDawn], convert the said Skill into \"The Wedge in the Wake of Dawnbreak\"\n(prioritizes the Skill on the leftmost Slot's bottom row on this unit's Dashboard. If this unit already has one of the Skills above, the said Skill will not be duplicated; instead, the said Skill will be replaced by the Skill corresponding to the [ComboWedgeDawn] Stack condition)",
+      "summary": "Empower Dawn Office[TabExplain] Rep Gregor's \"Crack of Dawn\" Skill"
+    },
+    {
+      "id": 1111621,
+      "name": "Acceleration Lance",
+      "desc": "All allies' Pierce Skills deal +5% damage"
+    },
+    {
+      "id": 1031601,
+      "name": "Hunters of the City",
+      "desc": "Combat End: At 10+ [Breath] Potency, gain 1 [Agility] next turn\n\nAt more than 20 [Breath] Potency, Base Skills deal +(excess Potency)% damage on Critical Hit (max 15%)",
+      "summary": "At sufficient [Breath] Potency, gain [Agility] next turn\nAt excess [Breath] Potency, Base Skills deal more damage on Critical Hit",
+      "flavor": "The streets of the City are never short of vile and savage company after dark. Rats desperate to turn their lives around, denizens of the Backstreets harboring dreams of revenge, Syndicates and Fingers embroiled in struggles over their interests... and, of course, the Sweepers.\n\nFor all the fortunes to be made from working after sundown, few Fixers are eager to accept such contracts. There are, however, those who find their greatest opportunities precisely where others dare not tread.\n\nThe discernment to read any situation with remarkable precision. The swiftness and thoroughness to bring a job to its conclusion without inviting further trouble. With these two qualities as its greatest assets, Wedge Office has weathered every contract and walked away with the handsome compensation that follows."
+    },
+    {
+      "id": 1031602,
+      "name": "Ho, Young Sinclair! Thou Must Keep Apace!!",
+      "desc": "In the Team Loadout menu:\n- Equipping <noparse>Wedge Office</noparse> Fixer Don Quixote automatically equips Sinclair's Identity as <noparse>Wedge Office</noparse> Fixer Sinclair\n- When <noparse>Wedge Office</noparse> Fixer Sinclair is unequipped, automatically equip the most recently equipped Identity that isn't <noparse>Wedge Office</noparse> Fixer Don Quixote (If <noparse>Wedge Office</noparse> Fixer Don Quixote Identity was already equipped when entering the Team Loadout menu, removing this Identity will automatically equip the LCB Sinner Don Quixote Identity instead)\n\nFrom Turn Start ~ before Combat Start: If this unit's Speed is slower than allied <noparse>Wedge Office</noparse> Fixer Sinclair Identity's Speed, become faster until their Speed values are equal (this effect does not activate if either of the two Identities is at -45 SP, or is under an effect that fixes their Speed)",
+      "summary": "When Deployed, automatically Deploy the counterpart Identity for Sinclair\nIf this unit's Speed is slower than Sinclair's, become faster until their Speed values are equal\n"
+    },
+    {
+      "id": 1031603,
+      "name": "Wedge Drive",
+      "desc": "Turn Start: Gain 1 [BattleFieldKnow]\n\nIf any of the following conditions are met, inflict 1 [WedgeMarkYellow] on the main target (once per turn)\n- On final Coin Hit using an Attack Skill against the main target\n- Upon using this unit's Evade Skill to successfully evade all of the attacker's Coins",
+      "summary": "Turn Start: Gain [BattleFieldKnow]\nWhen conditions are met, inflict [WedgeMarkYellow] on the main target"
+    },
+    {
+      "id": 1031604,
+      "name": "Back-to-back in Dawnbreak's Light",
+      "desc": "When the allied <noparse>Dawn Office</noparse> Fixer Faust Identity uses the \"Dismemberment at High Noon\" Skill, the Skill's Coin 1 gains the following effects (once per turn):\n- [ComboSkill]: <noparse>Wedge Office</noparse> Fixer Don Quixote\n  · [OnSucceedAttack] Inflict 2 [Combustion] and +2 [Combustion] Count\n  · [OnSucceedAttack] Inflict 2 [Vibration]\n  · [OnSucceedAttack] Inflict 1 [WedgeMarkYellow]\n  · [OnSucceedAttack] Allied <noparse>Wedge Office</noparse> Rep Outis Identity gains 1 [ComboWedgeDawn]",
+      "summary": "On Combo Attack, On Hit using the \"Dismemberment at High Noon\" Skill's Coin 1, inflict [Combustion], [Vibration], [WedgeMarkYellow], and [Combustion] Count; Outis gains [ComboWedgeDawn]"
+    },
+    {
+      "id": 1031611,
+      "name": "Hunters of the City",
+      "desc": "Combat End: At 10+ [Breath] Potency, gain 1 [Agility] next turn\n\nAt more than 20 [Breath] Potency, Base Skills deal +(excess Potency)% damage on Critical Hit (max 25%)",
+      "summary": "At sufficient [Breath] Potency, gain [Agility] next turn\nAt excess [Breath] Potency, Base Skills deal more damage on Critical Hit",
+      "flavor": "The streets of the City are never short of vile and savage company after dark. Rats desperate to turn their lives around, denizens of the Backstreets harboring dreams of revenge, Syndicates and Fingers embroiled in struggles over their interests... and, of course, the Sweepers.\n\nFor all the fortunes to be made from working after sundown, few Fixers are eager to accept such contracts. There are, however, those who find their greatest opportunities precisely where others dare not tread.\n\nThe discernment to read any situation with remarkable precision. The swiftness and thoroughness to bring a job to its conclusion without inviting further trouble. With these two qualities as its greatest assets, Wedge Office has weathered every contract and walked away with the handsome compensation that follows."
+    },
+    {
+      "id": 1031621,
+      "name": "Reconnaissance",
+      "desc": "When 1 ally with the fastest Speed uses a Skill to Clash, inflict 3 [Vibration] Potency on the target of the Clash (once per turn; for Focused Encounters, the Part)",
+      "summary": "The fastest ally inflicts [Vibration] Potency against the target it's Clashing against"
+    },
+    {
+      "id": 1101701,
+      "name": "Hunters of the City",
+      "desc": "Combat End: At 10+ [Breath] Potency, gain 1 [Agility] next turn\n\nAt more than 20 [Breath] Potency, Base Skills deal +(excess Potency)% damage on Critical Hit (max 15%)",
+      "summary": "At sufficient [Breath] Potency, gain [Agility] next turn\nAt excess [Breath] Potency, Base Skills deal more damage on Critical Hit",
+      "flavor": "The streets of the City are never short of vile and savage company after dark. Rats desperate to turn their lives around, denizens of the Backstreets harboring dreams of revenge, Syndicates and Fingers embroiled in struggles over their interests... and, of course, the Sweepers.\n\nFor all the fortunes to be made from working after sundown, few Fixers are eager to accept such contracts. There are, however, those who find their greatest opportunities precisely where others dare not tread.\n\nThe discernment to read any situation with remarkable precision. The swiftness and thoroughness to bring a job to its conclusion without inviting further trouble. With these two qualities as its greatest assets, Wedge Office has weathered every contract and walked away with the handsome compensation that follows."
+    },
+    {
+      "id": 1101702,
+      "name": "Don Quixote... Please focus on the task at hand.",
+      "desc": "In the Team Loadout menu:\n- Equipping <noparse>Wedge Office</noparse> Fixer Sinclair automatically equips Don Quixote's Identity as <noparse>Wedge Office</noparse> Fixer Don Quixote\n- When <noparse>Wedge Office</noparse> Fixer Don Quixote is unequipped, automatically equip the most recently equipped Identity that isn't <noparse>Wedge Office</noparse> Fixer Sinclair (If <noparse>Wedge Office</noparse> Fixer Sinclair Identity was already equipped when entering the Team Loadout menu, removing this Identity will automatically equip the LCB Sinner Sinclair Identity instead)\n\nFrom Turn Start ~ before Combat Start: If this unit's Speed is slower than allied <noparse>Wedge Office</noparse> Fixer Don Quixote Identity's Speed, become faster until their Speed values are equal (this effect does not activate if either of the two Identities is at -45 SP, or is under an effect that fixes their Speed)",
+      "summary": "When Deployed, automatically Deploy the counterpart Identity for Don Quixote\nIf this unit's Speed is slower than Don Quixote's, become faster until their Speed values are equal"
+    },
+    {
+      "id": 1101703,
+      "name": "Wedge Drive",
+      "desc": "Turn Start: Gain 1 [BattleFieldKnow]\n\nIf any of the following conditions are met, inflict 1 [WedgeMarkGreen] on the main target (once per turn)\n- On final Coin Hit using an Attack Skill against the main target\n- Upon using this unit's Evade Skill to successfully evade all of the attacker's Coins",
+      "summary": "Turn Start: Gain [BattleFieldKnow]\nWhen conditions are met, inflict [WedgeMarkGreen] on the main target"
+    },
+    {
+      "id": 1101704,
+      "name": "Back-to-back in Dawnbreak's Light",
+      "desc": "When the allied <noparse>Dawn Office</noparse> Fixer Faust Identity uses the \"Dismemberment at High Noon\" Skill, the Skill's Coin 2 gains the following effects (once per turn):\n- [ComboSkill]: <noparse>Wedge Office</noparse> Fixer Sinclair\n  · [OnSucceedAttack] Inflict 2 [Combustion] and +2 [Combustion] Count\n  · [OnSucceedAttack] Inflict 2 [Vibration]\n  · [OnSucceedAttack] Inflict 1 [WedgeMarkGreen]\n  · [OnSucceedAttack] Allied <noparse>Wedge Office</noparse> Rep Outis Identity gains 1 [ComboWedgeDawn]",
+      "summary": "On Combo Attack, On Hit using the \"Dismemberment at High Noon\" Skill's Coin 2, inflict [Combustion], [Vibration], [WedgeMarkGreen], and [Combustion] Count; Outis gains [ComboWedgeDawn]"
+    },
+    {
+      "id": 1101711,
+      "name": "Hunters of the City",
+      "desc": "Combat End: At 10+ [Breath] Potency, gain 1 [Agility] next turn\n\nAt more than 20 [Breath] Potency, Base Skills deal +(excess Potency)% damage on Critical Hit (max 25%)",
+      "summary": "At sufficient [Breath] Potency, gain [Agility] next turn\nAt excess [Breath] Potency, Base Skills deal more damage on Critical Hit",
+      "flavor": "The streets of the City are never short of vile and savage company after dark. Rats desperate to turn their lives around, denizens of the Backstreets harboring dreams of revenge, Syndicates and Fingers embroiled in struggles over their interests... and, of course, the Sweepers.\n\nFor all the fortunes to be made from working after sundown, few Fixers are eager to accept such contracts. There are, however, those who find their greatest opportunities precisely where others dare not tread.\n\nThe discernment to read any situation with remarkable precision. The swiftness and thoroughness to bring a job to its conclusion without inviting further trouble. With these two qualities as its greatest assets, Wedge Office has weathered every contract and walked away with the handsome compensation that follows."
+    },
+    {
+      "id": 1101721,
+      "name": "Keeping Pace",
+      "desc": "Turn End: Apply 1 [Agility] next turn on the allied Identity with the slowest Speed (prioritize \"Fixer\" Identities)\n- If the said Identity is a \"Fixer\", apply 1 [AttackUp] and 1 [Agility] next turn instead",
+      "summary": "Apply [Agility] next turn for the slowest ally\nIf the said ally is a \"Fixer\", apply [Agility] and [AttackUp] next turn"
+    },
+    {
+      "id": 1011701,
+      "name": "Expiatory Embossing",
+      "desc": "At 3+ [ChargeNoirAlly] Potency, On Base Attack Skill Use, convert the final Coin to [SuperCoin]\n\nWhen gaining [BulletJoesu] from [MoreJoesu], heal 2% HP for every [BulletJoesu] gained (10% per turn)\n- If this effect healed beyond max HP, gain excess healing as Shield next turn"
+    },
+    {
+      "id": 1011702,
+      "name": "Reaping Raw Hide: Original Sin Style",
+      "desc": "Always Active: Begin Encounters with 6 [BulletJoesu]\n\nTurn End: At fewer than 6 [BulletJoesu], [MoreJoesu]\n\nAt Coin Start of a Coin that spends [BulletJoesu], if this unit does not have enough [BulletJoesu], take (missing [BulletJoesu] x 3)% HP damage (including Shield damage) and gain necessary amount of [BulletJoesu] for the Coin\n- This damage does not Stagger or reduce this unit's HP below 1\n\nGain 1 [ChargeNoirAlly] Potency every time this unit consumes 10 cumulative [ChargeNoirAlly] Count in this Encounter"
+    },
+    {
+      "id": 1011703,
+      "name": "Rules of the Tannery",
+      "desc": "Turn Start: If no enemies have 3 [RuleViolation], randomly impose one of the following Rules on 1 enemy that has an Attack Skill equipped (in Focused Encounters, a random Part)\n- [RuleDontA]\n- [RuleDontB]\n- [RuleDontC]\n\nRule imposition prioritizes the enemy this unit most recently attacked as the main target. If no enemies meet that criteria, or if the enemy that does is defeated, prioritizes the enemy that has the highest Core HP (excluding untargetable enemies)\n\nIf any of the following conditions are met, gain 1 [RuleSanction] and +4 [ChargeNoirAlly] Count\n- When the target violates a Rule this unit imposed\n- When there is an enemy that has 3 [RuleViolation] at Turn Start\n\nAt 3+ [RuleSanction], at Base Attack Skill End, use \"Punishing Burnishing Finishing\" as an Unopposed Attack against the target that has the highest [RuleViolation] on the field (once per turn; in Focused Encounters, the Part)"
+    },
+    {
+      "id": 1011711,
+      "name": "Expiatory Embossing",
+      "desc": "At 3+ [ChargeNoirAlly] Potency, On Base Attack Skill Use, convert the final Coin to [SuperCoin]\n\nWhen gaining [BulletJoesu] from [MoreJoesu], heal <style=\"highlight\">4</style>% HP for every [BulletJoesu] gained (<style=\"highlight\">20</style>% per turn)\n- If this effect healed beyond max HP, gain excess healing as Shield next turn"
+    },
+    {
+      "id": 1011721,
+      "name": "The Difference Between a Rule and a Law",
+      "desc": "Combat End: 1 allied [PersonalityCharge] that has the lowest [Charge] Count gains +1 [Charge] Count (if the said ally is a \"Sisyphe\" Identity, it gains +2 [Charge] Count instead)\n- Does not interact with Unique [Charge] that has fixed Potency"
+    },
+    {
+      "id": 1121701,
+      "name": "All right, suppose I'll get wheeling then, huh?",
+      "desc": "Combat Start: Gain 1 [RougeGregAutoHeal]\nCombat Start: Gain +(Lust Reson.) [ChargeRougeAlly] Count (max 7)"
+    },
+    {
+      "id": 1121702,
+      "name": "A new Voice... A new, <i>Crimson</i> Voice",
+      "desc": "Gain 1 [ChargeRougeAlly] Potency for every 10 cumulative [ChargeRougeAlly] Count this unit consumes in this Encounter\n\nIf Haute Couture::The Crimson God of Le Rouge Sinclair is on the field, apply 1 [GoldBuffet]\n\nTurn Start: At max [RougeGregWarmUp], allied Haute Couture::The Crimson God of Le Rouge Sinclair Identity gains the following effects while under the [TransformSinclair] state (once per Encounter):\n- Gain 1 [RougeFamilySinclair]\n- [ChargeRougeAlly] Count max cap +5\n- Gain +5 [ChargeRougeAlly] Count before using the \"La Voracité\" and \"La Castration\" Skills"
+    },
+    {
+      "id": 1121703,
+      "name": "Skein in a Snarl",
+      "desc": "HP consumption effects from this unit's Base Skills do not Stagger or reduce this unit's HP below 1 (At 1 HP, Base Skill effects that consume HP will be activated for free)\n\nAt Attack End of Lust Skill used against an enemy by the ally that has [RougeGregLink], this unit uses the \"Draw Forth the Thread\" Skill against the main target of the said attack (once per turn)\n- If the main target is already defeated, the \"Draw Forth the Thread\" Skill is used against a random enemy\n- When using the \"Draw Forth the Thread\" Skill due to this effect, gain 1 [RougeGregWarmUp]"
+    },
+    {
+      "id": 1121721,
+      "name": "Darning",
+      "desc": "Combat Start: Apply 1 [RougeGregAutoHeal] on 1 ally that has the lowest current HP percentage"
     }
   ]
 }

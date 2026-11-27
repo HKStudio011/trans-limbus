@@ -637,6 +637,36 @@
       "name": "L'Hémorragie interne",
       "desc": "[AlwaysUseEGOPassive]\nNếu đơn vị này có 5 [BulletHole], không tiêu thụ Tài nguyên E.G.O khi sử dụng Kĩ năng E.G.O \"Hollow\" (cả Thức tỉnh và Ăn mòn)\n\nKhi bắt đầu lượt: Nhận 1 [BulletHole]\n\n[WhenUseEGOPassive]\nKhi bắt đầu lượt: Nhận 1 [BlackWingHole]\n\nHồi 5 Tinh thần mỗi khi đơn vị này tiêu thụ hoặc mất tích lũy 3 [Bullet], và nhận 1 [ResultEnhancement] vào lượt sau (bao gồm [Bullet] Độc nhất; tính tối đa 9 [Bullet] mỗi lượt)",
       "flavor": "Ánh nhìn của kẻ khác đóng đinh vào ta, khoan nên một lỗ rỗng để vô số thứ tuôn trào.\nDòng thải ấy được rèn thành viên đạn, khoan thẳng một lỗ rỗng vào ngươi."
+    },
+    {
+      "id": 2061111,
+      "name": "From the Depths of Despair",
+      "desc": "This unit's Attack Type Resist. that are higher than 1.5 are adjusted to 1.5 (except while Staggered)\nIf this unit is Staggered, take -30% damage (including forced Staggers)\n\nAt 999 [DespairKnightEGOMind], does not consume E.G.O resource when using the \"The Sword Sharpened with Tears\" E.G.O Skill (both Awakening and Corrosion)\n\nGain [DespairKnightEGOMind] equal to damage taken by allies (including this unit; including Shield damage)\nOn Ally Death, gain 1 [DespairKnightEGOSword] (once per turn)\nWhen an ally that has [DespairKnightEGOProtect] is defeated, gain 1 [DespairKnightEGOSword] (once per turn)\n\nOffense Level +1 and Defense Level -1 for every 2 defeated allies (max 5)",
+      "summary": "Strengthen Resist., take less damage"
+    },
+    {
+      "id": 50001,
+      "name": "Magical Arcana",
+      "desc": "Activate the following effects based on the number of \"Magical Girl\" Identities or \"Magical Girl\" E.G.O on the field (Identities and E.G.O are counted together)\n(2) Allied \"Magical Girl\" Identity's or allied \"Magical Girl\" E.G.O's Skills deal +10% damage",
+      "summary": "(2) Magical Girl Identities / E.G.O deal +10% damage using Skills"
+    },
+    {
+      "id": 50002,
+      "name": "Magical Arcana",
+      "desc": "(3) All allies' Minus Coin Skills deal +10% damage\nAt Attack End against the enemy main target of \"The Sword Sharpened with Tears\" E.G.O Skill, inflict 1 [DespairKnightEGOAlly] (once per turn)",
+      "summary": "(3) All allies' Minus Coin Skills deal +10% damage\nAttack End of \"The Sword Sharpened with Tears\": Inflict 1 [DespairKnightEGOAlly]"
+    },
+    {
+      "id": 50003,
+      "name": "4th Match Flame",
+      "desc": "[SynergyActivationConditions]\nActivate the [SynergyActivationEffect] based on the number of equipped 4th Match Flame E.G.O that meet the conditions stipulated in [SynergyActivationConditions_ForthMatchFlame] (includes Identities not on the field)\n\n[SynergyActivationEffect]\n(2) If 3+/5+/7+/10+ [PersonalityCombustion]s are equipped in the Team Loadout, 4th Match Flame E.G.O deals +20%/+40%/+60%/+80% damage\n- Includes Identities not on the field\n- Deal +20% damage for every excess Atk Weight beyond the # of actual targets",
+      "summary": "(2) 4th Match Flame E.G.O deals more damage"
+    },
+    {
+      "id": 50004,
+      "name": "4th Match Flame",
+      "desc": "(3) At 4th Match Flame E.G.O Skill Attack End, inflict +1 [BurningMatch] Count on all targets hit and randomly inflict 25 [BurningMatch] Potency between targets hit (once per turn per E.G.O)",
+      "summary": "(3) At 4th Match Flame E.G.O Skill Attack End, inflict [BurningMatch] on targets hit"
     }
   ]
 }
