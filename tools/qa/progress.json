@@ -6016,6 +6016,47 @@
     "ActionEvents_Ycgd.json"
    ],
    "note": "Batch164: QA improve 9 ActionEvents + 1 skip rong; khoang 190 gia tri sua; 0 ERROR; punctuation mismatches=0"
+  },
+  {
+   "ts": "2026-11-25T20:19:35.284Z",
+   "action": "start",
+   "files": [
+    "ActionEvents-a1c5p2.json",
+    "ActionEvents-a1c5p3.json",
+    "ActionEvents-a1c6p3.json",
+    "ActionEvents-a1c7p3.json",
+    "ActionEvents-a1c8p2.json",
+    "ActionEvents-a1c9p1.json",
+    "ActionEvents-a1c9p2.json",
+    "ActionEvents-cultivation.json",
+    "ActionEvents-pilgrimage.json",
+    "ActionEvents-tktRe.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-11-26T05:54:22.814Z",
+   "action": "skip",
+   "files": [
+    "ActionEvents-a1c5p2.json"
+   ],
+   "note": "File rong {} giong EN/KR; khong co dataList/chuoi de QA; khong sua cau truc"
+  },
+  {
+   "ts": "2026-11-27T05:17:26.995Z",
+   "action": "done",
+   "files": [
+    "ActionEvents-a1c5p3.json",
+    "ActionEvents-a1c6p3.json",
+    "ActionEvents-a1c7p3.json",
+    "ActionEvents-a1c8p2.json",
+    "ActionEvents-a1c9p1.json",
+    "ActionEvents-a1c9p2.json",
+    "ActionEvents-cultivation.json",
+    "ActionEvents-pilgrimage.json",
+    "ActionEvents-tktRe.json"
+   ],
+   "note": "Batch165: QA improve 9 ActionEvents; 310 chuoi sua; 0 ERROR; 0 newline WARN; numeric mismatches thuc te=0; remaining WARN chi la van ban noi tam trong <...>"
   }
  ],
  "files": {
@@ -7862,72 +7903,202 @@
   "ActionEvents-a1c5p2.json": {
    "group": "story",
    "size": 2,
-   "status": "pending",
+   "status": "skipped",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-25T20:19:35.283Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-26T05:54:22.812Z",
+     "action": "skip",
+     "note": "File rong {} giong EN/KR; khong co dataList/chuoi de QA; khong sua cau truc"
+    }
+   ],
+   "finished": "2026-11-26T05:54:22.812Z",
+   "note": "File rong {} giong EN/KR; khong co dataList/chuoi de QA; khong sua cau truc"
   },
   "ActionEvents-a1c5p3.json": {
    "group": "story",
    "size": 6655,
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-25T20:19:35.283Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-27T05:17:26.994Z",
+     "action": "done",
+     "note": "Batch165: QA improve 9 ActionEvents; 310 chuoi sua; 0 ERROR; 0 newline WARN; numeric mismatches thuc te=0; remaining WARN chi la van ban noi tam trong <...>"
+    }
+   ],
+   "finished": "2026-11-27T05:17:26.994Z",
+   "note": "Batch165: QA improve 9 ActionEvents; 310 chuoi sua; 0 ERROR; 0 newline WARN; numeric mismatches thuc te=0; remaining WARN chi la van ban noi tam trong <...>"
   },
   "ActionEvents-a1c6p3.json": {
    "group": "story",
    "size": 2361,
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-25T20:19:35.283Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-27T05:17:26.994Z",
+     "action": "done",
+     "note": "Batch165: QA improve 9 ActionEvents; 310 chuoi sua; 0 ERROR; 0 newline WARN; numeric mismatches thuc te=0; remaining WARN chi la van ban noi tam trong <...>"
+    }
+   ],
+   "finished": "2026-11-27T05:17:26.994Z",
+   "note": "Batch165: QA improve 9 ActionEvents; 310 chuoi sua; 0 ERROR; 0 newline WARN; numeric mismatches thuc te=0; remaining WARN chi la van ban noi tam trong <...>"
   },
   "ActionEvents-a1c7p3.json": {
    "group": "story",
    "size": 23458,
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-25T20:19:35.283Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-27T05:17:26.994Z",
+     "action": "done",
+     "note": "Batch165: QA improve 9 ActionEvents; 310 chuoi sua; 0 ERROR; 0 newline WARN; numeric mismatches thuc te=0; remaining WARN chi la van ban noi tam trong <...>"
+    }
+   ],
+   "finished": "2026-11-27T05:17:26.994Z",
+   "note": "Batch165: QA improve 9 ActionEvents; 310 chuoi sua; 0 ERROR; 0 newline WARN; numeric mismatches thuc te=0; remaining WARN chi la van ban noi tam trong <...>"
   },
   "ActionEvents-a1c8p2.json": {
    "group": "story",
    "size": 43153,
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-25T20:19:35.283Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-27T05:17:26.994Z",
+     "action": "done",
+     "note": "Batch165: QA improve 9 ActionEvents; 310 chuoi sua; 0 ERROR; 0 newline WARN; numeric mismatches thuc te=0; remaining WARN chi la van ban noi tam trong <...>"
+    }
+   ],
+   "finished": "2026-11-27T05:17:26.994Z",
+   "note": "Batch165: QA improve 9 ActionEvents; 310 chuoi sua; 0 ERROR; 0 newline WARN; numeric mismatches thuc te=0; remaining WARN chi la van ban noi tam trong <...>"
   },
   "ActionEvents-a1c9p1.json": {
    "group": "story",
    "size": 3878,
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-25T20:19:35.283Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-27T05:17:26.994Z",
+     "action": "done",
+     "note": "Batch165: QA improve 9 ActionEvents; 310 chuoi sua; 0 ERROR; 0 newline WARN; numeric mismatches thuc te=0; remaining WARN chi la van ban noi tam trong <...>"
+    }
+   ],
+   "finished": "2026-11-27T05:17:26.994Z",
+   "note": "Batch165: QA improve 9 ActionEvents; 310 chuoi sua; 0 ERROR; 0 newline WARN; numeric mismatches thuc te=0; remaining WARN chi la van ban noi tam trong <...>"
   },
   "ActionEvents-a1c9p2.json": {
    "group": "story",
    "size": 1242,
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-25T20:19:35.283Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-27T05:17:26.994Z",
+     "action": "done",
+     "note": "Batch165: QA improve 9 ActionEvents; 310 chuoi sua; 0 ERROR; 0 newline WARN; numeric mismatches thuc te=0; remaining WARN chi la van ban noi tam trong <...>"
+    }
+   ],
+   "finished": "2026-11-27T05:17:26.994Z",
+   "note": "Batch165: QA improve 9 ActionEvents; 310 chuoi sua; 0 ERROR; 0 newline WARN; numeric mismatches thuc te=0; remaining WARN chi la van ban noi tam trong <...>"
   },
   "ActionEvents-cultivation.json": {
    "group": "story",
    "size": 14230,
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-25T20:19:35.283Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-27T05:17:26.994Z",
+     "action": "done",
+     "note": "Batch165: QA improve 9 ActionEvents; 310 chuoi sua; 0 ERROR; 0 newline WARN; numeric mismatches thuc te=0; remaining WARN chi la van ban noi tam trong <...>"
+    }
+   ],
+   "finished": "2026-11-27T05:17:26.994Z",
+   "note": "Batch165: QA improve 9 ActionEvents; 310 chuoi sua; 0 ERROR; 0 newline WARN; numeric mismatches thuc te=0; remaining WARN chi la van ban noi tam trong <...>"
   },
   "ActionEvents-pilgrimage.json": {
    "group": "story",
    "size": 26472,
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-25T20:19:35.283Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-27T05:17:26.994Z",
+     "action": "done",
+     "note": "Batch165: QA improve 9 ActionEvents; 310 chuoi sua; 0 ERROR; 0 newline WARN; numeric mismatches thuc te=0; remaining WARN chi la van ban noi tam trong <...>"
+    }
+   ],
+   "finished": "2026-11-27T05:17:26.994Z",
+   "note": "Batch165: QA improve 9 ActionEvents; 310 chuoi sua; 0 ERROR; 0 newline WARN; numeric mismatches thuc te=0; remaining WARN chi la van ban noi tam trong <...>"
   },
   "ActionEvents-tktRe.json": {
    "group": "story",
    "size": 9879,
-   "status": "pending",
+   "status": "done",
    "attempts": 0,
-   "history": []
+   "history": [
+    {
+     "ts": "2026-11-25T20:19:35.283Z",
+     "action": "start",
+     "note": ""
+    },
+    {
+     "ts": "2026-11-27T05:17:26.994Z",
+     "action": "done",
+     "note": "Batch165: QA improve 9 ActionEvents; 310 chuoi sua; 0 ERROR; 0 newline WARN; numeric mismatches thuc te=0; remaining WARN chi la van ban noi tam trong <...>"
+    }
+   ],
+   "finished": "2026-11-27T05:17:26.994Z",
+   "note": "Batch165: QA improve 9 ActionEvents; 310 chuoi sua; 0 ERROR; 0 newline WARN; numeric mismatches thuc te=0; remaining WARN chi la van ban noi tam trong <...>"
   },
   "ActionEvents-walpu4.json": {
    "group": "story",
@@ -45531,5 +45702,5 @@
    "note": "Batch96: dich moi 10 file update (Walpu10EventText, AbEvents/ActionEvents/BattleSpeechBubbleDlg/PanicInfo walpu10, UI_Mission_MD8, Announcer_Hokma, 3 voice Wedge); ~450 chuoi dich; 0 ERROR"
   }
  },
- "updated": "2026-11-25T20:16:30.843Z"
+ "updated": "2026-11-27T05:17:26.995Z"
 }
