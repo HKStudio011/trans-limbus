@@ -3148,20 +3148,20 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Bla Bla Warp Bla, Yap Yap Weft Yap",
-          "desc": "[WhenUse] At fewer than 5 [ChargeRougeAlly] Count, consume (2 x (5 - [ChargeRougeAlly] Count))% HP to raise [ChargeRougeAlly] Count to 5",
+          "name": "Sợi Dọc Nọ, Sợi Ngang Kia",
+          "desc": "[WhenUse] Nếu Số lượng [ChargeRougeAlly] của bản thân ít hơn 5, tiêu hao (2 x (5 - Số lượng [ChargeRougeAlly]))% HP để tăng Số lượng [ChargeRougeAlly] lên 5",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +4 [ChargeRougeAlly] Count"
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 4"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +3 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] Số lượng [Laceration] tăng thêm 3"
                 }
               ]
             },
@@ -3172,36 +3172,36 @@
         },
         {
           "level": 2,
-          "name": "Bla Bla Warp Bla, Yap Yap Weft Yap",
-          "desc": "<style=\"highlight\">Final Power +1 for every 2 [ChargeRougeAlly] Potency on self (max 2)</style>\n[WhenUse] At fewer than 5 [ChargeRougeAlly] Count, consume (2 x (5 - [ChargeRougeAlly] Count))% HP to raise [ChargeRougeAlly] Count to 5",
+          "name": "Sợi Dọc Nọ, Sợi Ngang Kia",
+          "desc": "<style=\"highlight\">Với mỗi 2 Cường độ [ChargeRougeAlly] trên bản thân, Sức mạnh Cuối cùng +1 (Tối đa 2)</style>\n[WhenUse] Nếu Số lượng [ChargeRougeAlly] của bản thân ít hơn 5, tiêu hao (2 x (5 - Số lượng [ChargeRougeAlly]))% HP để tăng Số lượng [ChargeRougeAlly] lên 5",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +4 [ChargeRougeAlly] Count<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 4<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Deal Pierce damage equal to 1% of this Coin's final damage for every [NeedlekinAlly] Stack on self (min 1)</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)</style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +3 [Laceration] Count<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Số lượng [Laceration] tăng thêm 3<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Deal Pierce damage equal to 1% of this Coin's final damage for every [NeedlekinAlly] Stack on self (min 1)</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)</style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict [NiddlePinAlly] on target equal to [NeedlekinAlly] Stack on self<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Gây [NiddlePinAlly] cho mục tiêu bằng số Tầng [NeedlekinAlly] trên bản thân<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Deal Pierce damage equal to 1% of this Coin's final damage for every [NeedlekinAlly] Stack on self (min 1)</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)</style>"
                 }
               ]
             }
@@ -3209,36 +3209,36 @@
         },
         {
           "level": 4,
-          "name": "Bla Bla Warp Bla, Yap Yap Weft Yap",
-          "desc": "Final Power +1 for every 2 [ChargeRougeAlly] Potency on self (max 2)\n[WhenUse] At fewer than 5 [ChargeRougeAlly] Count, consume (2 x (5 - [ChargeRougeAlly] Count))% HP to raise [ChargeRougeAlly] Count to 5\n<style=\"highlight\">[WhenUse] If target has 6+ [Laceration], Coin Power +1</style>",
+          "name": "Sợi Dọc Nọ, Sợi Ngang Kia",
+          "desc": "Với mỗi 2 Cường độ [ChargeRougeAlly] trên bản thân, Sức mạnh Cuối cùng +1 (Tối đa 2)\n[WhenUse] Nếu Số lượng [ChargeRougeAlly] của bản thân ít hơn 5, tiêu hao (2 x (5 - Số lượng [ChargeRougeAlly]))% HP để tăng Số lượng [ChargeRougeAlly] lên 5\n<style=\"highlight\">[WhenUse] Nếu mục tiêu có từ 6 [Laceration] trở lên, Sức mạnh Đồng xu +1</style>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +4 [ChargeRougeAlly] Count<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 4<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pierce damage equal to 1% of this Coin's final damage for every [NeedlekinAlly] Stack on self (min 1)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +3 [Laceration] Count<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Số lượng [Laceration] tăng thêm 3<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pierce damage equal to 1% of this Coin's final damage for every [NeedlekinAlly] Stack on self (min 1)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict [NiddlePinAlly] on target equal to [NeedlekinAlly] Stack on self<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Gây [NiddlePinAlly] cho mục tiêu bằng số Tầng [NeedlekinAlly] trên bản thân<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pierce damage equal to 1% of this Coin's final damage for every [NeedlekinAlly] Stack on self (min 1)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -3251,43 +3251,43 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Stitch! Per! Inch!",
-          "desc": "[WhenUse] At fewer than 10 [ChargeRougeAlly] Count, consume (2 x (10 - [ChargeRougeAlly] Count))% HP to raise [ChargeRougeAlly] Count to 10\n[WhenUse] Consume 7 [ChargeRougeAlly] Count on self to gain Final Power +2",
+          "name": "Mũi Chỉ! Mũi Chỉ! Mũi Chỉ!",
+          "desc": "[WhenUse] Nếu Số lượng [ChargeRougeAlly] của bản thân ít hơn 10, tiêu hao (2 x (10 - Số lượng [ChargeRougeAlly]))% HP để tăng Số lượng [ChargeRougeAlly] lên 10\n[WhenUse] Tiêu hao 7 Số lượng [ChargeRougeAlly] của bản thân để nhận Sức mạnh Cuối cùng +2",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +2 [ChargeRougeAlly] Count"
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 2"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Laceration]"
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +2 [ChargeRougeAlly] Count"
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 2"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Laceration]"
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +2 [ChargeRougeAlly] Count"
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 2"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Laceration]"
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Laceration]"
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]"
                 }
               ]
             }
@@ -3295,58 +3295,58 @@
         },
         {
           "level": 2,
-          "name": "Stitch! Per! Inch!",
-          "desc": "<style=\"highlight\">Final Power +1 for every 2 [ChargeRougeAlly] Potency on self (max 2)</style>\n[WhenUse] At fewer than 10 [ChargeRougeAlly] Count, consume (2 x (10 - [ChargeRougeAlly] Count))% HP to raise [ChargeRougeAlly] Count to 10\n[WhenUse] Consume 7 [ChargeRougeAlly] Count on self to gain Final Power +2",
+          "name": "Mũi Chỉ! Mũi Chỉ! Mũi Chỉ!",
+          "desc": "<style=\"highlight\">Với mỗi 2 Cường độ [ChargeRougeAlly] trên bản thân, Sức mạnh Cuối cùng +1 (Tối đa 2)</style>\n[WhenUse] Nếu Số lượng [ChargeRougeAlly] của bản thân ít hơn 10, tiêu hao (2 x (10 - Số lượng [ChargeRougeAlly]))% HP để tăng Số lượng [ChargeRougeAlly] lên 10\n[WhenUse] Tiêu hao 7 Số lượng [ChargeRougeAlly] của bản thân để nhận Sức mạnh Cuối cùng +2",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +2 [ChargeRougeAlly] Count<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 2<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Laceration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Deal Pierce damage equal to 1% of this Coin's final damage for every [NeedlekinAlly] Stack on self (min 1)</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)</style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +2 [ChargeRougeAlly] Count<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 2<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Laceration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Deal Pierce damage equal to 1% of this Coin's final damage for every [NeedlekinAlly] Stack on self (min 1)</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)</style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +2 [ChargeRougeAlly] Count<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 2<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Laceration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Deal Pierce damage equal to 1% of this Coin's final damage for every [NeedlekinAlly] Stack on self (min 1)</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)</style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Laceration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict [NiddlePinAlly] on target equal to [NeedlekinAlly] Stack on self<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Gây [NiddlePinAlly] cho mục tiêu bằng số Tầng [NeedlekinAlly] trên bản thân<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Deal Pierce damage equal to 1% of this Coin's final damage for every [NeedlekinAlly] Stack on self (min 1)</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)</style>"
                 }
               ]
             }
@@ -3354,58 +3354,58 @@
         },
         {
           "level": 4,
-          "name": "Stitch! Per! Inch!",
-          "desc": "Final Power +1 for every 2 [ChargeRougeAlly] Potency on self (max 2)\n[WhenUse] At fewer than 10 [ChargeRougeAlly] Count, consume (2 x (10 - [ChargeRougeAlly] Count))% HP to raise [ChargeRougeAlly] Count to 10\n[WhenUse] Consume 7 [ChargeRougeAlly] Count on self to gain Final Power +2\n<style=\"highlight\">[WhenUse] If target has 6+ [Laceration], Coin Power +1</style>",
+          "name": "Mũi Chỉ! Mũi Chỉ! Mũi Chỉ!",
+          "desc": "Với mỗi 2 Cường độ [ChargeRougeAlly] trên bản thân, Sức mạnh Cuối cùng +1 (Tối đa 2)\n[WhenUse] Nếu Số lượng [ChargeRougeAlly] của bản thân ít hơn 10, tiêu hao (2 x (10 - Số lượng [ChargeRougeAlly]))% HP để tăng Số lượng [ChargeRougeAlly] lên 10\n[WhenUse] Tiêu hao 7 Số lượng [ChargeRougeAlly] của bản thân để nhận Sức mạnh Cuối cùng +2\n<style=\"highlight\">[WhenUse] Nếu mục tiêu có từ 6 [Laceration] trở lên, Sức mạnh Đồng xu +1</style>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +2 [ChargeRougeAlly] Count<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 2<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Laceration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pierce damage equal to 1% of this Coin's final damage for every [NeedlekinAlly] Stack on self (min 1)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +2 [ChargeRougeAlly] Count<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 2<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Laceration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pierce damage equal to 1% of this Coin's final damage for every [NeedlekinAlly] Stack on self (min 1)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +2 [ChargeRougeAlly] Count<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 2<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Laceration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pierce damage equal to 1% of this Coin's final damage for every [NeedlekinAlly] Stack on self (min 1)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Laceration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict [NiddlePinAlly] on target equal to [NeedlekinAlly] Stack on self<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Gây [NiddlePinAlly] cho mục tiêu bằng số Tầng [NeedlekinAlly] trên bản thân<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pierce damage equal to 1% of this Coin's final damage for every [NeedlekinAlly] Stack on self (min 1)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -3418,36 +3418,36 @@
       "levelList": [
         {
           "level": 3,
-          "name": "Pick stitch too obvious, you say?! I'll pick-stitch your bum!",
-          "desc": "[WhenUse] Gain Atk Weight +1 for every 15 [NiddlePinGather] on self (max 2)\n[WhenUse] Deal +30% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts)\n[WhenUse] Consume up to 20 [ChargeRougeAlly] Count on self to apply the following effects:\n- Coin Power +1 for every 7 [ChargeRougeAlly] Count consumed (max 2)\n- Deal +2% damage using this Skill for every [ChargeRougeAlly] Count consumed\n[EndSkill] Consume [NiddlePinGather] on self equal to (Atk Weight gained from [NiddlePinGather] x 15)",
+          "name": "Bảo mũi khâu lộ quá hả?! Ta sẽ khâu vào mông ngươi!",
+          "desc": "[WhenUse] Với mỗi 15 [NiddlePinGather] trên bản thân, nhận Trọng lượng Tấn công +1 (Tối đa 2)\n[WhenUse] Với mỗi Trọng lượng Tấn công vượt quá số mục tiêu thực tế, Sát thương +30% (trong Trận chiến Tập trung, tính theo bộ phận)\n[WhenUse] Tiêu hao tối đa 20 Số lượng [ChargeRougeAlly] của bản thân để áp dụng các hiệu ứng sau:\n- Với mỗi 7 Số lượng [ChargeRougeAlly] đã tiêu hao, Sức mạnh Đồng xu +1 (Tối đa 2)\n- Với mỗi Số lượng [ChargeRougeAlly] đã tiêu hao, Sát thương của Kĩ năng này +2%\n[EndSkill] Tiêu hao [NiddlePinGather] của bản thân bằng (Trọng lượng Tấn công nhận được từ [NiddlePinGather] x 15)",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +3 [ChargeRougeAlly] Count (once per Skill)"
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 3 (1 lần mỗi kĩ năng)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Laceration]"
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +3 [ChargeRougeAlly] Count (once per Skill)"
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 3 (1 lần mỗi kĩ năng)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Laceration]"
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [NiddlePinAlly]"
+                  "desc": "[OnSucceedAttack] Gây 3 [NiddlePinAlly]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] If target has 5+ [NiddlePinAlly], consume 5 [NiddlePinAlly] on target to inflict [NiddlePinnedAlly] on the said target next turn (counted per target)"
+                  "desc": "[OnSucceedAttack] Nếu mục tiêu có từ 5 [NiddlePinAlly] trở lên, tiêu hao 5 [NiddlePinAlly] của mục tiêu để gây [NiddlePinnedAlly] cho mục tiêu đó vào lượt tiếp theo (tính theo từng mục tiêu)"
                 }
               ]
             }
@@ -3455,39 +3455,39 @@
         },
         {
           "level": 4,
-          "name": "Pick stitch too obvious, you say?! I'll pick-stitch your bum!",
-          "desc": "<style=\"highlight\">Final Power +1 for every 2 [ChargeRougeAlly] Potency on self (max 2)</style>\n[WhenUse] Gain Atk Weight +1 for every 15 [NiddlePinGather] on self (max 2)\n[WhenUse] Deal +30% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts)\n[WhenUse] Consume up to 20 [ChargeRougeAlly] Count on self to apply the following effects:\n- Coin Power +1 for every 7 [ChargeRougeAlly] Count consumed (max 2)\n- Deal +2% damage using this Skill for every [ChargeRougeAlly] Count consumed\n[EndSkill] Consume [NiddlePinGather] on self equal to (Atk Weight gained from [NiddlePinGather] x 15)",
+          "name": "Bảo mũi khâu lộ quá hả?! Ta sẽ khâu vào mông ngươi!",
+          "desc": "<style=\"highlight\">Với mỗi 2 Cường độ [ChargeRougeAlly] trên bản thân, Sức mạnh Cuối cùng +1 (Tối đa 2)</style>\n[WhenUse] Với mỗi 15 [NiddlePinGather] trên bản thân, nhận Trọng lượng Tấn công +1 (Tối đa 2)\n[WhenUse] Với mỗi Trọng lượng Tấn công vượt quá số mục tiêu thực tế, Sát thương +30% (trong Trận chiến Tập trung, tính theo bộ phận)\n[WhenUse] Tiêu hao tối đa 20 Số lượng [ChargeRougeAlly] của bản thân để áp dụng các hiệu ứng sau:\n- Với mỗi 7 Số lượng [ChargeRougeAlly] đã tiêu hao, Sức mạnh Đồng xu +1 (Tối đa 2)\n- Với mỗi Số lượng [ChargeRougeAlly] đã tiêu hao, Sát thương của Kĩ năng này +2%\n[EndSkill] Tiêu hao [NiddlePinGather] của bản thân bằng (Trọng lượng Tấn công nhận được từ [NiddlePinGather] x 15)",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +3 [ChargeRougeAlly] Count (once per Skill)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 3 (1 lần mỗi kĩ năng)<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Laceration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +3 [ChargeRougeAlly] Count (once per Skill)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 3 (1 lần mỗi kĩ năng)<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Laceration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [NiddlePinAlly]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Gây 3 [NiddlePinAlly]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Inflict 1 [PenetrateTakeDamageUp] next turn</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Gây 1 [PenetrateTakeDamageUp] vào lượt tiếp theo</style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] If target has 5+ [NiddlePinAlly], consume 5 [NiddlePinAlly] on target to inflict [NiddlePinnedAlly] on the said target next turn (counted per target)<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nếu mục tiêu có từ 5 [NiddlePinAlly] trở lên, tiêu hao 5 [NiddlePinAlly] của mục tiêu để gây [NiddlePinnedAlly] cho mục tiêu đó vào lượt tiếp theo (tính theo từng mục tiêu)<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -3500,13 +3500,13 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Gnnnngh...",
-          "desc": "[DuelCounter]\n[StartBattle] Consume 20% HP on self to gain 1 [Enhancement] next turn (once per turn)",
+          "name": "Gừừừ...",
+          "desc": "[DuelCounter]\n[StartBattle] Tiêu hao 20% HP của bản thân để nhận 1 [Enhancement] vào lượt tiếp theo (1 lần mỗi lượt)",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [NiddlePinAlly]"
+                  "desc": "[OnSucceedAttack] Gây 2 [NiddlePinAlly]"
                 }
               ]
             }
@@ -3514,13 +3514,13 @@
         },
         {
           "level": 4,
-          "name": "Gnnnngh...",
-          "desc": "[DuelCounter]\n[StartBattle] Consume 20% HP on self to gain <style=\"highlight\">2 [Enhancement] and +5 [ChargeRougeAlly] Count</style> next turn (once per turn)\n<style=\"highlight\">[WhenUse] Final Power +1 for every 2 [ChargeRougeAlly] Potency on self (max 2)</style>",
+          "name": "Gừừừ...",
+          "desc": "[DuelCounter]\n[StartBattle] Tiêu hao 20% HP của bản thân để nhận <style=\"highlight\">2 [Enhancement] và +5 Số lượng [ChargeRougeAlly]</style> vào lượt tiếp theo (1 lần mỗi lượt)\n<style=\"highlight\">[WhenUse] Với mỗi 2 Cường độ [ChargeRougeAlly] trên bản thân, Sức mạnh Cuối cùng +1 (Tối đa 2)</style>",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [NiddlePinAlly]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Gây 2 [NiddlePinAlly]<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -3533,36 +3533,36 @@
       "levelList": [
         {
           "level": 2,
-          "name": "Double stitching past the side seam? Double-needle! Rejected!",
-          "desc": "[WideAreaRampage]\nOn Hit using this Skill, heal 8% HP\n[WhenUse] Consume all [NeedlekinAlly] on self to apply 1 [PenetrateDamageUp] to this unit and 2 other random allies next turn\n- Prioritizes \"Le Rouge\" Identities (in Deployment Order)",
+          "name": "Hai đường may ngoài đường sườn? Kim đôi! Loại!",
+          "desc": "[WideAreaRampage]\nKhi đánh trúng bằng Kĩ năng này, hồi 8% HP\n[WhenUse] Tiêu hao toàn bộ [NeedlekinAlly] của bản thân để áp dụng 1 [PenetrateDamageUp] cho đơn vị này và 2 đồng minh ngẫu nhiên khác vào lượt tiếp theo\n- Ưu tiên các Bản sắc \"Le Rouge\" (theo Thứ tự Triển khai)",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +1 [ChargeRougeAlly] Count"
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 1"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [NiddlePinAlly]"
+                  "desc": "[OnSucceedAttack] Gây 2 [NiddlePinAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +1 [ChargeRougeAlly] Count"
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 1"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [NiddlePinAlly]"
+                  "desc": "[OnSucceedAttack] Gây 2 [NiddlePinAlly]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain +1 [ChargeRougeAlly] Count"
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 1"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [NiddlePinAlly]"
+                  "desc": "[OnSucceedAttack] Gây 2 [NiddlePinAlly]"
                 }
               ]
             }
