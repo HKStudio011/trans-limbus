@@ -3215,27 +3215,27 @@
       "levelList": [
         {
           "level": 1,
-          "name": "High-speed Stabbing",
-          "desc": "[WhenUse] Gain +2 [Breath] Count",
+          "name": "Đâm Chớp Nhoáng",
+          "desc": "[WhenUse] Số lượng [Breath] tăng thêm 2",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain 2 [Breath]"
+                  "desc": "[OnSucceedAttack] Nhận 2 [Breath]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]"
+                  "desc": "[OnSucceedAttack] Gây 2 [Vibration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[CriticalOnSucceedAttack] Inflict +1 [Vibration] Count"
+                  "desc": "[CriticalOnSucceedAttack] Số lượng [Vibration] tăng thêm 1"
                 }
               ]
             }
@@ -3243,27 +3243,27 @@
         },
         {
           "level": 2,
-          "name": "High-speed Stabbing",
-          "desc": "<style=\"highlight\">[WhenUse] At 6+ ([Breath] Potency on self + [Vibration] Potency on target), Coin Power +1</style>\n[WhenUse] Gain +2 [Breath] Count",
+          "name": "Đâm Chớp Nhoáng",
+          "desc": "<style=\"highlight\">[WhenUse] Khi (Cường độ [Breath] trên bản thân + Cường độ [Vibration] trên mục tiêu) đạt 6+, Sức mạnh Đồng xu +1</style>\n[WhenUse] Số lượng [Breath] tăng thêm 2",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain 2 [Breath]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nhận 2 [Breath]<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Gây 2 [Vibration]<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[CriticalOnSucceedAttack] Inflict +1 [Vibration] Count<style=\"highlight\"></style>"
+                  "desc": "[CriticalOnSucceedAttack] Số lượng [Vibration] tăng thêm 1<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -3271,27 +3271,27 @@
         },
         {
           "level": 4,
-          "name": "High-speed Stabbing",
-          "desc": "[WhenUse] At 6+ ([Breath] Potency on self + [Vibration] Potency on target), Coin Power +1\n<style=\"highlight\">[WhenUse] At 3 [WedgeOffice], Final Power +1</style>\n[WhenUse] Gain +2 [Breath] Count",
+          "name": "Đâm Chớp Nhoáng",
+          "desc": "[WhenUse] Khi (Cường độ [Breath] trên bản thân + Cường độ [Vibration] trên mục tiêu) đạt 6+, Sức mạnh Đồng xu +1\n<style=\"highlight\">[WhenUse] Khi đạt 3 [WedgeOffice], Sức mạnh Cuối cùng +1</style>\n[WhenUse] Số lượng [Breath] tăng thêm 2",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain 2 [Breath]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nhận 2 [Breath]<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Gây 2 [Vibration]<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[CriticalOnSucceedAttack] Inflict +1 [Vibration] Count<style=\"highlight\"></style>"
+                  "desc": "[CriticalOnSucceedAttack] Số lượng [Vibration] tăng thêm 1<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -3304,23 +3304,23 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Sparking Spear",
-          "desc": "[StartBattle] Apply 1 [PenetrateDamageUp] to all allied \"Wedge Office[TabExplain]\" Identities, including this unit (once per turn)\n[WhenUse] If the other Skill in the same Skill Slot is \"High-speed Stabbing\", Discard that Skill\n[WhenUse] Gain +2 [Breath] Count",
+          "name": "Ngọn Giáo Ánh Chớp",
+          "desc": "[StartBattle] Áp dụng 1 [PenetrateDamageUp] cho tất cả Bản sắc đồng minh \"Văn phòng Nêm[TabExplain]\", bao gồm đơn vị này (1 lần mỗi lượt)\n[WhenUse] Nếu Kĩ năng còn lại trong cùng ô Kĩ năng này là \"Đâm Chớp Nhoáng\", Loại bỏ Kĩ năng đó\n[WhenUse] Số lượng [Breath] tăng thêm 2",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain 3 [Breath]"
+                  "desc": "[OnSucceedAttack] Nhận 3 [Breath]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration] and +1 [Vibration] Count"
+                  "desc": "[OnSucceedAttack] Gây 2 [Vibration] và +1 Số lượng [Vibration]"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[CriticalOnSucceedAttack] Kích hoạt [VibrationExplosion]; sau đó, giảm 1 Số lượng [Vibration] của mục tiêu"
                 }
               ]
             }
@@ -3328,23 +3328,23 @@
         },
         {
           "level": 2,
-          "name": "Sparking Spear",
-          "desc": "[StartBattle] Apply 1 [PenetrateDamageUp] to all allied \"Wedge Office[TabExplain]\" Identities, including this unit (once per turn)\n[WhenUse] If the other Skill in the same Skill Slot is \"High-speed Stabbing\", Discard that Skill\n<style=\"highlight\">[WhenUse] At 6+ ([Breath] Potency on self + [Vibration] Potency on target), Coin Power +1</style>\n<style=\"highlight\">[WhenUse] Final Power +1 for every [WedgeOffice] on self (max 3)</style>\n[WhenUse] Gain +2 [Breath] Count",
+          "name": "Ngọn Giáo Ánh Chớp",
+          "desc": "[StartBattle] Áp dụng 1 [PenetrateDamageUp] cho tất cả Bản sắc đồng minh \"Văn phòng Nêm[TabExplain]\", bao gồm đơn vị này (1 lần mỗi lượt)\n[WhenUse] Nếu Kĩ năng còn lại trong cùng ô Kĩ năng này là \"Đâm Chớp Nhoáng\", Loại bỏ Kĩ năng đó\n<style=\"highlight\">[WhenUse] Khi (Cường độ [Breath] trên bản thân + Cường độ [Vibration] trên mục tiêu) đạt 6+, Sức mạnh Đồng xu +1</style>\n<style=\"highlight\">[WhenUse] Sức mạnh Cuối cùng +1 cho mỗi [WedgeOffice] trên bản thân (tối đa 3)</style>\n[WhenUse] Số lượng [Breath] tăng thêm 2",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain 3 [Breath]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nhận 3 [Breath]<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration] and +1 [Vibration] Count<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Gây 2 [Vibration] và +1 Số lượng [Vibration]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1<style=\"highlight\"></style>"
+                  "desc": "[CriticalOnSucceedAttack] Kích hoạt [VibrationExplosion]; sau đó, giảm 1 Số lượng [Vibration] của mục tiêu<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -3352,23 +3352,23 @@
         },
         {
           "level": 4,
-          "name": "Sparking Spear",
-          "desc": "[StartBattle] Apply 1 [PenetrateDamageUp] to all allied \"Wedge Office[TabExplain]\" Identities, including this unit (once per turn)\n[WhenUse] If the other Skill in the same Skill Slot is \"High-speed Stabbing\", Discard that Skill\n<style=\"highlight\">[WhenUse] Coin Power +1 for every 6 ([Breath] Potency on self + [Vibration] Potency on target) (max 2)</style>\n[WhenUse] Final Power +1 for every [WedgeOffice] on self (max 3)\n[WhenUse] Gain +<style=\"highlight\">3</style> [Breath] Count",
+          "name": "Ngọn Giáo Ánh Chớp",
+          "desc": "[StartBattle] Áp dụng 1 [PenetrateDamageUp] cho tất cả Bản sắc đồng minh \"Văn phòng Nêm[TabExplain]\", bao gồm đơn vị này (1 lần mỗi lượt)\n[WhenUse] Nếu Kĩ năng còn lại trong cùng ô Kĩ năng này là \"Đâm Chớp Nhoáng\", Loại bỏ Kĩ năng đó\n<style=\"highlight\">[WhenUse] Sức mạnh Đồng xu +1 cho mỗi 6 (Cường độ [Breath] trên bản thân + Cường độ [Vibration] trên mục tiêu) (tối đa 2)</style>\n[WhenUse] Sức mạnh Cuối cùng +1 cho mỗi [WedgeOffice] trên bản thân (tối đa 3)\n[WhenUse] Nhận +<style=\"highlight\">3</style> Số lượng [Breath]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain 3 [Breath]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nhận 3 [Breath]<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration] and +1 [Vibration] Count<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Gây 2 [Vibration] và +1 Số lượng [Vibration]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1<style=\"highlight\"></style>"
+                  "desc": "[CriticalOnSucceedAttack] Kích hoạt [VibrationExplosion]; sau đó, giảm 1 Số lượng [Vibration] của mục tiêu<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -3381,8 +3381,8 @@
       "levelList": [
         {
           "level": 3,
-          "name": "Transpierce",
-          "desc": "[WhenUse] Final Power +1 for every 4 ([Breath] Potency on self + [Vibration] Potency on target) (max 3)\n[WhenUse] Gain 2 [Breath]\n[WhenUse] Gain +3 [Breath] Count\n\n[ComboSkill]: Dawn Office[TabExplain] Rep Gregor\n- [WhenUse] Gain 1 [ComboWedgeDawn] (once per Skill)",
+          "name": "Xuyên Thấu",
+          "desc": "[WhenUse] Sức mạnh Cuối cùng +1 cho mỗi 4 (Cường độ [Breath] trên bản thân + Cường độ [Vibration] trên mục tiêu) (tối đa 3)\n[WhenUse] Nhận 2 [Breath]\n[WhenUse] Số lượng [Breath] tăng thêm 3\n\n[ComboSkill]: Đại diện Văn phòng Bình minh[TabExplain] Gregor\n- [WhenUse] Nhận 1 [ComboWedgeDawn] (1 lần mỗi Kĩ năng)",
           "coinlist": [
             {
               "coindescs": [
@@ -3390,25 +3390,25 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "If target is in either [Switch_Vibration] or [FusionVibration] states, this Coin deals +50% damage"
+                  "desc": "Nếu mục tiêu đang ở trạng thái [Switch_Vibration] hoặc [FusionVibration], Đồng xu này gây +50% sát thương"
                 },
                 {
-                  "desc": "[OnSucceedAttack] If target isn't in an [Switch_Vibration] state, trigger [Switch_Vibration] into [VibrationCollapse]"
+                  "desc": "[OnSucceedAttack] Nếu mục tiêu không ở trạng thái [Switch_Vibration], kích hoạt [Switch_Vibration] sang [VibrationCollapse]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]"
+                  "desc": "[OnSucceedAttack] Gây 2 [Vibration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Vibration] Count"
+                  "desc": "[OnSucceedAttack] Số lượng [Vibration] tăng thêm 2"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion]; sau đó, giảm 1 Số lượng [Vibration] của mục tiêu"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pierce damage equal to 100% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] Gây sát thương Đâm bằng 100% sát thương cuối cùng của Đồng xu này"
                 },
                 {
-                  "desc": "[ComboSkill]: Dawn Office[TabExplain] Rep Gregor\n- Deal +30% damage\n- [OnSucceedAttack] Inflict +2 [Vibration] Count"
+                  "desc": "[ComboSkill]: Đại diện Văn phòng Bình minh[TabExplain] Gregor\n- Gây +30% sát thương\n- [OnSucceedAttack] Số lượng [Vibration] tăng thêm 2"
                 }
               ]
             }
@@ -3416,8 +3416,8 @@
         },
         {
           "level": 4,
-          "name": "Transpierce",
-          "desc": "<style=\"highlight\">[WhenUse] Deal +([Vibration] Potency x [Vibration] Count on target)% damage (max 100%)</style>\n<style=\"highlight\">[WhenUse] Deal +([Breath] Potency x [Breath] Count on self)% damage on Critical Hit (max 100%)</style>\n[WhenUse] Final Power +1 for every 4 ([Breath] Potency on self + [Vibration] Potency on target) (max <style=\"highlight\">5</style>)\n<style=\"highlight\">[WhenUse] At 3 [WedgeOffice], Clash Power +6</style>\n[WhenUse] Gain 2 [Breath]\n[WhenUse] Gain +3 [Breath] Count\n\n[ComboSkill]: Dawn Office[TabExplain] Rep Gregor\n- [WhenUse] Gain 1 [ComboWedgeDawn] (once per Skill)",
+          "name": "Xuyên Thấu",
+          "desc": "<style=\"highlight\">[WhenUse] Gây +(Cường độ [Vibration] trên mục tiêu x Số lượng [Vibration] trên mục tiêu)% sát thương (tối đa 100%)</style>\n<style=\"highlight\">[WhenUse] Gây +(Cường độ [Breath] trên bản thân x Số lượng [Breath] trên bản thân)% sát thương khi Chí mạng (tối đa 100%)</style>\n[WhenUse] Sức mạnh Cuối cùng +1 cho mỗi 4 (Cường độ [Breath] trên bản thân + Cường độ [Vibration] trên mục tiêu) (tối đa <style=\"highlight\">5</style>)\n<style=\"highlight\">[WhenUse] Khi đạt 3 [WedgeOffice], Sức mạnh Đối kháng +6</style>\n[WhenUse] Nhận 2 [Breath]\n[WhenUse] Số lượng [Breath] tăng thêm 3\n\n[ComboSkill]: Đại diện Văn phòng Bình minh[TabExplain] Gregor\n- [WhenUse] Nhận 1 [ComboWedgeDawn] (1 lần mỗi Kĩ năng)",
           "coinlist": [
             {
               "coindescs": [
@@ -3425,28 +3425,28 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "If target is in either [Switch_Vibration] or [FusionVibration] states, this Coin deals +50% damage<style=\"highlight\"></style>"
+                  "desc": "Nếu mục tiêu đang ở trạng thái [Switch_Vibration] hoặc [FusionVibration], Đồng xu này gây +50% sát thương<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] If target isn't in an [Switch_Vibration] state, trigger [Switch_Vibration] into [VibrationCollapse]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nếu mục tiêu không ở trạng thái [Switch_Vibration], kích hoạt [Switch_Vibration] sang [VibrationCollapse]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Gây 2 [Vibration]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Vibration] Count<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Số lượng [Vibration] tăng thêm 2<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Inflict 2 [PenetrateTakeDamageUp] (once per turn)</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Gây 2 [PenetrateTakeDamageUp] (1 lần mỗi lượt)</style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion]; sau đó, giảm 1 Số lượng [Vibration] của mục tiêu<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pierce damage equal to 100% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] Gây sát thương Đâm bằng 100% sát thương cuối cùng của Đồng xu này"
                 },
                 {
-                  "desc": "[ComboSkill]: Dawn Office[TabExplain] Rep Gregor\n- Deal +30% damage\n- [OnSucceedAttack] Inflict +2 [Vibration] Count<style=\"highlight\"></style>"
+                  "desc": "[ComboSkill]: Đại diện Văn phòng Bình minh[TabExplain] Gregor\n- Gây +30% sát thương\n- [OnSucceedAttack] Số lượng [Vibration] tăng thêm 2<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -3459,16 +3459,16 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Catch Breath",
-          "desc": "[StartBattle] Gain 1 [SupportProtect] (2 times per turn)\n[OnSucceedEvade] \n- Gain 2 [Breath] (3 times per turn)\n- Gain 2 [Agility] next turn (once per turn)",
+          "name": "Lấy Hơi",
+          "desc": "[StartBattle] Nhận 1 [SupportProtect] (2 lần mỗi lượt)\n[OnSucceedEvade] \n- Nhận 2 [Breath] (3 lần mỗi lượt)\n- Nhận 2 [Agility] vào lượt tiếp theo (1 lần mỗi lượt)",
           "coinlist": [
             {}
           ]
         },
         {
           "level": 4,
-          "name": "Catch Breath",
-          "desc": "[StartBattle] Gain 1 [SupportProtect] (2 times per turn)\n<style=\"highlight\">[WhenUse] Coin Power +1 for every 3 [Breath] Potency on self (max 2)</style>\n[OnSucceedEvade] \n- Gain 2 [Breath] (3 times per turn)\n- Gain 2 [Agility] next turn (once per turn)",
+          "name": "Lấy Hơi",
+          "desc": "[StartBattle] Nhận 1 [SupportProtect] (2 lần mỗi lượt)\n<style=\"highlight\">[WhenUse] Sức mạnh Đồng xu +1 cho mỗi 3 Cường độ [Breath] trên bản thân (tối đa 2)</style>\n[OnSucceedEvade] \n- Nhận 2 [Breath] (3 lần mỗi lượt)\n- Nhận 2 [Agility] vào lượt tiếp theo (1 lần mỗi lượt)",
           "coinlist": [
             {}
           ]
@@ -3480,39 +3480,39 @@
       "levelList": [
         {
           "level": 3,
-          "name": "Assume Wedge Formation",
-          "desc": "[CantDuel]\n[WhenUse] At 8+ [Breath] Potency, Coin Power +1\n[WhenUse] If target has 8+ [Vibration] Potency, Final Power +1\n[WhenUse] Gain +3 [Breath] Count\n[EndSkill]\n- Consume 25 [ComboWedge] on self\n- Apply 1 [PenetrateResultUp] next turn to other allied \"Wedge Office[TabExplain]\" Identities\n- Gain 1 [ComboWedgeDawn]",
+          "name": "Triển khai Đội hình Nêm",
+          "desc": "[CantDuel]\n[WhenUse] Khi Cường độ [Breath] đạt 8+, Sức mạnh Đồng xu +1\n[WhenUse] Nếu mục tiêu có 8+ Cường độ [Vibration], Sức mạnh Cuối cùng +1\n[WhenUse] Số lượng [Breath] tăng thêm 3\n[EndSkill]\n- Tiêu hao 25 [ComboWedge] trên bản thân\n- Áp dụng 1 [PenetrateResultUp] cho các Bản sắc đồng minh \"Văn phòng Nêm[TabExplain]\" khác vào lượt tiếp theo\n- Nhận 1 [ComboWedgeDawn]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +3 [Vibration] Count"
+                  "desc": "[OnSucceedAttack] Số lượng [Vibration] tăng thêm 3"
                 },
                 {
-                  "desc": "[ComboSkill]: Wedge Office[TabExplain] Fixer Don Quixote\n- Deal +30% damage\n- On final Coin Hit, trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[ComboSkill]: Fixer Văn phòng Nêm[TabExplain] Don Quixote\n- Gây +30% sát thương\n- Khi Đồng xu cuối cùng đánh trúng, kích hoạt [VibrationExplosion]; sau đó, giảm 1 Số lượng [Vibration] của mục tiêu"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]"
+                  "desc": "[OnSucceedAttack] Gây 2 [Vibration]"
                 },
                 {
-                  "desc": "[ComboSkill]: Wedge Office[TabExplain] Fixer Sinclair\n- Deal +30% damage\n- On final Coin Hit, trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[ComboSkill]: Fixer Văn phòng Nêm[TabExplain] Sinclair\n- Gây +30% sát thương\n- Khi Đồng xu cuối cùng đánh trúng, kích hoạt [VibrationExplosion]; sau đó, giảm 1 Số lượng [Vibration] của mục tiêu"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "Deal +30% damage on Critical Hit"
+                  "desc": "Gây +30% sát thương khi Chí mạng"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]"
+                  "desc": "[OnSucceedAttack] Gây 2 [Vibration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion]; sau đó, giảm 1 Số lượng [Vibration] của mục tiêu"
                 }
               ]
             }
@@ -3525,54 +3525,54 @@
       "levelList": [
         {
           "level": 3,
-          "name": "... All units, engage for collision.",
-          "desc": "[WhenUse] Coin Power +1 for every 8 [Breath] Potency on self (max 2)\n[WhenUse] Final Power +1 for every 8 [Vibration] Potency on target (max 2)\n[WhenUse]\n- Gain +3 [Breath] Count\n- Gain Atk Weight equal to the number of other non-immobilized[TabExplain] allied \"Wedge Office[TabExplain]\" Identities (max 2)\n[WhenUse] Deal +60% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Part)\n[EndSkill]\n- Consume all [ComboWedgeDawn] on self",
+          "name": "... Toàn quân, chuẩn bị va chạm.",
+          "desc": "[WhenUse] Sức mạnh Đồng xu +1 cho mỗi 8 Cường độ [Breath] trên bản thân (tối đa 2)\n[WhenUse] Sức mạnh Cuối cùng +1 cho mỗi 8 Cường độ [Vibration] trên mục tiêu (tối đa 2)\n[WhenUse]\n- Số lượng [Breath] tăng thêm 3\n- Nhận Trọng lượng Tấn công bằng số Bản sắc đồng minh \"Văn phòng Nêm[TabExplain]\" khác không bị bất động[TabExplain] (tối đa 2)\n[WhenUse] Gây +60% sát thương cho mỗi Trọng lượng Tấn công vượt quá số mục tiêu thực tế (trong Trận chiến Tập trung, tính theo Bộ phận)\n[EndSkill]\n- Tiêu hao toàn bộ [ComboWedgeDawn] trên bản thân",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +3 [Vibration] Count"
+                  "desc": "[OnSucceedAttack] Số lượng [Vibration] tăng thêm 3"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [FusionVibration] into [VibrationCollapse]"
+                  "desc": "[OnSucceedAttack] Kích hoạt [FusionVibration] sang [VibrationCollapse]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pierce damage equal to 15% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] Gây sát thương Đâm bằng 15% sát thương cuối cùng của Đồng xu này"
                 },
                 {
-                  "desc": "[ComboSkill]: Dawn Office[TabExplain] Fixer Faust\n- Deal +20% damage\n- [OnSucceedAttack] Inflict 3 [Combustion]\n- [OnSucceedAttack] Trigger [Switch_Vibration] into [VibrationIgnition]"
+                  "desc": "[ComboSkill]: Fixer Văn phòng Bình minh[TabExplain] Faust\n- Gây +20% sát thương\n- [OnSucceedAttack] Gây 3 [Combustion]\n- [OnSucceedAttack] Kích hoạt [Switch_Vibration] sang [VibrationIgnition]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Vibration]"
+                  "desc": "[OnSucceedAttack] Gây 1 [Vibration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pierce damage equal to 15% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] Gây sát thương Đâm bằng 15% sát thương cuối cùng của Đồng xu này"
                 },
                 {
-                  "desc": "[ComboSkill]: Wedge Office[TabExplain] Fixer Don Quixote\n- Deal +20% damage on Critical Hit\n- [OnSucceedAttack] Inflict 2 [Vibration]"
+                  "desc": "[ComboSkill]: Fixer Văn phòng Nêm[TabExplain] Don Quixote\n- Gây +20% sát thương khi Chí mạng\n- [OnSucceedAttack] Gây 2 [Vibration]"
                 },
                 {
-                  "desc": "[ComboSkill]: Wedge Office[TabExplain] Fixer Sinclair\n- Deal +20% damage on Critical Hit\n- [OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[ComboSkill]: Fixer Văn phòng Nêm[TabExplain] Sinclair\n- Gây +20% sát thương khi Chí mạng\n- [OnSucceedAttack] Kích hoạt [VibrationExplosion]; sau đó, giảm 1 Số lượng [Vibration] của mục tiêu"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]"
+                  "desc": "[OnSucceedAttack] Gây 2 [Vibration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion]; sau đó, giảm 1 Số lượng [Vibration] của mục tiêu"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pierce damage equal to 15% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] Gây sát thương Đâm bằng 15% sát thương cuối cùng của Đồng xu này"
                 },
                 {
-                  "desc": "[ComboSkill]: Dawn Office[TabExplain] Rep Gregor\n- Deal +20% damage\n- [OnSucceedAttack] Inflict 2 [Combustion]\n- [OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1\n- [OnSucceedAttack] Activate [Combustion] on target. Target loses 1 [Combustion] Count"
+                  "desc": "[ComboSkill]: Đại diện Văn phòng Bình minh[TabExplain] Gregor\n- Gây +20% sát thương\n- [OnSucceedAttack] Gây 2 [Combustion]\n- [OnSucceedAttack] Kích hoạt [VibrationExplosion]; sau đó, giảm 1 Số lượng [Vibration] của mục tiêu\n- [OnSucceedAttack] Kích hoạt [Combustion] trên mục tiêu. Mục tiêu mất 1 Số lượng [Combustion]"
                 }
               ]
             }
@@ -3585,54 +3585,54 @@
       "levelList": [
         {
           "level": 3,
-          "name": "The Wedge in the Wake of Dawnbreak",
-          "desc": "[WhenUse] Coin Power +1 for every 8 [Breath] Potency on self (max 2)\n[WhenUse] Final Power +1 for every 8 [Vibration] Potency on target (max 2)\n[WhenUse]\n- Gain +3 [Breath] Count\n- Gain Atk Weight equal to the number of other non-immobilized[TabExplain] allied \"Wedge Office[TabExplain]\" Identities (max 2)\n[WhenUse] Deal +60% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Part)\n[WinDuel] Trigger [FusionVibration] into [VibrationCollapse]\n[EndSkill]\n- Consume all [ComboWedgeDawn] on self",
+          "name": "Nêm Xuyên Phá Sau Rạng Đông",
+          "desc": "[WhenUse] Sức mạnh Đồng xu +1 cho mỗi 8 Cường độ [Breath] trên bản thân (tối đa 2)\n[WhenUse] Sức mạnh Cuối cùng +1 cho mỗi 8 Cường độ [Vibration] trên mục tiêu (tối đa 2)\n[WhenUse]\n- Số lượng [Breath] tăng thêm 3\n- Nhận Trọng lượng Tấn công bằng số Bản sắc đồng minh \"Văn phòng Nêm[TabExplain]\" khác không bị bất động[TabExplain] (tối đa 2)\n[WhenUse] Gây +60% sát thương cho mỗi Trọng lượng Tấn công vượt quá số mục tiêu thực tế (trong Trận chiến Tập trung, tính theo Bộ phận)\n[WinDuel] Kích hoạt [FusionVibration] sang [VibrationCollapse]\n[EndSkill]\n- Tiêu hao toàn bộ [ComboWedgeDawn] trên bản thân",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +3 [Vibration] Count"
+                  "desc": "[OnSucceedAttack] Số lượng [Vibration] tăng thêm 3"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pierce damage equal to 20% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] Gây sát thương Đâm bằng 20% sát thương cuối cùng của Đồng xu này"
                 },
                 {
-                  "desc": "[ComboSkill]: Dawn Office[TabExplain] Fixer Faust\n- Deal +20% damage\n- [OnSucceedAttack] Inflict 3 [Combustion]\n- [OnSucceedAttack] Trigger [Switch_Vibration] into [VibrationIgnition]"
+                  "desc": "[ComboSkill]: Fixer Văn phòng Bình minh[TabExplain] Faust\n- Gây +20% sát thương\n- [OnSucceedAttack] Gây 3 [Combustion]\n- [OnSucceedAttack] Kích hoạt [Switch_Vibration] sang [VibrationIgnition]"
                 },
                 {
-                  "desc": "[ComboSkill]: Dawn Office[TabExplain] Rep Gregor\n- Deal +20% damage\n- [OnSucceedAttack] Inflict 2 [Combustion]\n- [OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1\n- [OnSucceedAttack] Activate [Combustion] on target. Target loses 1 [Combustion] Count"
+                  "desc": "[ComboSkill]: Đại diện Văn phòng Bình minh[TabExplain] Gregor\n- Gây +20% sát thương\n- [OnSucceedAttack] Gây 2 [Combustion]\n- [OnSucceedAttack] Kích hoạt [VibrationExplosion]; sau đó, giảm 1 Số lượng [Vibration] của mục tiêu\n- [OnSucceedAttack] Kích hoạt [Combustion] trên mục tiêu. Mục tiêu mất 1 Số lượng [Combustion]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Vibration]"
+                  "desc": "[OnSucceedAttack] Gây 1 [Vibration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pierce damage equal to 20% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] Gây sát thương Đâm bằng 20% sát thương cuối cùng của Đồng xu này"
                 },
                 {
-                  "desc": "[ComboSkill]: Wedge Office[TabExplain] Fixer Don Quixote\n- Deal +20% damage on Critical Hit\n- [OnSucceedAttack] Inflict 2 [Vibration]"
+                  "desc": "[ComboSkill]: Fixer Văn phòng Nêm[TabExplain] Don Quixote\n- Gây +20% sát thương khi Chí mạng\n- [OnSucceedAttack] Gây 2 [Vibration]"
                 },
                 {
-                  "desc": "[ComboSkill]: Wedge Office[TabExplain] Fixer Sinclair\n- Deal +20% damage on Critical Hit\n- [OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[ComboSkill]: Fixer Văn phòng Nêm[TabExplain] Sinclair\n- Gây +20% sát thương khi Chí mạng\n- [OnSucceedAttack] Kích hoạt [VibrationExplosion]; sau đó, giảm 1 Số lượng [Vibration] của mục tiêu"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "Deal +100% damage on Critical Hit"
+                  "desc": "Gây +100% sát thương khi Chí mạng"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]"
+                  "desc": "[OnSucceedAttack] Gây 2 [Vibration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion]; sau đó, giảm 1 Số lượng [Vibration] của mục tiêu"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pierce damage equal to 20% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] Gây sát thương Đâm bằng 20% sát thương cuối cùng của Đồng xu này"
                 }
               ]
             }
@@ -3645,8 +3645,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Step Aside.",
-          "desc": "[DuelCounter]\n[SupportProtect] Exclusive Skill\n[WhenUse] Clash Power +1 for every 20% missing HP on self (max 4)\n[WhenUse]\n- This unit and the ally this unit used [SupportProtect] on heal 5 SP\n- Gain Shield equal to 15% HP (once per turn)",
+          "name": "Bước Sang Một Bên.",
+          "desc": "[DuelCounter]\nKĩ năng chuyên biệt của [SupportProtect]\n[WhenUse] Sức mạnh Đối kháng +1 cho mỗi 20% HP đã mất của bản thân (tối đa 4)\n[WhenUse]\n- Đơn vị này và đồng minh được đơn vị này dùng [SupportProtect] lên hồi 5 Tinh thần (SP)\n- Nhận Lá chắn bằng 15% HP (1 lần mỗi lượt)",
           "coinlist": [
             {
               "coindescs": [
@@ -3654,10 +3654,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Vibration]"
+                  "desc": "[OnSucceedAttack] Gây 1 [Vibration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Gain 2 [Breath]"
+                  "desc": "[OnSucceedAttack] Nhận 2 [Breath]"
                 }
               ]
             },
@@ -3667,10 +3667,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Vibration]"
+                  "desc": "[OnSucceedAttack] Gây 1 [Vibration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Gain 2 [Breath]"
+                  "desc": "[OnSucceedAttack] Nhận 2 [Breath]"
                 }
               ]
             }
