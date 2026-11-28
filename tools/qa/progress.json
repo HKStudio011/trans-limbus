@@ -6154,6 +6154,47 @@
     "LimtochessUI.json"
    ],
    "note": "Update 28/11: dich 967 chuoi trong 1024 record; 0 ERROR; numeric diffs=0; WARN chi la ten hien thi trong []"
+  },
+  {
+   "ts": "2026-11-28T11:26:22.088Z",
+   "action": "claim",
+   "files": [
+    "DungeonArea-a1c5p3.json",
+    "DungeonArea-a1c8p2.json",
+    "DungeonArea1-1.json",
+    "DungeonArea1-2.json",
+    "DungeonArea1-3.json",
+    "DungeonArea1-4.json",
+    "DungeonName_Event.json",
+    "DungeonNode-a1c5p1.json",
+    "DungeonNode-a1c5p2.json",
+    "DungeonNode-a1c5p3.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-11-28T14:43:07.805Z",
+   "action": "skip",
+   "files": [
+    "DungeonNode-a1c5p1.json",
+    "DungeonNode-a1c5p2.json",
+    "DungeonNode-a1c5p3.json"
+   ],
+   "note": "File {} khong co chuoi; ban update hien tai khong con nguon EN/KR/JP; khong them dataList"
+  },
+  {
+   "ts": "2026-11-28T15:43:08.078Z",
+   "action": "done",
+   "files": [
+    "DungeonArea-a1c5p3.json",
+    "DungeonArea-a1c8p2.json",
+    "DungeonArea1-1.json",
+    "DungeonArea1-2.json",
+    "DungeonArea1-3.json",
+    "DungeonArea1-4.json",
+    "DungeonName_Event.json"
+   ],
+   "note": "Batch167: QA 7 DungeonArea/DungeonName; 8 chuoi sua; skip 3 file {} khong con nguon; tat ca OK"
   }
  ],
  "files": {
@@ -12559,72 +12600,202 @@
   "DungeonArea-a1c5p3.json": {
    "group": "story",
    "size": 1040,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-28T11:26:22.083Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-28T15:43:08.075Z",
+     "action": "done",
+     "note": "Batch167: QA 7 DungeonArea/DungeonName; 8 chuoi sua; skip 3 file {} khong con nguon; tat ca OK"
+    }
+   ],
+   "started": "2026-11-28T11:26:22.083Z",
+   "finished": "2026-11-28T15:43:08.075Z",
+   "note": "Batch167: QA 7 DungeonArea/DungeonName; 8 chuoi sua; skip 3 file {} khong con nguon; tat ca OK"
   },
   "DungeonArea-a1c8p2.json": {
    "group": "story",
    "size": 1211,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-28T11:26:22.083Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-28T15:43:08.075Z",
+     "action": "done",
+     "note": "Batch167: QA 7 DungeonArea/DungeonName; 8 chuoi sua; skip 3 file {} khong con nguon; tat ca OK"
+    }
+   ],
+   "started": "2026-11-28T11:26:22.083Z",
+   "finished": "2026-11-28T15:43:08.075Z",
+   "note": "Batch167: QA 7 DungeonArea/DungeonName; 8 chuoi sua; skip 3 file {} khong con nguon; tat ca OK"
   },
   "DungeonArea1-1.json": {
    "group": "story",
    "size": 1873,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-28T11:26:22.083Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-28T15:43:08.075Z",
+     "action": "done",
+     "note": "Batch167: QA 7 DungeonArea/DungeonName; 8 chuoi sua; skip 3 file {} khong con nguon; tat ca OK"
+    }
+   ],
+   "started": "2026-11-28T11:26:22.083Z",
+   "finished": "2026-11-28T15:43:08.075Z",
+   "note": "Batch167: QA 7 DungeonArea/DungeonName; 8 chuoi sua; skip 3 file {} khong con nguon; tat ca OK"
   },
   "DungeonArea1-2.json": {
    "group": "story",
    "size": 3030,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-28T11:26:22.083Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-28T15:43:08.075Z",
+     "action": "done",
+     "note": "Batch167: QA 7 DungeonArea/DungeonName; 8 chuoi sua; skip 3 file {} khong con nguon; tat ca OK"
+    }
+   ],
+   "started": "2026-11-28T11:26:22.083Z",
+   "finished": "2026-11-28T15:43:08.075Z",
+   "note": "Batch167: QA 7 DungeonArea/DungeonName; 8 chuoi sua; skip 3 file {} khong con nguon; tat ca OK"
   },
   "DungeonArea1-3.json": {
    "group": "story",
    "size": 3088,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-28T11:26:22.083Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-28T15:43:08.075Z",
+     "action": "done",
+     "note": "Batch167: QA 7 DungeonArea/DungeonName; 8 chuoi sua; skip 3 file {} khong con nguon; tat ca OK"
+    }
+   ],
+   "started": "2026-11-28T11:26:22.083Z",
+   "finished": "2026-11-28T15:43:08.075Z",
+   "note": "Batch167: QA 7 DungeonArea/DungeonName; 8 chuoi sua; skip 3 file {} khong con nguon; tat ca OK"
   },
   "DungeonArea1-4.json": {
    "group": "story",
    "size": 737,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-28T11:26:22.083Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-28T15:43:08.075Z",
+     "action": "done",
+     "note": "Batch167: QA 7 DungeonArea/DungeonName; 8 chuoi sua; skip 3 file {} khong con nguon; tat ca OK"
+    }
+   ],
+   "started": "2026-11-28T11:26:22.083Z",
+   "finished": "2026-11-28T15:43:08.075Z",
+   "note": "Batch167: QA 7 DungeonArea/DungeonName; 8 chuoi sua; skip 3 file {} khong con nguon; tat ca OK"
   },
   "DungeonName_Event.json": {
    "group": "story",
    "size": 1221,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-28T11:26:22.083Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-28T15:43:08.075Z",
+     "action": "done",
+     "note": "Batch167: QA 7 DungeonArea/DungeonName; 8 chuoi sua; skip 3 file {} khong con nguon; tat ca OK"
+    }
+   ],
+   "started": "2026-11-28T11:26:22.083Z",
+   "finished": "2026-11-28T15:43:08.075Z",
+   "note": "Batch167: QA 7 DungeonArea/DungeonName; 8 chuoi sua; skip 3 file {} khong con nguon; tat ca OK"
   },
   "DungeonNode-a1c5p1.json": {
    "group": "story",
    "size": 2,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "skipped",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-28T11:26:22.083Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-28T14:43:07.792Z",
+     "action": "skip",
+     "note": "File {} khong co chuoi; ban update hien tai khong con nguon EN/KR/JP; khong them dataList"
+    }
+   ],
+   "started": "2026-11-28T11:26:22.083Z",
+   "finished": "2026-11-28T14:43:07.792Z",
+   "note": "File {} khong co chuoi; ban update hien tai khong con nguon EN/KR/JP; khong them dataList"
   },
   "DungeonNode-a1c5p2.json": {
    "group": "story",
    "size": 2,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "skipped",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-28T11:26:22.083Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-28T14:43:07.792Z",
+     "action": "skip",
+     "note": "File {} khong co chuoi; ban update hien tai khong con nguon EN/KR/JP; khong them dataList"
+    }
+   ],
+   "started": "2026-11-28T11:26:22.083Z",
+   "finished": "2026-11-28T14:43:07.792Z",
+   "note": "File {} khong co chuoi; ban update hien tai khong con nguon EN/KR/JP; khong them dataList"
   },
   "DungeonNode-a1c5p3.json": {
    "group": "story",
    "size": 2,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "skipped",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-28T11:26:22.083Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-28T14:43:07.792Z",
+     "action": "skip",
+     "note": "File {} khong co chuoi; ban update hien tai khong con nguon EN/KR/JP; khong them dataList"
+    }
+   ],
+   "started": "2026-11-28T11:26:22.083Z",
+   "finished": "2026-11-28T14:43:07.792Z",
+   "note": "File {} khong co chuoi; ban update hien tai khong con nguon EN/KR/JP; khong them dataList"
   },
   "DungeonNode1-1.json": {
    "group": "story",
@@ -46154,5 +46325,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-11-28T06:12:17.102Z"
+ "updated": "2026-11-28T15:43:08.078Z"
 }
