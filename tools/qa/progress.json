@@ -6195,6 +6195,34 @@
     "DungeonName_Event.json"
    ],
    "note": "Batch167: QA 7 DungeonArea/DungeonName; 8 chuoi sua; skip 3 file {} khong con nguon; tat ca OK"
+  },
+  {
+   "ts": "2026-11-28T17:37:16.025Z",
+   "action": "claim",
+   "files": [
+    "DungeonNode1-1.json",
+    "DungeonNode1-2.json",
+    "DungeonNode1-3.json",
+    "DungeonNode1-4.json",
+    "DungeonNode1-5.json",
+    "DungeonNode1-7.json",
+    "DungeonNode1-8.json",
+    "DungeonNode91-14.json",
+    "DungeonNode91-15.json",
+    "DungeonNode91-18.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-11-28T19:51:29.137Z",
+   "action": "done",
+   "files": [
+    "DungeonNode1-8.json",
+    "DungeonNode91-14.json",
+    "DungeonNode91-15.json",
+    "DungeonNode91-18.json"
+   ],
+   "note": "Batch168 nhom C: QA 4 DungeonNode; 28 chuoi sua; tat ca OK"
   }
  ],
  "files": {
@@ -12800,72 +12828,160 @@
   "DungeonNode1-1.json": {
    "group": "story",
    "size": 12485,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-28T17:37:16.023Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-11-28T17:37:16.023Z"
   },
   "DungeonNode1-2.json": {
    "group": "story",
    "size": 12777,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-28T17:37:16.023Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-11-28T17:37:16.023Z"
   },
   "DungeonNode1-3.json": {
    "group": "story",
    "size": 21230,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-28T17:37:16.023Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-11-28T17:37:16.023Z"
   },
   "DungeonNode1-4.json": {
    "group": "story",
    "size": 17980,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-28T17:37:16.023Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-11-28T17:37:16.023Z"
   },
   "DungeonNode1-5.json": {
    "group": "story",
    "size": 14219,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-28T17:37:16.023Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-11-28T17:37:16.023Z"
   },
   "DungeonNode1-7.json": {
    "group": "story",
    "size": 3631,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-28T17:37:16.023Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-11-28T17:37:16.023Z"
   },
   "DungeonNode1-8.json": {
    "group": "story",
    "size": 8961,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-28T17:37:16.023Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-28T19:51:29.131Z",
+     "action": "done",
+     "note": "Batch168 nhom C: QA 4 DungeonNode; 28 chuoi sua; tat ca OK"
+    }
+   ],
+   "started": "2026-11-28T17:37:16.023Z",
+   "finished": "2026-11-28T19:51:29.131Z",
+   "note": "Batch168 nhom C: QA 4 DungeonNode; 28 chuoi sua; tat ca OK"
   },
   "DungeonNode91-14.json": {
    "group": "story",
    "size": 1691,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-28T17:37:16.023Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-28T19:51:29.131Z",
+     "action": "done",
+     "note": "Batch168 nhom C: QA 4 DungeonNode; 28 chuoi sua; tat ca OK"
+    }
+   ],
+   "started": "2026-11-28T17:37:16.023Z",
+   "finished": "2026-11-28T19:51:29.131Z",
+   "note": "Batch168 nhom C: QA 4 DungeonNode; 28 chuoi sua; tat ca OK"
   },
   "DungeonNode91-15.json": {
    "group": "story",
    "size": 5283,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-28T17:37:16.023Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-28T19:51:29.131Z",
+     "action": "done",
+     "note": "Batch168 nhom C: QA 4 DungeonNode; 28 chuoi sua; tat ca OK"
+    }
+   ],
+   "started": "2026-11-28T17:37:16.023Z",
+   "finished": "2026-11-28T19:51:29.131Z",
+   "note": "Batch168 nhom C: QA 4 DungeonNode; 28 chuoi sua; tat ca OK"
   },
   "DungeonNode91-18.json": {
    "group": "story",
    "size": 2923,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-28T17:37:16.023Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-28T19:51:29.131Z",
+     "action": "done",
+     "note": "Batch168 nhom C: QA 4 DungeonNode; 28 chuoi sua; tat ca OK"
+    }
+   ],
+   "started": "2026-11-28T17:37:16.023Z",
+   "finished": "2026-11-28T19:51:29.131Z",
+   "note": "Batch168 nhom C: QA 4 DungeonNode; 28 chuoi sua; tat ca OK"
   },
   "DungeonNode91-20.json": {
    "group": "story",
@@ -46325,5 +46441,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-11-28T15:43:08.078Z"
+ "updated": "2026-11-28T19:51:29.137Z"
 }
