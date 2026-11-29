@@ -6277,6 +6277,33 @@
     "RailwayDungeonUI_1001.json"
    ],
    "note": "Batch169 nhom Railway: QA 3 file; 15 chuoi sua; het lech dong; WARN con lai chi la ten hien thi [Ty le Khuc xa]"
+  },
+  {
+   "ts": "2026-11-29T05:13:58.633Z",
+   "action": "claim",
+   "files": [
+    "RailwayDungeonUI_1002.json",
+    "RailwayDungeonUI_2.json",
+    "RailwayDungeonUI_3.json",
+    "RailwayDungeonUI_4.json",
+    "RailwayDungeonUI_5.json",
+    "RailwayDungeonUI_6.json",
+    "StageChapterText-a1c7p1.json",
+    "StageNode-a1c10p1.json",
+    "StageNode-a1c10p3.json",
+    "StageNode-a1c5p1.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-11-29T06:43:02.442Z",
+   "action": "done",
+   "files": [
+    "RailwayDungeonUI_1002.json",
+    "RailwayDungeonUI_2.json",
+    "RailwayDungeonUI_3.json"
+   ],
+   "note": "Batch170 nhom A: QA 3 RailwayUI; 38 chuoi sua; 0 ERROR/WARN; da xu ly lech dong"
   }
  ],
  "files": {
@@ -21245,44 +21272,101 @@
   "RailwayDungeonUI_1002.json": {
    "group": "story",
    "size": 1704,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-29T05:13:58.631Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-29T06:43:02.435Z",
+     "action": "done",
+     "note": "Batch170 nhom A: QA 3 RailwayUI; 38 chuoi sua; 0 ERROR/WARN; da xu ly lech dong"
+    }
+   ],
+   "started": "2026-11-29T05:13:58.631Z",
+   "finished": "2026-11-29T06:43:02.435Z",
+   "note": "Batch170 nhom A: QA 3 RailwayUI; 38 chuoi sua; 0 ERROR/WARN; da xu ly lech dong"
   },
   "RailwayDungeonUI_2.json": {
    "group": "story",
    "size": 9348,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-29T05:13:58.631Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-29T06:43:02.435Z",
+     "action": "done",
+     "note": "Batch170 nhom A: QA 3 RailwayUI; 38 chuoi sua; 0 ERROR/WARN; da xu ly lech dong"
+    }
+   ],
+   "started": "2026-11-29T05:13:58.631Z",
+   "finished": "2026-11-29T06:43:02.435Z",
+   "note": "Batch170 nhom A: QA 3 RailwayUI; 38 chuoi sua; 0 ERROR/WARN; da xu ly lech dong"
   },
   "RailwayDungeonUI_3.json": {
    "group": "story",
    "size": 2285,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-29T05:13:58.631Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-29T06:43:02.435Z",
+     "action": "done",
+     "note": "Batch170 nhom A: QA 3 RailwayUI; 38 chuoi sua; 0 ERROR/WARN; da xu ly lech dong"
+    }
+   ],
+   "started": "2026-11-29T05:13:58.631Z",
+   "finished": "2026-11-29T06:43:02.435Z",
+   "note": "Batch170 nhom A: QA 3 RailwayUI; 38 chuoi sua; 0 ERROR/WARN; da xu ly lech dong"
   },
   "RailwayDungeonUI_4.json": {
    "group": "story",
    "size": 4886,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-29T05:13:58.631Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-11-29T05:13:58.631Z"
   },
   "RailwayDungeonUI_5.json": {
    "group": "story",
    "size": 4695,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-29T05:13:58.631Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-11-29T05:13:58.631Z"
   },
   "RailwayDungeonUI_6.json": {
    "group": "story",
    "size": 3985,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-29T05:13:58.631Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-11-29T05:13:58.631Z"
   },
   "RecordMemoryEvent.json": {
    "group": "other",
@@ -24046,9 +24130,15 @@
   "StageChapterText-a1c7p1.json": {
    "group": "story",
    "size": 275,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-29T05:13:58.631Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-11-29T05:13:58.631Z"
   },
   "StageChapterText.json": {
    "group": "story",
@@ -24080,23 +24170,41 @@
   "StageNode-a1c10p1.json": {
    "group": "story",
    "size": 296,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-29T05:13:58.631Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-11-29T05:13:58.631Z"
   },
   "StageNode-a1c10p3.json": {
    "group": "story",
    "size": 87,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-29T05:13:58.631Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-11-29T05:13:58.631Z"
   },
   "StageNode-a1c5p1.json": {
    "group": "story",
    "size": 8773,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-29T05:13:58.631Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-11-29T05:13:58.631Z"
   },
   "StageNode-a1c5p2.json": {
    "group": "story",
@@ -46667,5 +46775,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-11-29T04:30:11.570Z"
+ "updated": "2026-11-29T06:43:02.442Z"
 }
