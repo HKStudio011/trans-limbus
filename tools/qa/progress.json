@@ -6395,6 +6395,15 @@
     "StageNode1-0.json"
    ],
    "note": "Batch172 nhom A: QA 5 StageNode; 21 chuoi sua; tat ca OK"
+  },
+  {
+   "ts": "2026-11-30T14:22:59.447Z",
+   "action": "done",
+   "files": [
+    "StageNode1-4.json",
+    "StageNode91-10.json"
+   ],
+   "note": "Batch172 nhom C: QA StageNode1-4/91-10; 55 chuoi sua; tat ca OK"
   }
  ],
  "files": {
@@ -24688,28 +24697,42 @@
   "StageNode1-4.json": {
    "group": "story",
    "size": 25208,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-11-30T11:48:49.687Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-11-30T14:22:59.444Z",
+     "action": "done",
+     "note": "Batch172 nhom C: QA StageNode1-4/91-10; 55 chuoi sua; tat ca OK"
     }
    ],
-   "started": "2026-11-30T11:48:49.687Z"
+   "started": "2026-11-30T11:48:49.687Z",
+   "finished": "2026-11-30T14:22:59.444Z",
+   "note": "Batch172 nhom C: QA StageNode1-4/91-10; 55 chuoi sua; tat ca OK"
   },
   "StageNode91-10.json": {
    "group": "story",
    "size": 1451,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-11-30T11:48:49.687Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-11-30T14:22:59.444Z",
+     "action": "done",
+     "note": "Batch172 nhom C: QA StageNode1-4/91-10; 55 chuoi sua; tat ca OK"
     }
    ],
-   "started": "2026-11-30T11:48:49.687Z"
+   "started": "2026-11-30T11:48:49.687Z",
+   "finished": "2026-11-30T14:22:59.444Z",
+   "note": "Batch172 nhom C: QA StageNode1-4/91-10; 55 chuoi sua; tat ca OK"
   },
   "StageNode91-11.json": {
    "group": "story",
@@ -47140,5 +47163,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-11-30T14:04:02.923Z"
+ "updated": "2026-11-30T14:22:59.447Z"
 }
