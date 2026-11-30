@@ -6325,6 +6325,35 @@
     "StageNode-a1c5p1.json"
    ],
    "note": "Batch170 nhom Stage: QA 4 file; 36 chuoi sua; 0 ERROR/WARN; da xu ly lech dong 10503"
+  },
+  {
+   "ts": "2026-11-30T07:47:05.098Z",
+   "action": "claim",
+   "files": [
+    "StageNode-a1c5p2.json",
+    "StageNode-a1c5p3.json",
+    "StageNode-a1c6p1.json",
+    "StageNode-a1c6p2.json",
+    "StageNode-a1c6p3.json",
+    "StageNode-a1c7p1.json",
+    "StageNode-a1c7p2.json",
+    "StageNode-a1c7p3.json",
+    "StageNode-a1c8p1.json",
+    "StageNode-a1c8p2.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-11-30T09:14:18.656Z",
+   "action": "done",
+   "files": [
+    "StageNode-a1c7p1.json",
+    "StageNode-a1c7p2.json",
+    "StageNode-a1c7p3.json",
+    "StageNode-a1c8p1.json",
+    "StageNode-a1c8p2.json"
+   ],
+   "note": "Batch171 nhom B: QA 5 StageNode; 23 chuoi sua; 0 ERROR; WARN con lai tieu de da dich trong <...>"
   }
  ],
  "files": {
@@ -24279,72 +24308,167 @@
   "StageNode-a1c5p2.json": {
    "group": "story",
    "size": 7458,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-30T07:47:05.096Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-11-30T07:47:05.096Z"
   },
   "StageNode-a1c5p3.json": {
    "group": "story",
    "size": 428,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-30T07:47:05.096Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-11-30T07:47:05.096Z"
   },
   "StageNode-a1c6p1.json": {
    "group": "story",
    "size": 1856,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-30T07:47:05.096Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-11-30T07:47:05.096Z"
   },
   "StageNode-a1c6p2.json": {
    "group": "story",
    "size": 1249,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-30T07:47:05.096Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-11-30T07:47:05.096Z"
   },
   "StageNode-a1c6p3.json": {
    "group": "story",
    "size": 1373,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-30T07:47:05.096Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-11-30T07:47:05.096Z"
   },
   "StageNode-a1c7p1.json": {
    "group": "story",
    "size": 3413,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-30T07:47:05.096Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-30T09:14:18.649Z",
+     "action": "done",
+     "note": "Batch171 nhom B: QA 5 StageNode; 23 chuoi sua; 0 ERROR; WARN con lai tieu de da dich trong <...>"
+    }
+   ],
+   "started": "2026-11-30T07:47:05.096Z",
+   "finished": "2026-11-30T09:14:18.649Z",
+   "note": "Batch171 nhom B: QA 5 StageNode; 23 chuoi sua; 0 ERROR; WARN con lai tieu de da dich trong <...>"
   },
   "StageNode-a1c7p2.json": {
    "group": "story",
    "size": 2776,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-30T07:47:05.096Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-30T09:14:18.649Z",
+     "action": "done",
+     "note": "Batch171 nhom B: QA 5 StageNode; 23 chuoi sua; 0 ERROR; WARN con lai tieu de da dich trong <...>"
+    }
+   ],
+   "started": "2026-11-30T07:47:05.096Z",
+   "finished": "2026-11-30T09:14:18.649Z",
+   "note": "Batch171 nhom B: QA 5 StageNode; 23 chuoi sua; 0 ERROR; WARN con lai tieu de da dich trong <...>"
   },
   "StageNode-a1c7p3.json": {
    "group": "story",
    "size": 224,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-30T07:47:05.096Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-30T09:14:18.649Z",
+     "action": "done",
+     "note": "Batch171 nhom B: QA 5 StageNode; 23 chuoi sua; 0 ERROR; WARN con lai tieu de da dich trong <...>"
+    }
+   ],
+   "started": "2026-11-30T07:47:05.096Z",
+   "finished": "2026-11-30T09:14:18.649Z",
+   "note": "Batch171 nhom B: QA 5 StageNode; 23 chuoi sua; 0 ERROR; WARN con lai tieu de da dich trong <...>"
   },
   "StageNode-a1c8p1.json": {
    "group": "story",
    "size": 1720,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-30T07:47:05.096Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-30T09:14:18.649Z",
+     "action": "done",
+     "note": "Batch171 nhom B: QA 5 StageNode; 23 chuoi sua; 0 ERROR; WARN con lai tieu de da dich trong <...>"
+    }
+   ],
+   "started": "2026-11-30T07:47:05.096Z",
+   "finished": "2026-11-30T09:14:18.649Z",
+   "note": "Batch171 nhom B: QA 5 StageNode; 23 chuoi sua; 0 ERROR; WARN con lai tieu de da dich trong <...>"
   },
   "StageNode-a1c8p2.json": {
    "group": "story",
    "size": 144,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-30T07:47:05.096Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-30T09:14:18.649Z",
+     "action": "done",
+     "note": "Batch171 nhom B: QA 5 StageNode; 23 chuoi sua; 0 ERROR; WARN con lai tieu de da dich trong <...>"
+    }
+   ],
+   "started": "2026-11-30T07:47:05.096Z",
+   "finished": "2026-11-30T09:14:18.649Z",
+   "note": "Batch171 nhom B: QA 5 StageNode; 23 chuoi sua; 0 ERROR; WARN con lai tieu de da dich trong <...>"
   },
   "StageNode-a1c8p3.json": {
    "group": "story",
@@ -46845,5 +46969,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-11-30T06:42:08.890Z"
+ "updated": "2026-11-30T09:14:18.656Z"
 }
