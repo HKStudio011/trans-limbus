@@ -6366,6 +6366,35 @@
     "StageNode-a1c6p3.json"
    ],
    "note": "Batch171 nhom A: QA 5 StageNode; 40 chuoi sua; 0 ERROR/WARN; da xu ly lech dong 10527"
+  },
+  {
+   "ts": "2026-11-30T11:48:49.689Z",
+   "action": "claim",
+   "files": [
+    "StageNode-a1c8p3.json",
+    "StageNode-a1c9p1.json",
+    "StageNode-a1c9p2.json",
+    "StageNode-a1c9p3.json",
+    "StageNode1-0.json",
+    "StageNode1-1.json",
+    "StageNode1-2.json",
+    "StageNode1-3.json",
+    "StageNode1-4.json",
+    "StageNode91-10.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-11-30T14:04:02.923Z",
+   "action": "done",
+   "files": [
+    "StageNode-a1c8p3.json",
+    "StageNode-a1c9p1.json",
+    "StageNode-a1c9p2.json",
+    "StageNode-a1c9p3.json",
+    "StageNode1-0.json"
+   ],
+   "note": "Batch172 nhom A: QA 5 StageNode; 21 chuoi sua; tat ca OK"
   }
  ],
  "files": {
@@ -24520,72 +24549,167 @@
   "StageNode-a1c8p3.json": {
    "group": "story",
    "size": 1299,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-30T11:48:49.687Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-30T14:04:02.922Z",
+     "action": "done",
+     "note": "Batch172 nhom A: QA 5 StageNode; 21 chuoi sua; tat ca OK"
+    }
+   ],
+   "started": "2026-11-30T11:48:49.687Z",
+   "finished": "2026-11-30T14:04:02.922Z",
+   "note": "Batch172 nhom A: QA 5 StageNode; 21 chuoi sua; tat ca OK"
   },
   "StageNode-a1c9p1.json": {
    "group": "story",
    "size": 1688,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-30T11:48:49.687Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-30T14:04:02.922Z",
+     "action": "done",
+     "note": "Batch172 nhom A: QA 5 StageNode; 21 chuoi sua; tat ca OK"
+    }
+   ],
+   "started": "2026-11-30T11:48:49.687Z",
+   "finished": "2026-11-30T14:04:02.922Z",
+   "note": "Batch172 nhom A: QA 5 StageNode; 21 chuoi sua; tat ca OK"
   },
   "StageNode-a1c9p2.json": {
    "group": "story",
    "size": 1577,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-30T11:48:49.687Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-30T14:04:02.922Z",
+     "action": "done",
+     "note": "Batch172 nhom A: QA 5 StageNode; 21 chuoi sua; tat ca OK"
+    }
+   ],
+   "started": "2026-11-30T11:48:49.687Z",
+   "finished": "2026-11-30T14:04:02.922Z",
+   "note": "Batch172 nhom A: QA 5 StageNode; 21 chuoi sua; tat ca OK"
   },
   "StageNode-a1c9p3.json": {
    "group": "story",
    "size": 1442,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-30T11:48:49.687Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-30T14:04:02.922Z",
+     "action": "done",
+     "note": "Batch172 nhom A: QA 5 StageNode; 21 chuoi sua; tat ca OK"
+    }
+   ],
+   "started": "2026-11-30T11:48:49.687Z",
+   "finished": "2026-11-30T14:04:02.922Z",
+   "note": "Batch172 nhom A: QA 5 StageNode; 21 chuoi sua; tat ca OK"
   },
   "StageNode1-0.json": {
    "group": "story",
    "size": 1275,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-30T11:48:49.687Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-11-30T14:04:02.922Z",
+     "action": "done",
+     "note": "Batch172 nhom A: QA 5 StageNode; 21 chuoi sua; tat ca OK"
+    }
+   ],
+   "started": "2026-11-30T11:48:49.687Z",
+   "finished": "2026-11-30T14:04:02.922Z",
+   "note": "Batch172 nhom A: QA 5 StageNode; 21 chuoi sua; tat ca OK"
   },
   "StageNode1-1.json": {
    "group": "story",
    "size": 5245,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-30T11:48:49.687Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-11-30T11:48:49.687Z"
   },
   "StageNode1-2.json": {
    "group": "story",
    "size": 6696,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-30T11:48:49.687Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-11-30T11:48:49.687Z"
   },
   "StageNode1-3.json": {
    "group": "story",
    "size": 8616,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-30T11:48:49.687Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-11-30T11:48:49.687Z"
   },
   "StageNode1-4.json": {
    "group": "story",
    "size": 25208,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-30T11:48:49.687Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-11-30T11:48:49.687Z"
   },
   "StageNode91-10.json": {
    "group": "story",
    "size": 1451,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-11-30T11:48:49.687Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-11-30T11:48:49.687Z"
   },
   "StageNode91-11.json": {
    "group": "story",
@@ -47016,5 +47140,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-11-30T11:32:33.061Z"
+ "updated": "2026-11-30T14:04:02.923Z"
 }
