@@ -6550,6 +6550,15 @@
     "StoryTheaterDanteNoteDetail_6.json"
    ],
    "note": "Batch176 nhom C: QA 3 DanteNoteDetail; 41 chuoi sua; 0 ERROR/WARN; da xu ly lech dong"
+  },
+  {
+   "ts": "2026-12-02T20:10:30.643Z",
+   "action": "done",
+   "files": [
+    "StoryTheaterDanteNoteDetail_2.json",
+    "StoryTheaterDanteNoteDetail_3.json"
+   ],
+   "note": "Batch176 nhom B: QA 2 DanteNoteDetail; 38 chuoi sua; 0 ERROR; het lech dong; WARN con lai nhan hien thi trong []"
   }
  ],
  "files": {
@@ -45324,28 +45333,42 @@
   "StoryTheaterDanteNoteDetail_2.json": {
    "group": "story",
    "size": 12708,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-02T18:04:48.739Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-02T20:10:30.640Z",
+     "action": "done",
+     "note": "Batch176 nhom B: QA 2 DanteNoteDetail; 38 chuoi sua; 0 ERROR; het lech dong; WARN con lai nhan hien thi trong []"
     }
    ],
-   "started": "2026-12-02T18:04:48.739Z"
+   "started": "2026-12-02T18:04:48.739Z",
+   "finished": "2026-12-02T20:10:30.640Z",
+   "note": "Batch176 nhom B: QA 2 DanteNoteDetail; 38 chuoi sua; 0 ERROR; het lech dong; WARN con lai nhan hien thi trong []"
   },
   "StoryTheaterDanteNoteDetail_3.json": {
    "group": "story",
    "size": 14879,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-02T18:04:48.739Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-02T20:10:30.640Z",
+     "action": "done",
+     "note": "Batch176 nhom B: QA 2 DanteNoteDetail; 38 chuoi sua; 0 ERROR; het lech dong; WARN con lai nhan hien thi trong []"
     }
    ],
-   "started": "2026-12-02T18:04:48.739Z"
+   "started": "2026-12-02T18:04:48.739Z",
+   "finished": "2026-12-02T20:10:30.640Z",
+   "note": "Batch176 nhom B: QA 2 DanteNoteDetail; 38 chuoi sua; 0 ERROR; het lech dong; WARN con lai nhan hien thi trong []"
   },
   "StoryTheaterDanteNoteDetail_4.json": {
    "group": "story",
@@ -47801,5 +47824,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-02T19:53:14.027Z"
+ "updated": "2026-12-02T20:10:30.643Z"
 }
