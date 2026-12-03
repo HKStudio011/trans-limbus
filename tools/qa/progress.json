@@ -7268,6 +7268,31 @@
     "AttendanceCheckS7.json"
    ],
    "note": "Batch193 nhom RPG UI announcer: QA 7 file; 51 chuoi sua; 0 ERROR/WARN; da xu ly 7 name lech dong"
+  },
+  {
+   "ts": "2026-12-03T21:27:19.357Z",
+   "action": "claim",
+   "files": [
+    "AttendanceRewardsText.json",
+    "BattlePass.json",
+    "BattleUIText.json",
+    "BossRaidUI.json",
+    "Ch8TextEffectSettings.json",
+    "ChapterBannerConfig.json",
+    "CouponUIText.json",
+    "DailyLoginEvent.json",
+    "DawnOfGreenEventText.json",
+    "DungeonStartBuffs.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-03T22:10:03.833Z",
+   "action": "done",
+   "files": [
+    "BattleUIText.json"
+   ],
+   "note": "Batch194 BattleUIText: QA 220 record; 37 chuoi sua; 0 ERROR; da xu ly lech dong Ahab"
   }
  ],
  "files": {
@@ -10157,9 +10182,15 @@
   "AttendanceRewardsText.json": {
    "group": "ui",
    "size": 1122,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T21:27:19.351Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T21:27:19.351Z"
   },
   "AttributeText.json": {
    "group": "gameplay",
@@ -11720,9 +11751,15 @@
   "BattlePass.json": {
    "group": "ui",
    "size": 9602,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T21:27:19.351Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T21:27:19.351Z"
   },
   "BattlePass_Banner-a1c6.json": {
    "group": "ui",
@@ -12162,9 +12199,22 @@
   "BattleUIText.json": {
    "group": "ui",
    "size": 21878,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T21:27:19.351Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T22:10:03.829Z",
+     "action": "done",
+     "note": "Batch194 BattleUIText: QA 220 record; 37 chuoi sua; 0 ERROR; da xu ly lech dong Ahab"
+    }
+   ],
+   "started": "2026-12-03T21:27:19.351Z",
+   "finished": "2026-12-03T22:10:03.829Z",
+   "note": "Batch194 BattleUIText: QA 220 record; 37 chuoi sua; 0 ERROR; da xu ly lech dong Ahab"
   },
   "BgmLyrics/BgmLyrics_10948.json": {
    "group": "voice",
@@ -12309,9 +12359,15 @@
   "BossRaidUI.json": {
    "group": "ui",
    "size": 12641,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T21:27:19.351Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T21:27:19.351Z"
   },
   "BuffAbilities.json": {
    "group": "gameplay",
@@ -13356,9 +13412,15 @@
   "Ch8TextEffectSettings.json": {
    "group": "ui",
    "size": 84761,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T21:27:19.351Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T21:27:19.351Z"
   },
   "Ch8VideoEffectSettings.json": {
    "group": "other",
@@ -13370,9 +13432,15 @@
   "ChapterBannerConfig.json": {
    "group": "ui",
    "size": 20,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T21:27:19.351Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T21:27:19.351Z"
   },
   "Characters.json": {
    "group": "gameplay",
@@ -13577,9 +13645,15 @@
   "CouponUIText.json": {
    "group": "ui",
    "size": 1667,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T21:27:19.351Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T21:27:19.351Z"
   },
   "CultivationEvent.json": {
    "group": "story",
@@ -13604,9 +13678,15 @@
   "DailyLoginEvent.json": {
    "group": "ui",
    "size": 1132,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T21:27:19.351Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T21:27:19.351Z"
   },
   "DailyLoginEvent_2.json": {
    "group": "ui",
@@ -13718,9 +13798,15 @@
   "DawnOfGreenEventText.json": {
    "group": "ui",
    "size": 4172,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T21:27:19.351Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T21:27:19.351Z"
   },
   "DungeonArea-a1c5p3.json": {
    "group": "story",
@@ -14265,9 +14351,15 @@
   "DungeonStartBuffs.json": {
    "group": "ui",
    "size": 4714,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T21:27:19.351Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T21:27:19.351Z"
   },
   "DungeonStartBuffs_2.json": {
    "group": "ui",
@@ -50778,5 +50870,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-03T21:26:51.860Z"
+ "updated": "2026-12-03T22:10:03.833Z"
 }
