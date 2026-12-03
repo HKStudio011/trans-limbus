@@ -7307,6 +7307,15 @@
     "DungeonStartBuffs.json"
    ],
    "note": "Batch194 nhom UI nho: QA 7 file; 46 chuoi sua; 0 ERROR; da xu ly lech dong BattlePass"
+  },
+  {
+   "ts": "2026-12-03T22:26:38.499Z",
+   "action": "done",
+   "files": [
+    "BossRaidUI.json",
+    "Ch8TextEffectSettings.json"
+   ],
+   "note": "Batch194 nhom BossRaid Ch8: QA 2 file; 55 chuoi sua; 0 ERROR; da xu ly 5 chuoi lech dong"
   }
  ],
  "files": {
@@ -12387,15 +12396,22 @@
   "BossRaidUI.json": {
    "group": "ui",
    "size": 12641,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-03T21:27:19.351Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T22:26:38.495Z",
+     "action": "done",
+     "note": "Batch194 nhom BossRaid Ch8: QA 2 file; 55 chuoi sua; 0 ERROR; da xu ly 5 chuoi lech dong"
     }
    ],
-   "started": "2026-12-03T21:27:19.351Z"
+   "started": "2026-12-03T21:27:19.351Z",
+   "finished": "2026-12-03T22:26:38.495Z",
+   "note": "Batch194 nhom BossRaid Ch8: QA 2 file; 55 chuoi sua; 0 ERROR; da xu ly 5 chuoi lech dong"
   },
   "BuffAbilities.json": {
    "group": "gameplay",
@@ -13440,15 +13456,22 @@
   "Ch8TextEffectSettings.json": {
    "group": "ui",
    "size": 84761,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-03T21:27:19.351Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T22:26:38.495Z",
+     "action": "done",
+     "note": "Batch194 nhom BossRaid Ch8: QA 2 file; 55 chuoi sua; 0 ERROR; da xu ly 5 chuoi lech dong"
     }
    ],
-   "started": "2026-12-03T21:27:19.351Z"
+   "started": "2026-12-03T21:27:19.351Z",
+   "finished": "2026-12-03T22:26:38.495Z",
+   "note": "Batch194 nhom BossRaid Ch8: QA 2 file; 55 chuoi sua; 0 ERROR; da xu ly 5 chuoi lech dong"
   },
   "Ch8VideoEffectSettings.json": {
    "group": "other",
@@ -50933,5 +50956,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-03T22:16:31.706Z"
+ "updated": "2026-12-03T22:26:38.499Z"
 }
