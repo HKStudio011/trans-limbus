@@ -6653,6 +6653,34 @@
     "RPGSystem/rpg-loc-dialogue-choice-floor-b1.json"
    ],
    "note": "Batch178: QA 10 RPG choice; 3 chuoi sua; tat ca OK"
+  },
+  {
+   "ts": "2026-12-03T06:20:44.715Z",
+   "action": "claim",
+   "files": [
+    "RPGSystem/rpg-loc-dialogue-choice-floor-b2-b.json",
+    "RPGSystem/rpg-loc-dialogue-choice-floor-b2.json",
+    "RPGSystem/rpg-loc-dialogue-choice-route-c.json",
+    "RPGSystem/rpg-loc-dialogue-choice-route-c2.json",
+    "RPGSystem/rpg-loc-dialogue-common-a1c10p1.json",
+    "RPGSystem/rpg-loc-dialogue-common-a1c10p2.json",
+    "RPGSystem/rpg-loc-dialogue-common-a1c10p3.json",
+    "RPGSystem/rpg-loc-dialogue-floor-1-b.json",
+    "RPGSystem/rpg-loc-dialogue-floor-1-c1.json",
+    "RPGSystem/rpg-loc-dialogue-floor-1-c2.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-03T06:39:35.844Z",
+   "action": "done",
+   "files": [
+    "RPGSystem/rpg-loc-dialogue-choice-floor-b2-b.json",
+    "RPGSystem/rpg-loc-dialogue-choice-floor-b2.json",
+    "RPGSystem/rpg-loc-dialogue-choice-route-c.json",
+    "RPGSystem/rpg-loc-dialogue-choice-route-c2.json"
+   ],
+   "note": "Batch179 nhom choice nho: QA 4 file; 4 chuoi sua; tat ca OK"
   }
  ],
  "files": {
@@ -20342,72 +20370,160 @@
   "RPGSystem/rpg-loc-dialogue-choice-floor-b2-b.json": {
    "group": "rpg",
    "size": 594,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T06:20:44.702Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T06:39:35.842Z",
+     "action": "done",
+     "note": "Batch179 nhom choice nho: QA 4 file; 4 chuoi sua; tat ca OK"
+    }
+   ],
+   "started": "2026-12-03T06:20:44.702Z",
+   "finished": "2026-12-03T06:39:35.842Z",
+   "note": "Batch179 nhom choice nho: QA 4 file; 4 chuoi sua; tat ca OK"
   },
   "RPGSystem/rpg-loc-dialogue-choice-floor-b2.json": {
    "group": "rpg",
    "size": 293,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T06:20:44.702Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T06:39:35.842Z",
+     "action": "done",
+     "note": "Batch179 nhom choice nho: QA 4 file; 4 chuoi sua; tat ca OK"
+    }
+   ],
+   "started": "2026-12-03T06:20:44.702Z",
+   "finished": "2026-12-03T06:39:35.842Z",
+   "note": "Batch179 nhom choice nho: QA 4 file; 4 chuoi sua; tat ca OK"
   },
   "RPGSystem/rpg-loc-dialogue-choice-route-c.json": {
    "group": "rpg",
    "size": 638,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T06:20:44.702Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T06:39:35.842Z",
+     "action": "done",
+     "note": "Batch179 nhom choice nho: QA 4 file; 4 chuoi sua; tat ca OK"
+    }
+   ],
+   "started": "2026-12-03T06:20:44.702Z",
+   "finished": "2026-12-03T06:39:35.842Z",
+   "note": "Batch179 nhom choice nho: QA 4 file; 4 chuoi sua; tat ca OK"
   },
   "RPGSystem/rpg-loc-dialogue-choice-route-c2.json": {
    "group": "rpg",
    "size": 386,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T06:20:44.702Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T06:39:35.842Z",
+     "action": "done",
+     "note": "Batch179 nhom choice nho: QA 4 file; 4 chuoi sua; tat ca OK"
+    }
+   ],
+   "started": "2026-12-03T06:20:44.702Z",
+   "finished": "2026-12-03T06:39:35.842Z",
+   "note": "Batch179 nhom choice nho: QA 4 file; 4 chuoi sua; tat ca OK"
   },
   "RPGSystem/rpg-loc-dialogue-common-a1c10p1.json": {
    "group": "rpg",
    "size": 37095,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T06:20:44.702Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T06:20:44.702Z"
   },
   "RPGSystem/rpg-loc-dialogue-common-a1c10p2.json": {
    "group": "rpg",
    "size": 15477,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T06:20:44.702Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T06:20:44.702Z"
   },
   "RPGSystem/rpg-loc-dialogue-common-a1c10p3.json": {
    "group": "rpg",
    "size": 265,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T06:20:44.702Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T06:20:44.702Z"
   },
   "RPGSystem/rpg-loc-dialogue-floor-1-b.json": {
    "group": "rpg",
    "size": 137647,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T06:20:44.702Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T06:20:44.702Z"
   },
   "RPGSystem/rpg-loc-dialogue-floor-1-c1.json": {
    "group": "rpg",
    "size": 3413,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T06:20:44.702Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T06:20:44.702Z"
   },
   "RPGSystem/rpg-loc-dialogue-floor-1-c2.json": {
    "group": "rpg",
    "size": 17971,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T06:20:44.702Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T06:20:44.702Z"
   },
   "RPGSystem/rpg-loc-dialogue-floor-1.json": {
    "group": "rpg",
@@ -48213,5 +48329,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-03T06:20:16.101Z"
+ "updated": "2026-12-03T06:39:35.844Z"
 }
