@@ -6708,6 +6708,35 @@
     "RPGSystem/rpg-loc-dialogue-floor-1-b.json"
    ],
    "note": "Batch179 floor 1b: QA 142 record; 88 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong <...>"
+  },
+  {
+   "ts": "2026-12-03T07:24:58.645Z",
+   "action": "claim",
+   "files": [
+    "RPGSystem/rpg-loc-dialogue-floor-1.json",
+    "RPGSystem/rpg-loc-dialogue-floor-2-b.json",
+    "RPGSystem/rpg-loc-dialogue-floor-2-c1.json",
+    "RPGSystem/rpg-loc-dialogue-floor-2-c2.json",
+    "RPGSystem/rpg-loc-dialogue-floor-2.json",
+    "RPGSystem/rpg-loc-dialogue-floor-3-b.json",
+    "RPGSystem/rpg-loc-dialogue-floor-3-c2.json",
+    "RPGSystem/rpg-loc-dialogue-floor-3.json",
+    "RPGSystem/rpg-loc-dialogue-floor-4-b.json",
+    "RPGSystem/rpg-loc-dialogue-floor-4-c2.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-03T08:02:23.305Z",
+   "action": "done",
+   "files": [
+    "RPGSystem/rpg-loc-dialogue-floor-2-b.json",
+    "RPGSystem/rpg-loc-dialogue-floor-2-c1.json",
+    "RPGSystem/rpg-loc-dialogue-floor-2-c2.json",
+    "RPGSystem/rpg-loc-dialogue-floor-2.json",
+    "RPGSystem/rpg-loc-dialogue-floor-4-c2.json"
+   ],
+   "note": "Batch180 nhom floor2: QA 5 file; 27 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
   }
  ],
  "files": {
@@ -20597,72 +20626,167 @@
   "RPGSystem/rpg-loc-dialogue-floor-1.json": {
    "group": "rpg",
    "size": 156734,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T07:24:58.641Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T07:24:58.641Z"
   },
   "RPGSystem/rpg-loc-dialogue-floor-2-b.json": {
    "group": "rpg",
    "size": 57971,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T07:24:58.641Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T08:02:23.299Z",
+     "action": "done",
+     "note": "Batch180 nhom floor2: QA 5 file; 27 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
+    }
+   ],
+   "started": "2026-12-03T07:24:58.641Z",
+   "finished": "2026-12-03T08:02:23.299Z",
+   "note": "Batch180 nhom floor2: QA 5 file; 27 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
   },
   "RPGSystem/rpg-loc-dialogue-floor-2-c1.json": {
    "group": "rpg",
    "size": 3054,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T07:24:58.641Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T08:02:23.299Z",
+     "action": "done",
+     "note": "Batch180 nhom floor2: QA 5 file; 27 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
+    }
+   ],
+   "started": "2026-12-03T07:24:58.641Z",
+   "finished": "2026-12-03T08:02:23.299Z",
+   "note": "Batch180 nhom floor2: QA 5 file; 27 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
   },
   "RPGSystem/rpg-loc-dialogue-floor-2-c2.json": {
    "group": "rpg",
    "size": 1204,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T07:24:58.641Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T08:02:23.299Z",
+     "action": "done",
+     "note": "Batch180 nhom floor2: QA 5 file; 27 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
+    }
+   ],
+   "started": "2026-12-03T07:24:58.641Z",
+   "finished": "2026-12-03T08:02:23.299Z",
+   "note": "Batch180 nhom floor2: QA 5 file; 27 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
   },
   "RPGSystem/rpg-loc-dialogue-floor-2.json": {
    "group": "rpg",
    "size": 45116,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T07:24:58.641Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T08:02:23.299Z",
+     "action": "done",
+     "note": "Batch180 nhom floor2: QA 5 file; 27 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
+    }
+   ],
+   "started": "2026-12-03T07:24:58.641Z",
+   "finished": "2026-12-03T08:02:23.299Z",
+   "note": "Batch180 nhom floor2: QA 5 file; 27 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
   },
   "RPGSystem/rpg-loc-dialogue-floor-3-b.json": {
    "group": "rpg",
    "size": 119721,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T07:24:58.641Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T07:24:58.641Z"
   },
   "RPGSystem/rpg-loc-dialogue-floor-3-c2.json": {
    "group": "rpg",
    "size": 9244,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T07:24:58.641Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T07:24:58.641Z"
   },
   "RPGSystem/rpg-loc-dialogue-floor-3.json": {
    "group": "rpg",
    "size": 146862,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T07:24:58.641Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T07:24:58.641Z"
   },
   "RPGSystem/rpg-loc-dialogue-floor-4-b.json": {
    "group": "rpg",
    "size": 220307,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T07:24:58.641Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T07:24:58.641Z"
   },
   "RPGSystem/rpg-loc-dialogue-floor-4-c2.json": {
    "group": "rpg",
    "size": 12394,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T07:24:58.641Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T08:02:23.299Z",
+     "action": "done",
+     "note": "Batch180 nhom floor2: QA 5 file; 27 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
+    }
+   ],
+   "started": "2026-12-03T07:24:58.641Z",
+   "finished": "2026-12-03T08:02:23.299Z",
+   "note": "Batch180 nhom floor2: QA 5 file; 27 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
   },
   "RPGSystem/rpg-loc-dialogue-floor-4.json": {
    "group": "rpg",
@@ -48398,5 +48522,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-03T07:22:41.260Z"
+ "updated": "2026-12-03T08:02:23.305Z"
 }
