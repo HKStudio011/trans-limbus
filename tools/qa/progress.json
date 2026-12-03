@@ -7363,6 +7363,14 @@
     "FileDownloadDesc.json"
    ],
    "note": "Batch195 nhom FAQ download: QA 2 file; 34 chuoi sua; 0 ERROR; da xu ly lech dong"
+  },
+  {
+   "ts": "2026-12-03T23:27:32.930Z",
+   "action": "done",
+   "files": [
+    "IAPProduct.json"
+   ],
+   "note": "Batch195 IAPProduct: QA 73 record; 67 chuoi sua; 0 ERROR; da xu ly 12 chuoi lech dong"
   }
  ],
  "files": {
@@ -16654,15 +16662,22 @@
   "IAPProduct.json": {
    "group": "ui",
    "size": 22718,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-03T22:27:59.285Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T23:27:32.926Z",
+     "action": "done",
+     "note": "Batch195 IAPProduct: QA 73 record; 67 chuoi sua; 0 ERROR; da xu ly 12 chuoi lech dong"
     }
    ],
-   "started": "2026-12-03T22:27:59.285Z"
+   "started": "2026-12-03T22:27:59.285Z",
+   "finished": "2026-12-03T23:27:32.926Z",
+   "note": "Batch195 IAPProduct: QA 73 record; 67 chuoi sua; 0 ERROR; da xu ly 12 chuoi lech dong"
   },
   "IAPSticker.json": {
    "group": "ui",
@@ -51126,5 +51141,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-03T23:24:13.251Z"
+ "updated": "2026-12-03T23:27:32.930Z"
 }
