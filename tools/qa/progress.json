@@ -6823,6 +6823,15 @@
     "RPGSystem/rpg-loc-dialogue-floor-b2-b.json"
    ],
    "note": "Batch181 nhom b1 b2b: QA 253 record; 245 chuoi sua; 0 ERROR; da khoi phuc 24 cap <...> bi mat"
+  },
+  {
+   "ts": "2026-12-03T11:02:58.281Z",
+   "action": "done",
+   "files": [
+    "RPGSystem/rpg-loc-dialogue-floor-b2.json",
+    "RPGSystem/rpg-loc-dialogue-floor-b3-b.json"
+   ],
+   "note": "Batch181 nhom b2 b3b: QA 247 record; 368 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
   }
  ],
  "files": {
@@ -21052,28 +21061,42 @@
   "RPGSystem/rpg-loc-dialogue-floor-b2.json": {
    "group": "rpg",
    "size": 78350,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-03T08:48:32.947Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T11:02:58.276Z",
+     "action": "done",
+     "note": "Batch181 nhom b2 b3b: QA 247 record; 368 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
     }
    ],
-   "started": "2026-12-03T08:48:32.947Z"
+   "started": "2026-12-03T08:48:32.947Z",
+   "finished": "2026-12-03T11:02:58.276Z",
+   "note": "Batch181 nhom b2 b3b: QA 247 record; 368 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
   },
   "RPGSystem/rpg-loc-dialogue-floor-b3-b.json": {
    "group": "rpg",
    "size": 84173,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-03T08:48:32.947Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T11:02:58.276Z",
+     "action": "done",
+     "note": "Batch181 nhom b2 b3b: QA 247 record; 368 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
     }
    ],
-   "started": "2026-12-03T08:48:32.947Z"
+   "started": "2026-12-03T08:48:32.947Z",
+   "finished": "2026-12-03T11:02:58.276Z",
+   "note": "Batch181 nhom b2 b3b: QA 247 record; 368 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
   },
   "RPGSystem/rpg-loc-dialogue-route-a.json": {
    "group": "rpg",
@@ -48759,5 +48782,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-03T11:00:29.185Z"
+ "updated": "2026-12-03T11:02:58.281Z"
 }
