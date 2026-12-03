@@ -6798,6 +6798,14 @@
     "RPGSystem/rpg-loc-dialogue-route-a.json"
    ],
    "note": "Batch181 nhom floor5 route: QA 4 file; 117 chuoi sua; 0 ERROR; da xu ly lech dong floor7c2"
+  },
+  {
+   "ts": "2026-12-03T10:01:09.539Z",
+   "action": "done",
+   "files": [
+    "RPGSystem/rpg-loc-dialogue-floor-4.json"
+   ],
+   "note": "Batch181 floor 4: QA 124 record; 137 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
   }
  ],
  "files": {
@@ -20887,15 +20895,22 @@
   "RPGSystem/rpg-loc-dialogue-floor-4.json": {
    "group": "rpg",
    "size": 130299,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-03T08:48:32.947Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T10:01:09.534Z",
+     "action": "done",
+     "note": "Batch181 floor 4: QA 124 record; 137 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
     }
    ],
-   "started": "2026-12-03T08:48:32.947Z"
+   "started": "2026-12-03T08:48:32.947Z",
+   "finished": "2026-12-03T10:01:09.534Z",
+   "note": "Batch181 floor 4: QA 124 record; 137 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
   },
   "RPGSystem/rpg-loc-dialogue-floor-5-b.json": {
    "group": "rpg",
@@ -48706,5 +48721,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-03T09:58:50.362Z"
+ "updated": "2026-12-03T10:01:09.539Z"
 }
