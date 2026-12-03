@@ -6770,6 +6770,34 @@
     "RPGSystem/rpg-loc-dialogue-floor-3.json"
    ],
    "note": "Batch180 floor 3 c2/3: QA 196 record; 101 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
+  },
+  {
+   "ts": "2026-12-03T08:48:32.954Z",
+   "action": "claim",
+   "files": [
+    "RPGSystem/rpg-loc-dialogue-floor-4.json",
+    "RPGSystem/rpg-loc-dialogue-floor-5-b.json",
+    "RPGSystem/rpg-loc-dialogue-floor-5-c2.json",
+    "RPGSystem/rpg-loc-dialogue-floor-7-c2.json",
+    "RPGSystem/rpg-loc-dialogue-floor-b1-b.json",
+    "RPGSystem/rpg-loc-dialogue-floor-b1.json",
+    "RPGSystem/rpg-loc-dialogue-floor-b2-b.json",
+    "RPGSystem/rpg-loc-dialogue-floor-b2.json",
+    "RPGSystem/rpg-loc-dialogue-floor-b3-b.json",
+    "RPGSystem/rpg-loc-dialogue-route-a.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-03T09:58:50.362Z",
+   "action": "done",
+   "files": [
+    "RPGSystem/rpg-loc-dialogue-floor-5-b.json",
+    "RPGSystem/rpg-loc-dialogue-floor-5-c2.json",
+    "RPGSystem/rpg-loc-dialogue-floor-7-c2.json",
+    "RPGSystem/rpg-loc-dialogue-route-a.json"
+   ],
+   "note": "Batch181 nhom floor5 route: QA 4 file; 117 chuoi sua; 0 ERROR; da xu ly lech dong floor7c2"
   }
  ],
  "files": {
@@ -20859,72 +20887,160 @@
   "RPGSystem/rpg-loc-dialogue-floor-4.json": {
    "group": "rpg",
    "size": 130299,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T08:48:32.947Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T08:48:32.947Z"
   },
   "RPGSystem/rpg-loc-dialogue-floor-5-b.json": {
    "group": "rpg",
    "size": 49873,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T08:48:32.947Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T09:58:50.356Z",
+     "action": "done",
+     "note": "Batch181 nhom floor5 route: QA 4 file; 117 chuoi sua; 0 ERROR; da xu ly lech dong floor7c2"
+    }
+   ],
+   "started": "2026-12-03T08:48:32.947Z",
+   "finished": "2026-12-03T09:58:50.356Z",
+   "note": "Batch181 nhom floor5 route: QA 4 file; 117 chuoi sua; 0 ERROR; da xu ly lech dong floor7c2"
   },
   "RPGSystem/rpg-loc-dialogue-floor-5-c2.json": {
    "group": "rpg",
    "size": 36123,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T08:48:32.947Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T09:58:50.356Z",
+     "action": "done",
+     "note": "Batch181 nhom floor5 route: QA 4 file; 117 chuoi sua; 0 ERROR; da xu ly lech dong floor7c2"
+    }
+   ],
+   "started": "2026-12-03T08:48:32.947Z",
+   "finished": "2026-12-03T09:58:50.356Z",
+   "note": "Batch181 nhom floor5 route: QA 4 file; 117 chuoi sua; 0 ERROR; da xu ly lech dong floor7c2"
   },
   "RPGSystem/rpg-loc-dialogue-floor-7-c2.json": {
    "group": "rpg",
    "size": 9879,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T08:48:32.947Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T09:58:50.356Z",
+     "action": "done",
+     "note": "Batch181 nhom floor5 route: QA 4 file; 117 chuoi sua; 0 ERROR; da xu ly lech dong floor7c2"
+    }
+   ],
+   "started": "2026-12-03T08:48:32.947Z",
+   "finished": "2026-12-03T09:58:50.356Z",
+   "note": "Batch181 nhom floor5 route: QA 4 file; 117 chuoi sua; 0 ERROR; da xu ly lech dong floor7c2"
   },
   "RPGSystem/rpg-loc-dialogue-floor-b1-b.json": {
    "group": "rpg",
    "size": 122417,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T08:48:32.947Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T08:48:32.947Z"
   },
   "RPGSystem/rpg-loc-dialogue-floor-b1.json": {
    "group": "rpg",
    "size": 90231,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T08:48:32.947Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T08:48:32.947Z"
   },
   "RPGSystem/rpg-loc-dialogue-floor-b2-b.json": {
    "group": "rpg",
    "size": 95360,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T08:48:32.947Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T08:48:32.947Z"
   },
   "RPGSystem/rpg-loc-dialogue-floor-b2.json": {
    "group": "rpg",
    "size": 78350,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T08:48:32.947Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T08:48:32.947Z"
   },
   "RPGSystem/rpg-loc-dialogue-floor-b3-b.json": {
    "group": "rpg",
    "size": 84173,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T08:48:32.947Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T08:48:32.947Z"
   },
   "RPGSystem/rpg-loc-dialogue-route-a.json": {
    "group": "rpg",
    "size": 8046,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T08:48:32.947Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T09:58:50.356Z",
+     "action": "done",
+     "note": "Batch181 nhom floor5 route: QA 4 file; 117 chuoi sua; 0 ERROR; da xu ly lech dong floor7c2"
+    }
+   ],
+   "started": "2026-12-03T08:48:32.947Z",
+   "finished": "2026-12-03T09:58:50.356Z",
+   "note": "Batch181 nhom floor5 route: QA 4 file; 117 chuoi sua; 0 ERROR; da xu ly lech dong floor7c2"
   },
   "RPGSystem/rpg-loc-dialogue-route-b.json": {
    "group": "rpg",
@@ -48590,5 +48706,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-03T08:47:29.479Z"
+ "updated": "2026-12-03T09:58:50.362Z"
 }
