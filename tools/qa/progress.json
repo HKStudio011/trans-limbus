@@ -7227,6 +7227,33 @@
     "RPGSystem/rpg-loc-swarm-mob-floor-b1-b.json"
    ],
    "note": "Batch192: QA 10 swarm mob; 8 chuoi sua; tat ca OK"
+  },
+  {
+   "ts": "2026-12-03T19:51:41.549Z",
+   "action": "claim",
+   "files": [
+    "RPGSystem/rpg-loc-swarm-mob-floor-b2-a.json",
+    "RPGSystem/rpg-loc-swarm-mob-floor-b2-b.json",
+    "RPGSystem/rpg-loc-swarm-mob-floor-b3-b.json",
+    "RPGSystem/rpg-loc-ui-common-a1c10p1.json",
+    "RPGSystem/rpg-loc-ui-common-a1c10p2.json",
+    "RPGSystem/rpg-loc-ui-common-a1c10p3.json",
+    "Announcer.json",
+    "AnnouncerTicketUIPopup.json",
+    "AnnouncerVoiceType.json",
+    "AttendanceCheckS7.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-03T20:25:42.991Z",
+   "action": "done",
+   "files": [
+    "RPGSystem/rpg-loc-swarm-mob-floor-b2-a.json",
+    "RPGSystem/rpg-loc-swarm-mob-floor-b2-b.json",
+    "RPGSystem/rpg-loc-swarm-mob-floor-b3-b.json"
+   ],
+   "note": "Batch193 nhom swarm B2 B3: QA 3 file; 5 chuoi sua; tat ca OK"
   }
  ],
  "files": {
@@ -9862,23 +9889,41 @@
   "Announcer.json": {
    "group": "ui",
    "size": 3614,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T19:51:41.545Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T19:51:41.545Z"
   },
   "AnnouncerTicketUIPopup.json": {
    "group": "ui",
    "size": 444,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T19:51:41.545Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T19:51:41.545Z"
   },
   "AnnouncerVoiceType.json": {
    "group": "ui",
    "size": 3288,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T19:51:41.545Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T19:51:41.545Z"
   },
   "Announcer_LCE_45.json": {
    "group": "ui",
@@ -10057,9 +10102,15 @@
   "AttendanceCheckS7.json": {
    "group": "ui",
    "size": 452,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T19:51:41.545Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T19:51:41.545Z"
   },
   "AttendanceRewardsText.json": {
    "group": "ui",
@@ -23716,44 +23767,101 @@
   "RPGSystem/rpg-loc-swarm-mob-floor-b2-a.json": {
    "group": "rpg",
    "size": 537,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T19:51:41.545Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T20:25:42.986Z",
+     "action": "done",
+     "note": "Batch193 nhom swarm B2 B3: QA 3 file; 5 chuoi sua; tat ca OK"
+    }
+   ],
+   "started": "2026-12-03T19:51:41.545Z",
+   "finished": "2026-12-03T20:25:42.986Z",
+   "note": "Batch193 nhom swarm B2 B3: QA 3 file; 5 chuoi sua; tat ca OK"
   },
   "RPGSystem/rpg-loc-swarm-mob-floor-b2-b.json": {
    "group": "rpg",
    "size": 737,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T19:51:41.545Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T20:25:42.986Z",
+     "action": "done",
+     "note": "Batch193 nhom swarm B2 B3: QA 3 file; 5 chuoi sua; tat ca OK"
+    }
+   ],
+   "started": "2026-12-03T19:51:41.545Z",
+   "finished": "2026-12-03T20:25:42.986Z",
+   "note": "Batch193 nhom swarm B2 B3: QA 3 file; 5 chuoi sua; tat ca OK"
   },
   "RPGSystem/rpg-loc-swarm-mob-floor-b3-b.json": {
    "group": "rpg",
    "size": 937,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T19:51:41.545Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T20:25:42.986Z",
+     "action": "done",
+     "note": "Batch193 nhom swarm B2 B3: QA 3 file; 5 chuoi sua; tat ca OK"
+    }
+   ],
+   "started": "2026-12-03T19:51:41.545Z",
+   "finished": "2026-12-03T20:25:42.986Z",
+   "note": "Batch193 nhom swarm B2 B3: QA 3 file; 5 chuoi sua; tat ca OK"
   },
   "RPGSystem/rpg-loc-ui-common-a1c10p1.json": {
    "group": "rpg",
    "size": 14777,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T19:51:41.545Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T19:51:41.545Z"
   },
   "RPGSystem/rpg-loc-ui-common-a1c10p2.json": {
    "group": "rpg",
    "size": 1890,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T19:51:41.545Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T19:51:41.545Z"
   },
   "RPGSystem/rpg-loc-ui-common-a1c10p3.json": {
    "group": "rpg",
    "size": 1768,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T19:51:41.545Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T19:51:41.545Z"
   },
   "RailwayDungeon.json": {
    "group": "story",
@@ -50607,5 +50715,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-03T19:49:35.195Z"
+ "updated": "2026-12-03T20:25:42.991Z"
 }
