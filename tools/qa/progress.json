@@ -6832,6 +6832,37 @@
     "RPGSystem/rpg-loc-dialogue-floor-b3-b.json"
    ],
    "note": "Batch181 nhom b2 b3b: QA 247 record; 368 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
+  },
+  {
+   "ts": "2026-12-03T11:04:41.553Z",
+   "action": "claim",
+   "files": [
+    "RPGSystem/rpg-loc-dialogue-route-b.json",
+    "RPGSystem/rpg-loc-dialogue-route-c.json",
+    "RPGSystem/rpg-loc-dialogue-route-c2.json",
+    "RPGSystem/rpg-loc-dialogue-theater.json",
+    "RPGSystem/rpg-loc-item-common-a1c10p1.json",
+    "RPGSystem/rpg-loc-item-common-a1c10p2.json",
+    "RPGSystem/rpg-loc-item-common-a1c10p3.json",
+    "RPGSystem/rpg-loc-location-floor-1.json",
+    "RPGSystem/rpg-loc-location-floor-2.json",
+    "RPGSystem/rpg-loc-location-floor-3.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-03T12:14:30.221Z",
+   "action": "done",
+   "files": [
+    "RPGSystem/rpg-loc-dialogue-route-b.json",
+    "RPGSystem/rpg-loc-dialogue-route-c.json",
+    "RPGSystem/rpg-loc-dialogue-route-c2.json",
+    "RPGSystem/rpg-loc-dialogue-theater.json",
+    "RPGSystem/rpg-loc-location-floor-1.json",
+    "RPGSystem/rpg-loc-location-floor-2.json",
+    "RPGSystem/rpg-loc-location-floor-3.json"
+   ],
+   "note": "Batch182 nhom route location: QA 7 file; 83 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
   }
  ],
  "files": {
@@ -21121,72 +21152,181 @@
   "RPGSystem/rpg-loc-dialogue-route-b.json": {
    "group": "rpg",
    "size": 7372,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T11:04:41.547Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T12:14:30.216Z",
+     "action": "done",
+     "note": "Batch182 nhom route location: QA 7 file; 83 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
+    }
+   ],
+   "started": "2026-12-03T11:04:41.547Z",
+   "finished": "2026-12-03T12:14:30.216Z",
+   "note": "Batch182 nhom route location: QA 7 file; 83 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
   },
   "RPGSystem/rpg-loc-dialogue-route-c.json": {
    "group": "rpg",
    "size": 3722,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T11:04:41.547Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T12:14:30.216Z",
+     "action": "done",
+     "note": "Batch182 nhom route location: QA 7 file; 83 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
+    }
+   ],
+   "started": "2026-12-03T11:04:41.547Z",
+   "finished": "2026-12-03T12:14:30.216Z",
+   "note": "Batch182 nhom route location: QA 7 file; 83 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
   },
   "RPGSystem/rpg-loc-dialogue-route-c2.json": {
    "group": "rpg",
    "size": 28106,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T11:04:41.547Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T12:14:30.216Z",
+     "action": "done",
+     "note": "Batch182 nhom route location: QA 7 file; 83 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
+    }
+   ],
+   "started": "2026-12-03T11:04:41.547Z",
+   "finished": "2026-12-03T12:14:30.216Z",
+   "note": "Batch182 nhom route location: QA 7 file; 83 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
   },
   "RPGSystem/rpg-loc-dialogue-theater.json": {
    "group": "rpg",
    "size": 236,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T11:04:41.547Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T12:14:30.216Z",
+     "action": "done",
+     "note": "Batch182 nhom route location: QA 7 file; 83 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
+    }
+   ],
+   "started": "2026-12-03T11:04:41.547Z",
+   "finished": "2026-12-03T12:14:30.216Z",
+   "note": "Batch182 nhom route location: QA 7 file; 83 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
   },
   "RPGSystem/rpg-loc-item-common-a1c10p1.json": {
    "group": "rpg",
    "size": 43049,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T11:04:41.547Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T11:04:41.547Z"
   },
   "RPGSystem/rpg-loc-item-common-a1c10p2.json": {
    "group": "rpg",
    "size": 47361,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T11:04:41.547Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T11:04:41.547Z"
   },
   "RPGSystem/rpg-loc-item-common-a1c10p3.json": {
    "group": "rpg",
    "size": 8448,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T11:04:41.547Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T11:04:41.547Z"
   },
   "RPGSystem/rpg-loc-location-floor-1.json": {
    "group": "rpg",
    "size": 1213,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T11:04:41.547Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T12:14:30.216Z",
+     "action": "done",
+     "note": "Batch182 nhom route location: QA 7 file; 83 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
+    }
+   ],
+   "started": "2026-12-03T11:04:41.547Z",
+   "finished": "2026-12-03T12:14:30.216Z",
+   "note": "Batch182 nhom route location: QA 7 file; 83 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
   },
   "RPGSystem/rpg-loc-location-floor-2.json": {
    "group": "rpg",
    "size": 364,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T11:04:41.547Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T12:14:30.216Z",
+     "action": "done",
+     "note": "Batch182 nhom route location: QA 7 file; 83 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
+    }
+   ],
+   "started": "2026-12-03T11:04:41.547Z",
+   "finished": "2026-12-03T12:14:30.216Z",
+   "note": "Batch182 nhom route location: QA 7 file; 83 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
   },
   "RPGSystem/rpg-loc-location-floor-3.json": {
    "group": "rpg",
    "size": 542,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T11:04:41.547Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T12:14:30.216Z",
+     "action": "done",
+     "note": "Batch182 nhom route location: QA 7 file; 83 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
+    }
+   ],
+   "started": "2026-12-03T11:04:41.547Z",
+   "finished": "2026-12-03T12:14:30.216Z",
+   "note": "Batch182 nhom route location: QA 7 file; 83 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong ngoac"
   },
   "RPGSystem/rpg-loc-location-floor-4-b.json": {
    "group": "rpg",
@@ -48782,5 +48922,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-03T11:02:58.281Z"
+ "updated": "2026-12-03T12:14:30.221Z"
 }
