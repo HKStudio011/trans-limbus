@@ -6571,6 +6571,33 @@
     "StoryTheaterDanteNoteDetail_13.json"
    ],
    "note": "Batch176 nhom A: QA 5 file; 43 chuoi sua; 0 ERROR/WARN; da xu ly lech dong"
+  },
+  {
+   "ts": "2026-12-03T04:27:51.658Z",
+   "action": "claim",
+   "files": [
+    "StoryTheaterDanteNoteDetail_7.json",
+    "StoryTheaterDanteNoteDetail_8.json",
+    "StoryTheaterDanteNoteDetail_9.json",
+    "StoryTheaterMain-a1c7p1.json",
+    "ThreadDungeon-a1c9p2.json",
+    "TutorialDesc_Ab.json",
+    "TutorialDesc0-4.json",
+    "TutorialMainUIText_pilgrimage.json",
+    "Walpu7EventText-nextupdate.json",
+    "RPGSystem/rpg-loc-dialogue-choice-common-a1c10p1.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-03T04:53:44.198Z",
+   "action": "done",
+   "files": [
+    "ThreadDungeon-a1c9p2.json",
+    "Walpu7EventText-nextupdate.json",
+    "RPGSystem/rpg-loc-dialogue-choice-common-a1c10p1.json"
+   ],
+   "note": "Batch177 nhom thieu nguon: QA 3 file; 4 chuoi sua; JP/EN goc lien quan du tin cay; khong can skip"
   }
  ],
  "files": {
@@ -20040,9 +20067,22 @@
   "RPGSystem/rpg-loc-dialogue-choice-common-a1c10p1.json": {
    "group": "rpg",
    "size": 422,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T04:27:51.651Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T04:53:44.193Z",
+     "action": "done",
+     "note": "Batch177 nhom thieu nguon: QA 3 file; 4 chuoi sua; JP/EN goc lien quan du tin cay; khong can skip"
+    }
+   ],
+   "started": "2026-12-03T04:27:51.651Z",
+   "finished": "2026-12-03T04:53:44.193Z",
+   "note": "Batch177 nhom thieu nguon: QA 3 file; 4 chuoi sua; JP/EN goc lien quan du tin cay; khong can skip"
   },
   "RPGSystem/rpg-loc-dialogue-choice-floor-1-b.json": {
    "group": "rpg",
@@ -45473,23 +45513,41 @@
   "StoryTheaterDanteNoteDetail_7.json": {
    "group": "story",
    "size": 9809,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T04:27:51.651Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T04:27:51.651Z"
   },
   "StoryTheaterDanteNoteDetail_8.json": {
    "group": "story",
    "size": 7030,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T04:27:51.651Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T04:27:51.651Z"
   },
   "StoryTheaterDanteNoteDetail_9.json": {
    "group": "story",
    "size": 10313,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T04:27:51.651Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T04:27:51.651Z"
   },
   "StoryTheaterDanteNote_10.json": {
    "group": "story",
@@ -45734,9 +45792,15 @@
   "StoryTheaterMain-a1c7p1.json": {
    "group": "story",
    "size": 322,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T04:27:51.651Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T04:27:51.651Z"
   },
   "StoryTheaterMain.json": {
    "group": "story",
@@ -45895,9 +45959,22 @@
   "ThreadDungeon-a1c9p2.json": {
    "group": "story",
    "size": 1566,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T04:27:51.651Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T04:53:44.193Z",
+     "action": "done",
+     "note": "Batch177 nhom thieu nguon: QA 3 file; 4 chuoi sua; JP/EN goc lien quan du tin cay; khong can skip"
+    }
+   ],
+   "started": "2026-12-03T04:27:51.651Z",
+   "finished": "2026-12-03T04:53:44.193Z",
+   "note": "Batch177 nhom thieu nguon: QA 3 file; 4 chuoi sua; JP/EN goc lien quan du tin cay; khong can skip"
   },
   "ThreadDungeon.json": {
    "group": "story",
@@ -45949,16 +46026,28 @@
   "TutorialDesc0-4.json": {
    "group": "story",
    "size": 12515,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T04:27:51.651Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T04:27:51.651Z"
   },
   "TutorialDesc_Ab.json": {
    "group": "story",
    "size": 7103,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T04:27:51.651Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T04:27:51.651Z"
   },
   "TutorialMainUIText.json": {
    "group": "story",
@@ -45983,9 +46072,15 @@
   "TutorialMainUIText_pilgrimage.json": {
    "group": "story",
    "size": 2465,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T04:27:51.651Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T04:27:51.651Z"
   },
   "TutorialMirrorDungeon.json": {
    "group": "story",
@@ -46778,9 +46873,22 @@
   "Walpu7EventText-nextupdate.json": {
    "group": "story",
    "size": 310,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T04:27:51.651Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T04:53:44.193Z",
+     "action": "done",
+     "note": "Batch177 nhom thieu nguon: QA 3 file; 4 chuoi sua; JP/EN goc lien quan du tin cay; khong can skip"
+    }
+   ],
+   "started": "2026-12-03T04:27:51.651Z",
+   "finished": "2026-12-03T04:53:44.193Z",
+   "note": "Batch177 nhom thieu nguon: QA 3 file; 4 chuoi sua; JP/EN goc lien quan du tin cay; khong can skip"
   },
   "Walpu7EventText.json": {
    "group": "story",
@@ -47871,5 +47979,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-03T01:10:15.798Z"
+ "updated": "2026-12-03T04:53:44.198Z"
 }
