@@ -7316,6 +7316,36 @@
     "Ch8TextEffectSettings.json"
    ],
    "note": "Batch194 nhom BossRaid Ch8: QA 2 file; 55 chuoi sua; 0 ERROR; da xu ly 5 chuoi lech dong"
+  },
+  {
+   "ts": "2026-12-03T22:27:59.288Z",
+   "action": "claim",
+   "files": [
+    "ErrorCodeMsg.json",
+    "FAQ.json",
+    "FileDownloadDesc.json",
+    "Filter.json",
+    "FormationNameEtcFilter.json",
+    "FormationNameFilterUI.json",
+    "GachaNotice.json",
+    "GachaTitle.json",
+    "IAPProduct.json",
+    "IAPSticker.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-03T22:50:26.080Z",
+   "action": "done",
+   "files": [
+    "ErrorCodeMsg.json",
+    "Filter.json",
+    "FormationNameEtcFilter.json",
+    "FormationNameFilterUI.json",
+    "GachaNotice.json",
+    "IAPSticker.json"
+   ],
+   "note": "Batch195 nhom UI nho: QA 6 file; 23 chuoi sua; 0 ERROR; WARN con lai nhan [Khoi phuc mua hang]"
   }
  ],
  "files": {
@@ -16171,9 +16201,22 @@
   "ErrorCodeMsg.json": {
    "group": "ui",
    "size": 3348,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T22:27:59.285Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T22:50:26.071Z",
+     "action": "done",
+     "note": "Batch195 nhom UI nho: QA 6 file; 23 chuoi sua; 0 ERROR; WARN con lai nhan [Khoi phuc mua hang]"
+    }
+   ],
+   "started": "2026-12-03T22:27:59.285Z",
+   "finished": "2026-12-03T22:50:26.071Z",
+   "note": "Batch195 nhom UI nho: QA 6 file; 23 chuoi sua; 0 ERROR; WARN con lai nhan [Khoi phuc mua hang]"
   },
   "EventCommonText.json": {
    "group": "story",
@@ -16358,23 +16401,48 @@
   "FAQ.json": {
    "group": "ui",
    "size": 15940,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T22:27:59.285Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T22:27:59.285Z"
   },
   "FileDownloadDesc.json": {
    "group": "ui",
    "size": 8548,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T22:27:59.285Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T22:27:59.285Z"
   },
   "Filter.json": {
    "group": "ui",
    "size": 1108,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T22:27:59.285Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T22:50:26.071Z",
+     "action": "done",
+     "note": "Batch195 nhom UI nho: QA 6 file; 23 chuoi sua; 0 ERROR; WARN con lai nhan [Khoi phuc mua hang]"
+    }
+   ],
+   "started": "2026-12-03T22:27:59.285Z",
+   "finished": "2026-12-03T22:50:26.071Z",
+   "note": "Batch195 nhom UI nho: QA 6 file; 23 chuoi sua; 0 ERROR; WARN con lai nhan [Khoi phuc mua hang]"
   },
   "Fools2025.json": {
    "group": "other",
@@ -16386,16 +16454,42 @@
   "FormationNameEtcFilter.json": {
    "group": "ui",
    "size": 3627,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T22:27:59.285Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T22:50:26.071Z",
+     "action": "done",
+     "note": "Batch195 nhom UI nho: QA 6 file; 23 chuoi sua; 0 ERROR; WARN con lai nhan [Khoi phuc mua hang]"
+    }
+   ],
+   "started": "2026-12-03T22:27:59.285Z",
+   "finished": "2026-12-03T22:50:26.071Z",
+   "note": "Batch195 nhom UI nho: QA 6 file; 23 chuoi sua; 0 ERROR; WARN con lai nhan [Khoi phuc mua hang]"
   },
   "FormationNameFilterUI.json": {
    "group": "ui",
    "size": 1376,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T22:27:59.285Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T22:50:26.071Z",
+     "action": "done",
+     "note": "Batch195 nhom UI nho: QA 6 file; 23 chuoi sua; 0 ERROR; WARN con lai nhan [Khoi phuc mua hang]"
+    }
+   ],
+   "started": "2026-12-03T22:27:59.285Z",
+   "finished": "2026-12-03T22:50:26.071Z",
+   "note": "Batch195 nhom UI nho: QA 6 file; 23 chuoi sua; 0 ERROR; WARN con lai nhan [Khoi phuc mua hang]"
   },
   "FormationUI_S6.json": {
    "group": "ui",
@@ -16407,9 +16501,22 @@
   "GachaNotice.json": {
    "group": "ui",
    "size": 985,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T22:27:59.285Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T22:50:26.071Z",
+     "action": "done",
+     "note": "Batch195 nhom UI nho: QA 6 file; 23 chuoi sua; 0 ERROR; WARN con lai nhan [Khoi phuc mua hang]"
+    }
+   ],
+   "started": "2026-12-03T22:27:59.285Z",
+   "finished": "2026-12-03T22:50:26.071Z",
+   "note": "Batch195 nhom UI nho: QA 6 file; 23 chuoi sua; 0 ERROR; WARN con lai nhan [Khoi phuc mua hang]"
   },
   "GachaTitle-a1c8p2.json": {
    "group": "ui",
@@ -16421,9 +16528,15 @@
   "GachaTitle.json": {
    "group": "ui",
    "size": 26110,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T22:27:59.285Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T22:27:59.285Z"
   },
   "HellsChicken.json": {
    "group": "story",
@@ -16503,16 +16616,35 @@
   "IAPProduct.json": {
    "group": "ui",
    "size": 22718,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T22:27:59.285Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-03T22:27:59.285Z"
   },
   "IAPSticker.json": {
    "group": "ui",
    "size": 397,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-03T22:27:59.285Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T22:50:26.071Z",
+     "action": "done",
+     "note": "Batch195 nhom UI nho: QA 6 file; 23 chuoi sua; 0 ERROR; WARN con lai nhan [Khoi phuc mua hang]"
+    }
+   ],
+   "started": "2026-12-03T22:27:59.285Z",
+   "finished": "2026-12-03T22:50:26.071Z",
+   "note": "Batch195 nhom UI nho: QA 6 file; 23 chuoi sua; 0 ERROR; WARN con lai nhan [Khoi phuc mua hang]"
   },
   "IntegrateAccountUI.json": {
    "group": "ui",
@@ -50956,5 +51088,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-03T22:26:38.499Z"
+ "updated": "2026-12-03T22:50:26.080Z"
 }
