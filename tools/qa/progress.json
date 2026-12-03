@@ -7346,6 +7346,14 @@
     "IAPSticker.json"
    ],
    "note": "Batch195 nhom UI nho: QA 6 file; 23 chuoi sua; 0 ERROR; WARN con lai nhan [Khoi phuc mua hang]"
+  },
+  {
+   "ts": "2026-12-03T23:09:14.323Z",
+   "action": "done",
+   "files": [
+    "GachaTitle.json"
+   ],
+   "note": "Batch195 GachaTitle: QA 221 record; 195 chuoi sua; 0 ERROR; WARN con lai nhan mua da dich"
   }
  ],
  "files": {
@@ -16528,15 +16536,22 @@
   "GachaTitle.json": {
    "group": "ui",
    "size": 26110,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-03T22:27:59.285Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T23:09:14.318Z",
+     "action": "done",
+     "note": "Batch195 GachaTitle: QA 221 record; 195 chuoi sua; 0 ERROR; WARN con lai nhan mua da dich"
     }
    ],
-   "started": "2026-12-03T22:27:59.285Z"
+   "started": "2026-12-03T22:27:59.285Z",
+   "finished": "2026-12-03T23:09:14.318Z",
+   "note": "Batch195 GachaTitle: QA 221 record; 195 chuoi sua; 0 ERROR; WARN con lai nhan mua da dich"
   },
   "HellsChicken.json": {
    "group": "story",
@@ -51088,5 +51103,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-03T22:50:26.080Z"
+ "updated": "2026-12-03T23:09:14.323Z"
 }
