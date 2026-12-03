@@ -7354,6 +7354,15 @@
     "GachaTitle.json"
    ],
    "note": "Batch195 GachaTitle: QA 221 record; 195 chuoi sua; 0 ERROR; WARN con lai nhan mua da dich"
+  },
+  {
+   "ts": "2026-12-03T23:24:13.251Z",
+   "action": "done",
+   "files": [
+    "FAQ.json",
+    "FileDownloadDesc.json"
+   ],
+   "note": "Batch195 nhom FAQ download: QA 2 file; 34 chuoi sua; 0 ERROR; da xu ly lech dong"
   }
  ],
  "files": {
@@ -16409,28 +16418,42 @@
   "FAQ.json": {
    "group": "ui",
    "size": 15940,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-03T22:27:59.285Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T23:24:13.246Z",
+     "action": "done",
+     "note": "Batch195 nhom FAQ download: QA 2 file; 34 chuoi sua; 0 ERROR; da xu ly lech dong"
     }
    ],
-   "started": "2026-12-03T22:27:59.285Z"
+   "started": "2026-12-03T22:27:59.285Z",
+   "finished": "2026-12-03T23:24:13.246Z",
+   "note": "Batch195 nhom FAQ download: QA 2 file; 34 chuoi sua; 0 ERROR; da xu ly lech dong"
   },
   "FileDownloadDesc.json": {
    "group": "ui",
    "size": 8548,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-03T22:27:59.285Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T23:24:13.246Z",
+     "action": "done",
+     "note": "Batch195 nhom FAQ download: QA 2 file; 34 chuoi sua; 0 ERROR; da xu ly lech dong"
     }
    ],
-   "started": "2026-12-03T22:27:59.285Z"
+   "started": "2026-12-03T22:27:59.285Z",
+   "finished": "2026-12-03T23:24:13.246Z",
+   "note": "Batch195 nhom FAQ download: QA 2 file; 34 chuoi sua; 0 ERROR; da xu ly lech dong"
   },
   "Filter.json": {
    "group": "ui",
@@ -51103,5 +51126,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-03T23:09:14.323Z"
+ "updated": "2026-12-03T23:24:13.251Z"
 }
