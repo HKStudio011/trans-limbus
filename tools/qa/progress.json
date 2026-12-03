@@ -6681,6 +6681,15 @@
     "RPGSystem/rpg-loc-dialogue-choice-route-c2.json"
    ],
    "note": "Batch179 nhom choice nho: QA 4 file; 4 chuoi sua; tat ca OK"
+  },
+  {
+   "ts": "2026-12-03T07:00:30.375Z",
+   "action": "done",
+   "files": [
+    "RPGSystem/rpg-loc-dialogue-common-a1c10p1.json",
+    "RPGSystem/rpg-loc-dialogue-common-a1c10p3.json"
+   ],
+   "note": "Batch179 nhom common p1 p3: QA 2 file; 16 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong <...>"
   }
  ],
  "files": {
@@ -20450,15 +20459,22 @@
   "RPGSystem/rpg-loc-dialogue-common-a1c10p1.json": {
    "group": "rpg",
    "size": 37095,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-03T06:20:44.702Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T07:00:30.372Z",
+     "action": "done",
+     "note": "Batch179 nhom common p1 p3: QA 2 file; 16 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong <...>"
     }
    ],
-   "started": "2026-12-03T06:20:44.702Z"
+   "started": "2026-12-03T06:20:44.702Z",
+   "finished": "2026-12-03T07:00:30.372Z",
+   "note": "Batch179 nhom common p1 p3: QA 2 file; 16 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong <...>"
   },
   "RPGSystem/rpg-loc-dialogue-common-a1c10p2.json": {
    "group": "rpg",
@@ -20476,15 +20492,22 @@
   "RPGSystem/rpg-loc-dialogue-common-a1c10p3.json": {
    "group": "rpg",
    "size": 265,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-03T06:20:44.702Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-03T07:00:30.372Z",
+     "action": "done",
+     "note": "Batch179 nhom common p1 p3: QA 2 file; 16 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong <...>"
     }
    ],
-   "started": "2026-12-03T06:20:44.702Z"
+   "started": "2026-12-03T06:20:44.702Z",
+   "finished": "2026-12-03T07:00:30.372Z",
+   "note": "Batch179 nhom common p1 p3: QA 2 file; 16 chuoi sua; 0 ERROR; WARN con lai noi dung da dich trong <...>"
   },
   "RPGSystem/rpg-loc-dialogue-floor-1-b.json": {
    "group": "rpg",
@@ -48329,5 +48352,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-03T06:39:35.844Z"
+ "updated": "2026-12-03T07:00:30.375Z"
 }
