@@ -8269,6 +8269,33 @@
     "BattleAnnouncerDlg/Announcer_Sweepers_48.json"
    ],
    "note": "Batch214 nhom Sode Sweepers: QA 3 file; 69 chuoi sua; verify OK; da dich du 32 chuoi Sweepers47"
+  },
+  {
+   "ts": "2026-12-04T20:24:47.406Z",
+   "action": "claim",
+   "files": [
+    "BattleAnnouncerDlg/Announcer_XichunWei_36.json",
+    "BattleAnnouncerDlg/Announcer_Yesod_16.json",
+    "BattleAnnouncerDlg/Announcer_Yisang_6.json",
+    "BattleAnnouncerDlg/Announcer_Yuri_9.json",
+    "BattleAnnouncerDlg/Announcer_ZigongZilu_30.json",
+    "BgmLyrics/BgmLyrics_10948.json",
+    "BgmLyrics/BgmLyrics_Ahab.json",
+    "BgmLyrics/BgmLyrics_Credit.json",
+    "BgmLyrics/BgmLyrics_Credit10.json",
+    "BgmLyrics/BgmLyrics_Credit4.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-04T20:49:20.766Z",
+   "action": "done",
+   "files": [
+    "BgmLyrics/BgmLyrics_Credit.json",
+    "BgmLyrics/BgmLyrics_Credit10.json",
+    "BgmLyrics/BgmLyrics_Credit4.json"
+   ],
+   "note": "Batch215 nhom Credit lyrics: QA 3 file; 32 chuoi sua; tat ca verify OK"
   }
  ],
  "files": {
@@ -12482,37 +12509,67 @@
   "BattleAnnouncerDlg/Announcer_XichunWei_36.json": {
    "group": "voice",
    "size": 9364,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T20:24:47.404Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T20:24:47.404Z"
   },
   "BattleAnnouncerDlg/Announcer_Yesod_16.json": {
    "group": "voice",
    "size": 7333,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T20:24:47.404Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T20:24:47.404Z"
   },
   "BattleAnnouncerDlg/Announcer_Yisang_6.json": {
    "group": "voice",
    "size": 5079,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T20:24:47.404Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T20:24:47.404Z"
   },
   "BattleAnnouncerDlg/Announcer_Yuri_9.json": {
    "group": "voice",
    "size": 4691,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T20:24:47.404Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T20:24:47.404Z"
   },
   "BattleAnnouncerDlg/Announcer_ZigongZilu_30.json": {
    "group": "voice",
    "size": 7880,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T20:24:47.404Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T20:24:47.404Z"
   },
   "BattleHint.json": {
    "group": "gameplay",
@@ -14197,37 +14254,88 @@
   "BgmLyrics/BgmLyrics_10948.json": {
    "group": "voice",
    "size": 1081,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T20:24:47.404Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T20:24:47.404Z"
   },
   "BgmLyrics/BgmLyrics_Ahab.json": {
    "group": "voice",
    "size": 2838,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T20:24:47.404Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T20:24:47.404Z"
   },
   "BgmLyrics/BgmLyrics_Credit.json": {
    "group": "voice",
    "size": 2556,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T20:24:47.404Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T20:49:20.762Z",
+     "action": "done",
+     "note": "Batch215 nhom Credit lyrics: QA 3 file; 32 chuoi sua; tat ca verify OK"
+    }
+   ],
+   "started": "2026-12-04T20:24:47.404Z",
+   "finished": "2026-12-04T20:49:20.762Z",
+   "note": "Batch215 nhom Credit lyrics: QA 3 file; 32 chuoi sua; tat ca verify OK"
   },
   "BgmLyrics/BgmLyrics_Credit10.json": {
    "group": "voice",
    "size": 3221,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T20:24:47.404Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T20:49:20.762Z",
+     "action": "done",
+     "note": "Batch215 nhom Credit lyrics: QA 3 file; 32 chuoi sua; tat ca verify OK"
+    }
+   ],
+   "started": "2026-12-04T20:24:47.404Z",
+   "finished": "2026-12-04T20:49:20.762Z",
+   "note": "Batch215 nhom Credit lyrics: QA 3 file; 32 chuoi sua; tat ca verify OK"
   },
   "BgmLyrics/BgmLyrics_Credit4.json": {
    "group": "voice",
    "size": 3923,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T20:24:47.404Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T20:49:20.762Z",
+     "action": "done",
+     "note": "Batch215 nhom Credit lyrics: QA 3 file; 32 chuoi sua; tat ca verify OK"
+    }
+   ],
+   "started": "2026-12-04T20:24:47.404Z",
+   "finished": "2026-12-04T20:49:20.762Z",
+   "note": "Batch215 nhom Credit lyrics: QA 3 file; 32 chuoi sua; tat ca verify OK"
   },
   "BgmLyrics/BgmLyrics_Credit7.json": {
    "group": "voice",
@@ -54509,5 +54617,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-04T20:22:19.364Z"
+ "updated": "2026-12-04T20:49:20.766Z"
 }
