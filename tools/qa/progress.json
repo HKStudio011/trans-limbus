@@ -7638,6 +7638,38 @@
     "DungeonStartBuffs_MD7.json"
    ],
    "note": "Batch201 nhom Dungeon buffs: QA 3 file; 88 chuoi sua; 0 ERROR; MD7 da khoi phuc 41 tag mau"
+  },
+  {
+   "ts": "2026-12-04T05:37:53.705Z",
+   "action": "claim",
+   "files": [
+    "GachaTitle-a1c8p2.json",
+    "IAPProduct-a1c10.json",
+    "IAPProduct-a1c6.json",
+    "IAPProduct-a1c7.json",
+    "IAPProduct-a1c8.json",
+    "IAPProduct-a1c9.json",
+    "LobbyBGM-29.json",
+    "MainUIText_UPDATE_ON_0720.json",
+    "MainUIText-a1c10p1.json",
+    "MainUIText-a1c7p1.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-04T06:27:24.551Z",
+   "action": "done",
+   "files": [
+    "GachaTitle-a1c8p2.json",
+    "IAPProduct-a1c10.json",
+    "IAPProduct-a1c6.json",
+    "IAPProduct-a1c7.json",
+    "LobbyBGM-29.json",
+    "MainUIText_UPDATE_ON_0720.json",
+    "MainUIText-a1c10p1.json",
+    "MainUIText-a1c7p1.json"
+   ],
+   "note": "Batch202 nhom small UI: QA 8 file; 72 chuoi sua; 0 ERROR; da xu ly lech dong IAP a1c7"
   }
  ],
  "files": {
@@ -17152,9 +17184,22 @@
   "GachaTitle-a1c8p2.json": {
    "group": "ui",
    "size": 156,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T05:37:53.699Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T06:27:24.538Z",
+     "action": "done",
+     "note": "Batch202 nhom small UI: QA 8 file; 72 chuoi sua; 0 ERROR; da xu ly lech dong IAP a1c7"
+    }
+   ],
+   "started": "2026-12-04T05:37:53.699Z",
+   "finished": "2026-12-04T06:27:24.538Z",
+   "note": "Batch202 nhom small UI: QA 8 file; 72 chuoi sua; 0 ERROR; da xu ly lech dong IAP a1c7"
   },
   "GachaTitle.json": {
    "group": "ui",
@@ -17219,37 +17264,88 @@
   "IAPProduct-a1c10.json": {
    "group": "ui",
    "size": 7329,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T05:37:53.699Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T06:27:24.538Z",
+     "action": "done",
+     "note": "Batch202 nhom small UI: QA 8 file; 72 chuoi sua; 0 ERROR; da xu ly lech dong IAP a1c7"
+    }
+   ],
+   "started": "2026-12-04T05:37:53.699Z",
+   "finished": "2026-12-04T06:27:24.538Z",
+   "note": "Batch202 nhom small UI: QA 8 file; 72 chuoi sua; 0 ERROR; da xu ly lech dong IAP a1c7"
   },
   "IAPProduct-a1c6.json": {
    "group": "ui",
    "size": 20,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T05:37:53.699Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T06:27:24.538Z",
+     "action": "done",
+     "note": "Batch202 nhom small UI: QA 8 file; 72 chuoi sua; 0 ERROR; da xu ly lech dong IAP a1c7"
+    }
+   ],
+   "started": "2026-12-04T05:37:53.699Z",
+   "finished": "2026-12-04T06:27:24.538Z",
+   "note": "Batch202 nhom small UI: QA 8 file; 72 chuoi sua; 0 ERROR; da xu ly lech dong IAP a1c7"
   },
   "IAPProduct-a1c7.json": {
    "group": "ui",
    "size": 919,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T05:37:53.699Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T06:27:24.538Z",
+     "action": "done",
+     "note": "Batch202 nhom small UI: QA 8 file; 72 chuoi sua; 0 ERROR; da xu ly lech dong IAP a1c7"
+    }
+   ],
+   "started": "2026-12-04T05:37:53.699Z",
+   "finished": "2026-12-04T06:27:24.538Z",
+   "note": "Batch202 nhom small UI: QA 8 file; 72 chuoi sua; 0 ERROR; da xu ly lech dong IAP a1c7"
   },
   "IAPProduct-a1c8.json": {
    "group": "ui",
    "size": 16959,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T05:37:53.699Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T05:37:53.699Z"
   },
   "IAPProduct-a1c9.json": {
    "group": "ui",
    "size": 18734,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T05:37:53.699Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T05:37:53.699Z"
   },
   "IAPProduct.json": {
    "group": "ui",
@@ -17573,9 +17669,22 @@
   "LobbyBGM-29.json": {
    "group": "ui",
    "size": 4969,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T05:37:53.699Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T06:27:24.538Z",
+     "action": "done",
+     "note": "Batch202 nhom small UI: QA 8 file; 72 chuoi sua; 0 ERROR; da xu ly lech dong IAP a1c7"
+    }
+   ],
+   "started": "2026-12-04T05:37:53.699Z",
+   "finished": "2026-12-04T06:27:24.538Z",
+   "note": "Batch202 nhom small UI: QA 8 file; 72 chuoi sua; 0 ERROR; da xu ly lech dong IAP a1c7"
   },
   "LobbyBGM.json": {
    "group": "ui",
@@ -17660,16 +17769,42 @@
   "MainUIText-a1c10p1.json": {
    "group": "ui",
    "size": 7785,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T05:37:53.699Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T06:27:24.538Z",
+     "action": "done",
+     "note": "Batch202 nhom small UI: QA 8 file; 72 chuoi sua; 0 ERROR; da xu ly lech dong IAP a1c7"
+    }
+   ],
+   "started": "2026-12-04T05:37:53.699Z",
+   "finished": "2026-12-04T06:27:24.538Z",
+   "note": "Batch202 nhom small UI: QA 8 file; 72 chuoi sua; 0 ERROR; da xu ly lech dong IAP a1c7"
   },
   "MainUIText-a1c7p1.json": {
    "group": "ui",
    "size": 1616,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T05:37:53.699Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T06:27:24.538Z",
+     "action": "done",
+     "note": "Batch202 nhom small UI: QA 8 file; 72 chuoi sua; 0 ERROR; da xu ly lech dong IAP a1c7"
+    }
+   ],
+   "started": "2026-12-04T05:37:53.699Z",
+   "finished": "2026-12-04T06:27:24.538Z",
+   "note": "Batch202 nhom small UI: QA 8 file; 72 chuoi sua; 0 ERROR; da xu ly lech dong IAP a1c7"
   },
   "MainUIText.json": {
    "group": "ui",
@@ -17694,9 +17829,22 @@
   "MainUIText_UPDATE_ON_0720.json": {
    "group": "ui",
    "size": 964,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T05:37:53.699Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T06:27:24.538Z",
+     "action": "done",
+     "note": "Batch202 nhom small UI: QA 8 file; 72 chuoi sua; 0 ERROR; da xu ly lech dong IAP a1c7"
+    }
+   ],
+   "started": "2026-12-04T05:37:53.699Z",
+   "finished": "2026-12-04T06:27:24.538Z",
+   "note": "Batch202 nhom small UI: QA 8 file; 72 chuoi sua; 0 ERROR; da xu ly lech dong IAP a1c7"
   },
   "MentalCondition-a1c6p3.json": {
    "group": "gameplay",
@@ -52188,5 +52336,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-04T05:34:42.553Z"
+ "updated": "2026-12-04T06:27:24.551Z"
 }
