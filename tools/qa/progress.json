@@ -7917,6 +7917,15 @@
     "UserTicket-L-a1c9p3.json"
    ],
    "note": "Batch207 nhom L tickets: QA 8 file; 33 chuoi sua; 0 ERROR; file rong giu nguyen"
+  },
+  {
+   "ts": "2026-12-04T11:14:43.057Z",
+   "action": "done",
+   "files": [
+    "UserTicket-EGOBg.json",
+    "UserTicket-EGOBg-a1c9p3.json"
+   ],
+   "note": "Batch207 nhom EGO ticket main: QA 83 record; 30 chuoi sua; verify OK; da dong bo ten Guong cua Danh xung va Nhen"
   }
  ],
  "files": {
@@ -51765,28 +51774,42 @@
   "UserTicket-EGOBg-a1c9p3.json": {
    "group": "ui",
    "size": 20,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-04T10:36:25.252Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T11:14:43.047Z",
+     "action": "done",
+     "note": "Batch207 nhom EGO ticket main: QA 83 record; 30 chuoi sua; verify OK; da dong bo ten Guong cua Danh xung va Nhen"
     }
    ],
-   "started": "2026-12-04T10:36:25.252Z"
+   "started": "2026-12-04T10:36:25.252Z",
+   "finished": "2026-12-04T11:14:43.047Z",
+   "note": "Batch207 nhom EGO ticket main: QA 83 record; 30 chuoi sua; verify OK; da dong bo ten Guong cua Danh xung va Nhen"
   },
   "UserTicket-EGOBg.json": {
    "group": "ui",
    "size": 14126,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-04T10:36:25.252Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T11:14:43.047Z",
+     "action": "done",
+     "note": "Batch207 nhom EGO ticket main: QA 83 record; 30 chuoi sua; verify OK; da dong bo ten Guong cua Danh xung va Nhen"
     }
    ],
-   "started": "2026-12-04T10:36:25.252Z"
+   "started": "2026-12-04T10:36:25.252Z",
+   "finished": "2026-12-04T11:14:43.047Z",
+   "note": "Batch207 nhom EGO ticket main: QA 83 record; 30 chuoi sua; verify OK; da dong bo ten Guong cua Danh xung va Nhen"
   },
   "UserTicket-L-a1c10p1.json": {
    "group": "ui",
@@ -53233,5 +53256,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-04T11:00:34.996Z"
+ "updated": "2026-12-04T11:14:43.057Z"
 }
