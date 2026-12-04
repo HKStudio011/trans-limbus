@@ -7844,6 +7844,31 @@
     "UI_Mission_MirrorDungeon7Event.json"
    ],
    "note": "Batch205 nhom Mission MD6 7: QA 2 file; 52 chuoi sua; tat ca verify OK"
+  },
+  {
+   "ts": "2026-12-04T10:06:23.304Z",
+   "action": "claim",
+   "files": [
+    "UserBanner-a1c7p3.json",
+    "UserBanner-a1c8p1.json",
+    "UserInfo_Friends.json",
+    "UserTicket-EGOBg-a1c10p1.json",
+    "UserTicket-EGOBg-a1c10p3.json",
+    "UserTicket-EGOBg-a1c6.json",
+    "UserTicket-EGOBg-a1c7p1.json",
+    "UserTicket-EGOBg-a1c7p3.json",
+    "UserTicket-EGOBg-a1c8p1.json",
+    "UserTicket-EGOBg-a1c9p1.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-04T10:31:07.127Z",
+   "action": "done",
+   "files": [
+    "UserInfo_Friends.json"
+   ],
+   "note": "Batch206 UserInfo_Friends: QA 71 record; 21 chuoi sua; verify OK"
   }
  ],
  "files": {
@@ -51452,16 +51477,28 @@
   "UserBanner-a1c7p3.json": {
    "group": "ui",
    "size": 721,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T10:06:23.302Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T10:06:23.302Z"
   },
   "UserBanner-a1c8p1.json": {
    "group": "ui",
    "size": 1424,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T10:06:23.302Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T10:06:23.302Z"
   },
   "UserBanner.json": {
    "group": "ui",
@@ -51506,58 +51543,113 @@
   "UserInfo_Friends.json": {
    "group": "ui",
    "size": 6399,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T10:06:23.302Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T10:31:07.126Z",
+     "action": "done",
+     "note": "Batch206 UserInfo_Friends: QA 71 record; 21 chuoi sua; verify OK"
+    }
+   ],
+   "started": "2026-12-04T10:06:23.302Z",
+   "finished": "2026-12-04T10:31:07.126Z",
+   "note": "Batch206 UserInfo_Friends: QA 71 record; 21 chuoi sua; verify OK"
   },
   "UserTicket-EGOBg-a1c10p1.json": {
    "group": "ui",
    "size": 384,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T10:06:23.302Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T10:06:23.302Z"
   },
   "UserTicket-EGOBg-a1c10p3.json": {
    "group": "ui",
    "size": 444,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T10:06:23.302Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T10:06:23.302Z"
   },
   "UserTicket-EGOBg-a1c6.json": {
    "group": "ui",
    "size": 558,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T10:06:23.302Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T10:06:23.302Z"
   },
   "UserTicket-EGOBg-a1c7p1.json": {
    "group": "ui",
    "size": 467,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T10:06:23.302Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T10:06:23.302Z"
   },
   "UserTicket-EGOBg-a1c7p3.json": {
    "group": "ui",
    "size": 577,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T10:06:23.302Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T10:06:23.302Z"
   },
   "UserTicket-EGOBg-a1c8p1.json": {
    "group": "ui",
    "size": 1423,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T10:06:23.302Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T10:06:23.302Z"
   },
   "UserTicket-EGOBg-a1c9p1.json": {
    "group": "ui",
    "size": 560,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T10:06:23.302Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T10:06:23.302Z"
   },
   "UserTicket-EGOBg-a1c9p3.json": {
    "group": "ui",
@@ -52914,5 +53006,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-04T10:04:48.151Z"
+ "updated": "2026-12-04T10:31:07.127Z"
 }
