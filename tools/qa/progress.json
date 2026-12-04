@@ -8372,6 +8372,32 @@
     "BgmLyrics/BgmLyrics_MaouHeath.json"
    ],
    "note": "Batch216 MaouHeath: QA 97 record; 8 chuoi sua; verify OK; da sua 2 cau lap wont stay broken"
+  },
+  {
+   "ts": "2026-12-04T22:54:48.638Z",
+   "action": "claim",
+   "files": [
+    "BgmLyrics/BgmLyrics_Saikai.json",
+    "BgmLyrics/BgmLyrics_TianTian.json",
+    "EGOVoiceDig/Voice_EGO_Common_998.json",
+    "EGOVoiceDig/Voice_EGO_DonQuixote_3.json",
+    "EGOVoiceDig/Voice_EGO_Enemy_999.json",
+    "EGOVoiceDig/Voice_EGO_Faust_2.json",
+    "EGOVoiceDig/Voice_EGO_Gregor_12.json",
+    "EGOVoiceDig/Voice_EGO_Heathcliff_7.json",
+    "EGOVoiceDig/Voice_EGO_HongLu_6.json",
+    "EGOVoiceDig/Voice_EGO_Ishmael_8.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-04T23:41:12.702Z",
+   "action": "done",
+   "files": [
+    "BgmLyrics/BgmLyrics_Saikai.json",
+    "BgmLyrics/BgmLyrics_TianTian.json"
+   ],
+   "note": "Batch217 nhom Saikai Tian: QA 2 file; 55 chuoi sua; tat ca verify OK"
   }
  ],
  "files": {
@@ -14665,16 +14691,42 @@
   "BgmLyrics/BgmLyrics_Saikai.json": {
    "group": "voice",
    "size": 3540,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T22:54:48.634Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T23:41:12.698Z",
+     "action": "done",
+     "note": "Batch217 nhom Saikai Tian: QA 2 file; 55 chuoi sua; tat ca verify OK"
+    }
+   ],
+   "started": "2026-12-04T22:54:48.634Z",
+   "finished": "2026-12-04T23:41:12.698Z",
+   "note": "Batch217 nhom Saikai Tian: QA 2 file; 55 chuoi sua; tat ca verify OK"
   },
   "BgmLyrics/BgmLyrics_TianTian.json": {
    "group": "voice",
    "size": 6761,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T22:54:48.634Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T23:41:12.698Z",
+     "action": "done",
+     "note": "Batch217 nhom Saikai Tian: QA 2 file; 55 chuoi sua; tat ca verify OK"
+    }
+   ],
+   "started": "2026-12-04T22:54:48.634Z",
+   "finished": "2026-12-04T23:41:12.698Z",
+   "note": "Batch217 nhom Saikai Tian: QA 2 file; 55 chuoi sua; tat ca verify OK"
   },
   "BossRaidUI-2.json": {
    "group": "ui",
@@ -16886,58 +16938,106 @@
   "EGOVoiceDig/Voice_EGO_Common_998.json": {
    "group": "voice",
    "size": 1838,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T22:54:48.634Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T22:54:48.634Z"
   },
   "EGOVoiceDig/Voice_EGO_DonQuixote_3.json": {
    "group": "voice",
    "size": 5784,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T22:54:48.634Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T22:54:48.634Z"
   },
   "EGOVoiceDig/Voice_EGO_Enemy_999.json": {
    "group": "voice",
    "size": 7108,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T22:54:48.634Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T22:54:48.634Z"
   },
   "EGOVoiceDig/Voice_EGO_Faust_2.json": {
    "group": "voice",
    "size": 5848,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T22:54:48.634Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T22:54:48.634Z"
   },
   "EGOVoiceDig/Voice_EGO_Gregor_12.json": {
    "group": "voice",
    "size": 4792,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T22:54:48.634Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T22:54:48.634Z"
   },
   "EGOVoiceDig/Voice_EGO_Heathcliff_7.json": {
    "group": "voice",
    "size": 4654,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T22:54:48.634Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T22:54:48.634Z"
   },
   "EGOVoiceDig/Voice_EGO_HongLu_6.json": {
    "group": "voice",
    "size": 6401,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T22:54:48.634Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T22:54:48.634Z"
   },
   "EGOVoiceDig/Voice_EGO_Ishmael_8.json": {
    "group": "voice",
    "size": 4726,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T22:54:48.634Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T22:54:48.634Z"
   },
   "EGOVoiceDig/Voice_EGO_Meursault_5.json": {
    "group": "voice",
@@ -54872,5 +54972,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-04T22:42:46.812Z"
+ "updated": "2026-12-04T23:41:12.702Z"
 }
