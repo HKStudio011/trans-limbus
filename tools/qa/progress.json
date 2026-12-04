@@ -8118,6 +8118,33 @@
     "BattleAnnouncerDlg/Announcer_LaMancha_22.json"
    ],
    "note": "Batch211 nhom Announcer C: QA 3 file; 77 chuoi sua; tat ca verify OK"
+  },
+  {
+   "ts": "2026-12-04T16:03:06.263Z",
+   "action": "claim",
+   "files": [
+    "BattleAnnouncerDlg/Announcer_LCDAengdu_90004.json",
+    "BattleAnnouncerDlg/Announcer_LCE_45.json",
+    "BattleAnnouncerDlg/Announcer_Leiheng_40.json",
+    "BattleAnnouncerDlg/Announcer_Magical_32.json",
+    "BattleAnnouncerDlg/Announcer_Malkuth_10.json",
+    "BattleAnnouncerDlg/Announcer_MatthiasKira_51.json",
+    "BattleAnnouncerDlg/Announcer_Meursault_57.json",
+    "BattleAnnouncerDlg/Announcer_Molar_17.json",
+    "BattleAnnouncerDlg/Announcer_Nellie_13.json",
+    "BattleAnnouncerDlg/Announcer_Netzach_24.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-04T16:39:28.610Z",
+   "action": "done",
+   "files": [
+    "BattleAnnouncerDlg/Announcer_LCDAengdu_90004.json",
+    "BattleAnnouncerDlg/Announcer_LCE_45.json",
+    "BattleAnnouncerDlg/Announcer_Leiheng_40.json"
+   ],
+   "note": "Batch212 nhom LCE LCD Lei: QA 3 file; 55 chuoi sua; verify OK; LCE root va subfolder hash giong nhau"
   }
  ],
  "files": {
@@ -11731,16 +11758,42 @@
   "BattleAnnouncerDlg/Announcer_LCDAengdu_90004.json": {
    "group": "voice",
    "size": 2864,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T16:03:06.253Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T16:39:28.603Z",
+     "action": "done",
+     "note": "Batch212 nhom LCE LCD Lei: QA 3 file; 55 chuoi sua; verify OK; LCE root va subfolder hash giong nhau"
+    }
+   ],
+   "started": "2026-12-04T16:03:06.253Z",
+   "finished": "2026-12-04T16:39:28.603Z",
+   "note": "Batch212 nhom LCE LCD Lei: QA 3 file; 55 chuoi sua; verify OK; LCE root va subfolder hash giong nhau"
   },
   "BattleAnnouncerDlg/Announcer_LCE_45.json": {
    "group": "voice",
    "size": 10563,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T16:03:06.253Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T16:39:28.603Z",
+     "action": "done",
+     "note": "Batch212 nhom LCE LCD Lei: QA 3 file; 55 chuoi sua; verify OK; LCE root va subfolder hash giong nhau"
+    }
+   ],
+   "started": "2026-12-04T16:03:06.253Z",
+   "finished": "2026-12-04T16:39:28.603Z",
+   "note": "Batch212 nhom LCE LCD Lei: QA 3 file; 55 chuoi sua; verify OK; LCE root va subfolder hash giong nhau"
   },
   "BattleAnnouncerDlg/Announcer_LaMancha_22.json": {
    "group": "voice",
@@ -11765,58 +11818,113 @@
   "BattleAnnouncerDlg/Announcer_Leiheng_40.json": {
    "group": "voice",
    "size": 9473,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T16:03:06.253Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T16:39:28.603Z",
+     "action": "done",
+     "note": "Batch212 nhom LCE LCD Lei: QA 3 file; 55 chuoi sua; verify OK; LCE root va subfolder hash giong nhau"
+    }
+   ],
+   "started": "2026-12-04T16:03:06.253Z",
+   "finished": "2026-12-04T16:39:28.603Z",
+   "note": "Batch212 nhom LCE LCD Lei: QA 3 file; 55 chuoi sua; verify OK; LCE root va subfolder hash giong nhau"
   },
   "BattleAnnouncerDlg/Announcer_Magical_32.json": {
    "group": "voice",
    "size": 8901,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T16:03:06.253Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T16:03:06.253Z"
   },
   "BattleAnnouncerDlg/Announcer_Malkuth_10.json": {
    "group": "voice",
    "size": 7627,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T16:03:06.253Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T16:03:06.253Z"
   },
   "BattleAnnouncerDlg/Announcer_MatthiasKira_51.json": {
    "group": "voice",
    "size": 10288,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T16:03:06.253Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T16:03:06.253Z"
   },
   "BattleAnnouncerDlg/Announcer_Meursault_57.json": {
    "group": "voice",
    "size": 5631,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T16:03:06.253Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T16:03:06.253Z"
   },
   "BattleAnnouncerDlg/Announcer_Molar_17.json": {
    "group": "voice",
    "size": 8193,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T16:03:06.253Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T16:03:06.253Z"
   },
   "BattleAnnouncerDlg/Announcer_Nellie_13.json": {
    "group": "voice",
    "size": 7159,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T16:03:06.253Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T16:03:06.253Z"
   },
   "BattleAnnouncerDlg/Announcer_Netzach_24.json": {
    "group": "voice",
    "size": 6345,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T16:03:06.253Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T16:03:06.253Z"
   },
   "BattleAnnouncerDlg/Announcer_PinkyChibi_41.json": {
    "group": "voice",
@@ -53968,5 +54076,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-04T16:02:08.928Z"
+ "updated": "2026-12-04T16:39:28.610Z"
 }
