@@ -7536,6 +7536,14 @@
     "UserInfoBannerDesc.json"
    ],
    "note": "Batch199 nhom Tooltip UserInfo: QA 4 file; 8 chuoi sua; 0 ERROR; UserInfo da doi chieu UserBanner"
+  },
+  {
+   "ts": "2026-12-04T04:18:34.123Z",
+   "action": "done",
+   "files": [
+    "UserBanner.json"
+   ],
+   "note": "Batch199 UserBanner: QA 99 record; 23 chuoi sua; verify OK; id3 giu theo KR do EN khac nghia"
   }
  ],
  "files": {
@@ -50369,15 +50377,22 @@
   "UserBanner.json": {
    "group": "ui",
    "size": 22622,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-04T03:46:50.035Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T04:18:34.120Z",
+     "action": "done",
+     "note": "Batch199 UserBanner: QA 99 record; 23 chuoi sua; verify OK; id3 giu theo KR do EN khac nghia"
     }
    ],
-   "started": "2026-12-04T03:46:50.035Z"
+   "started": "2026-12-04T03:46:50.035Z",
+   "finished": "2026-12-04T04:18:34.120Z",
+   "note": "Batch199 UserBanner: QA 99 record; 23 chuoi sua; verify OK; id3 giu theo KR do EN khac nghia"
   },
   "UserInfoBannerDesc.json": {
    "group": "ui",
@@ -51784,5 +51799,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-04T04:08:08.237Z"
+ "updated": "2026-12-04T04:18:34.123Z"
 }
