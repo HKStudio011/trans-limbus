@@ -7788,6 +7788,14 @@
     "SeasonTitle-a1c7.json"
    ],
    "note": "Batch204 nhom Passive small: QA 6 file; 31 chuoi sua; 0 ERROR; cac file rong giu nguyen"
+  },
+  {
+   "ts": "2026-12-04T08:55:39.471Z",
+   "action": "done",
+   "files": [
+    "Passive_Ego.json"
+   ],
+   "note": "Batch204 Passive_Ego: QA 128 record; 54 chuoi sua; 0 ERROR; da xu ly 9 newline va khoi phuc 2 token co che"
   }
  ],
  "files": {
@@ -19101,15 +19109,22 @@
   "Passive_Ego.json": {
    "group": "ui",
    "size": 55904,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-04T08:05:40.040Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T08:55:39.469Z",
+     "action": "done",
+     "note": "Batch204 Passive_Ego: QA 128 record; 54 chuoi sua; 0 ERROR; da xu ly 9 newline va khoi phuc 2 token co che"
     }
    ],
-   "started": "2026-12-04T08:05:40.040Z"
+   "started": "2026-12-04T08:05:40.040Z",
+   "finished": "2026-12-04T08:55:39.469Z",
+   "note": "Batch204 Passive_Ego: QA 128 record; 54 chuoi sua; 0 ERROR; da xu ly 9 newline va khoi phuc 2 token co che"
   },
   "Passives-BossRaid.json": {
    "group": "gameplay",
@@ -52721,5 +52736,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-04T08:53:27.524Z"
+ "updated": "2026-12-04T08:55:39.471Z"
 }
