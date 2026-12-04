@@ -8364,6 +8364,14 @@
     "BgmLyrics/BgmLyrics_Rendezvous.json"
    ],
    "note": "Batch216 nhom Dong Don Rendezvous: QA 3 file; 84 chuoi sua; tat ca verify OK"
+  },
+  {
+   "ts": "2026-12-04T22:42:46.812Z",
+   "action": "done",
+   "files": [
+    "BgmLyrics/BgmLyrics_MaouHeath.json"
+   ],
+   "note": "Batch216 MaouHeath: QA 97 record; 8 chuoi sua; verify OK; da sua 2 cau lap wont stay broken"
   }
  ],
  "files": {
@@ -14597,15 +14605,22 @@
   "BgmLyrics/BgmLyrics_MaouHeath.json": {
    "group": "voice",
    "size": 11225,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-04T21:34:52.056Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T22:42:46.806Z",
+     "action": "done",
+     "note": "Batch216 MaouHeath: QA 97 record; 8 chuoi sua; verify OK; da sua 2 cau lap wont stay broken"
     }
    ],
-   "started": "2026-12-04T21:34:52.056Z"
+   "started": "2026-12-04T21:34:52.056Z",
+   "finished": "2026-12-04T22:42:46.806Z",
+   "note": "Batch216 MaouHeath: QA 97 record; 8 chuoi sua; verify OK; da sua 2 cau lap wont stay broken"
   },
   "BgmLyrics/BgmLyrics_Pv.json": {
    "group": "voice",
@@ -54857,5 +54872,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-04T22:36:16.818Z"
+ "updated": "2026-12-04T22:42:46.812Z"
 }
