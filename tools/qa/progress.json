@@ -7426,6 +7426,34 @@
     "MainUIText.json"
    ],
    "note": "Batch196 MainUIText: QA 526 record; 231 chuoi sua; 0 ERROR; da xu ly 11 chuoi lech dong"
+  },
+  {
+   "ts": "2026-12-04T01:55:29.989Z",
+   "action": "claim",
+   "files": [
+    "MirrorDungeonRentalName.json",
+    "MirrorDungeonRentalUI.json",
+    "MirrorDungeonUI.json",
+    "MissionUIText.json",
+    "PilgrimageUIText.json",
+    "Quest.json",
+    "ReturnPolicy.json",
+    "RewardDungeonUI.json",
+    "RPGSuicideBoxUI.json",
+    "SeasonTitle.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-04T02:29:08.861Z",
+   "action": "done",
+   "files": [
+    "ReturnPolicy.json",
+    "RewardDungeonUI.json",
+    "RPGSuicideBoxUI.json",
+    "SeasonTitle.json"
+   ],
+   "note": "Batch197 nhom Return Reward: QA 4 file; 22 chuoi sua; 0 ERROR; da sua nghia nguoc PACKAGE_A"
   }
  ],
  "files": {
@@ -17311,16 +17339,28 @@
   "MirrorDungeonRentalName.json": {
    "group": "ui",
    "size": 2814,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T01:55:29.984Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T01:55:29.984Z"
   },
   "MirrorDungeonRentalUI.json": {
    "group": "ui",
    "size": 2251,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T01:55:29.984Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T01:55:29.984Z"
   },
   "MirrorDungeonTheme-1.json": {
    "group": "ui",
@@ -17332,9 +17372,15 @@
   "MirrorDungeonUI.json": {
    "group": "ui",
    "size": 5100,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T01:55:29.984Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T01:55:29.984Z"
   },
   "MirrorDungeonUI_2.json": {
    "group": "ui",
@@ -17402,9 +17448,15 @@
   "MissionUIText.json": {
    "group": "ui",
    "size": 1287,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T01:55:29.984Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T01:55:29.984Z"
   },
   "NightCleanUpEvent.json": {
    "group": "story",
@@ -21295,9 +21347,15 @@
   "PilgrimageUIText.json": {
    "group": "ui",
    "size": 3088,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T01:55:29.984Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T01:55:29.984Z"
   },
   "ProjectGS.json": {
    "group": "other",
@@ -21323,16 +21381,35 @@
   "Quest.json": {
    "group": "ui",
    "size": 935,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T01:55:29.984Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T01:55:29.984Z"
   },
   "RPGSuicideBoxUI.json": {
    "group": "ui",
    "size": 3767,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T01:55:29.984Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T02:29:08.849Z",
+     "action": "done",
+     "note": "Batch197 nhom Return Reward: QA 4 file; 22 chuoi sua; 0 ERROR; da sua nghia nguoc PACKAGE_A"
+    }
+   ],
+   "started": "2026-12-04T01:55:29.984Z",
+   "finished": "2026-12-04T02:29:08.849Z",
+   "note": "Batch197 nhom Return Reward: QA 4 file; 22 chuoi sua; 0 ERROR; da sua nghia nguoc PACKAGE_A"
   },
   "RPGSystem/rpg-loc-dialogue-choice-common-a1c10p1.json": {
    "group": "rpg",
@@ -25024,16 +25101,42 @@
   "ReturnPolicy.json": {
    "group": "ui",
    "size": 5376,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T01:55:29.984Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T02:29:08.849Z",
+     "action": "done",
+     "note": "Batch197 nhom Return Reward: QA 4 file; 22 chuoi sua; 0 ERROR; da sua nghia nguoc PACKAGE_A"
+    }
+   ],
+   "started": "2026-12-04T01:55:29.984Z",
+   "finished": "2026-12-04T02:29:08.849Z",
+   "note": "Batch197 nhom Return Reward: QA 4 file; 22 chuoi sua; 0 ERROR; da sua nghia nguoc PACKAGE_A"
   },
   "RewardDungeonUI.json": {
    "group": "ui",
    "size": 2066,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T01:55:29.984Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T02:29:08.849Z",
+     "action": "done",
+     "note": "Batch197 nhom Return Reward: QA 4 file; 22 chuoi sua; 0 ERROR; da sua nghia nguoc PACKAGE_A"
+    }
+   ],
+   "started": "2026-12-04T01:55:29.984Z",
+   "finished": "2026-12-04T02:29:08.849Z",
+   "note": "Batch197 nhom Return Reward: QA 4 file; 22 chuoi sua; 0 ERROR; da sua nghia nguoc PACKAGE_A"
   },
   "ScenarioModelCodes-AutoCreated.json": {
    "group": "other",
@@ -25052,9 +25155,22 @@
   "SeasonTitle.json": {
    "group": "ui",
    "size": 2070,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T01:55:29.984Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T02:29:08.849Z",
+     "action": "done",
+     "note": "Batch197 nhom Return Reward: QA 4 file; 22 chuoi sua; 0 ERROR; da sua nghia nguoc PACKAGE_A"
+    }
+   ],
+   "started": "2026-12-04T01:55:29.984Z",
+   "finished": "2026-12-04T02:29:08.849Z",
+   "note": "Batch197 nhom Return Reward: QA 4 file; 22 chuoi sua; 0 ERROR; da sua nghia nguoc PACKAGE_A"
   },
   "SelectDUI.json": {
    "group": "ui",
@@ -51326,5 +51442,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-04T01:51:14.474Z"
+ "updated": "2026-12-04T02:29:08.861Z"
 }
