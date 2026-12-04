@@ -7711,6 +7711,14 @@
     "MirrorDungeonUI_2.json"
    ],
    "note": "Batch203 MirrorDungeonUI_2: QA 234 record; 69 chuoi sua; 0 ERROR; da xu ly 4 chuoi lech dong"
+  },
+  {
+   "ts": "2026-12-04T07:51:09.151Z",
+   "action": "done",
+   "files": [
+    "MirrorDungeonUI_6.json"
+   ],
+   "note": "Batch203 MirrorDungeonUI_6: QA 130 record; 42 chuoi sua; verify OK; da xu ly 5 chuoi lech dong"
   }
  ],
  "files": {
@@ -18202,15 +18210,22 @@
   "MirrorDungeonUI_6.json": {
    "group": "ui",
    "size": 18762,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-04T07:10:10.799Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T07:51:09.131Z",
+     "action": "done",
+     "note": "Batch203 MirrorDungeonUI_6: QA 130 record; 42 chuoi sua; verify OK; da xu ly 5 chuoi lech dong"
     }
    ],
-   "started": "2026-12-04T07:10:10.799Z"
+   "started": "2026-12-04T07:10:10.799Z",
+   "finished": "2026-12-04T07:51:09.131Z",
+   "note": "Batch203 MirrorDungeonUI_6: QA 130 record; 42 chuoi sua; verify OK; da xu ly 5 chuoi lech dong"
   },
   "MirrorDungeonUI_6_Achievement.json": {
    "group": "ui",
@@ -52458,5 +52473,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-04T07:46:38.514Z"
+ "updated": "2026-12-04T07:51:09.151Z"
 }
