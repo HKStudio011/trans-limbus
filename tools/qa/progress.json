@@ -7620,6 +7620,14 @@
     "DailyLoginEvent_2.json"
    ],
    "note": "Batch201 nhom BossRaid small: QA 6 file; 14 chuoi sua; 0 ERROR; da xu ly lech dong"
+  },
+  {
+   "ts": "2026-12-04T05:20:31.721Z",
+   "action": "done",
+   "files": [
+    "FormationUI_S6.json"
+   ],
+   "note": "Batch201 FormationUI_S6: QA 62 record; 29 chuoi sua; verify OK; da chuan hoa Giai ma Huyen ao"
   }
  ],
  "files": {
@@ -17073,15 +17081,22 @@
   "FormationUI_S6.json": {
    "group": "ui",
    "size": 7170,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-04T04:43:25.800Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T05:20:31.718Z",
+     "action": "done",
+     "note": "Batch201 FormationUI_S6: QA 62 record; 29 chuoi sua; verify OK; da chuan hoa Giai ma Huyen ao"
     }
    ],
-   "started": "2026-12-04T04:43:25.800Z"
+   "started": "2026-12-04T04:43:25.800Z",
+   "finished": "2026-12-04T05:20:31.718Z",
+   "note": "Batch201 FormationUI_S6: QA 62 record; 29 chuoi sua; verify OK; da chuan hoa Giai ma Huyen ao"
   },
   "GachaNotice.json": {
    "group": "ui",
@@ -52142,5 +52157,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-04T05:18:23.318Z"
+ "updated": "2026-12-04T05:20:31.721Z"
 }
