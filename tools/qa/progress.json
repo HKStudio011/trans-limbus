@@ -7418,6 +7418,14 @@
     "MirrorDungeonEnemyBuffDesc.json"
    ],
    "note": "Batch196 EnemyBuffDesc: QA 167 record theo JP va nguon lien quan; 76 chuoi sua net; 0 ERROR; giu 12.5 phan tram theo JP truc tiep"
+  },
+  {
+   "ts": "2026-12-04T01:51:14.474Z",
+   "action": "done",
+   "files": [
+    "MainUIText.json"
+   ],
+   "note": "Batch196 MainUIText: QA 526 record; 231 chuoi sua; 0 ERROR; da xu ly 11 chuoi lech dong"
   }
  ],
  "files": {
@@ -17129,15 +17137,22 @@
   "MainUIText.json": {
    "group": "ui",
    "size": 61476,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-03T23:28:44.734Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T01:51:14.430Z",
+     "action": "done",
+     "note": "Batch196 MainUIText: QA 526 record; 231 chuoi sua; 0 ERROR; da xu ly 11 chuoi lech dong"
     }
    ],
-   "started": "2026-12-03T23:28:44.734Z"
+   "started": "2026-12-03T23:28:44.734Z",
+   "finished": "2026-12-04T01:51:14.430Z",
+   "note": "Batch196 MainUIText: QA 526 record; 231 chuoi sua; 0 ERROR; da xu ly 11 chuoi lech dong"
   },
   "MainUIText_UPDATE_ON_0720.json": {
    "group": "ui",
@@ -51311,5 +51326,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-04T00:12:52.612Z"
+ "updated": "2026-12-04T01:51:14.474Z"
 }
