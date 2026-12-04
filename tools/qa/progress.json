@@ -7508,6 +7508,34 @@
     "SkinUI.json"
    ],
    "note": "Batch198 nhom Shop Skin: QA 5 file; 25 chuoi sua; 0 ERROR; da xu ly lech dong ShopUI"
+  },
+  {
+   "ts": "2026-12-04T03:46:50.040Z",
+   "action": "claim",
+   "files": [
+    "TooltipUIText.json",
+    "UpgradeCharacterUI.json",
+    "UserAgreements.json",
+    "UserBanner.json",
+    "UserInfoBannerDesc.json",
+    "Announcer_LCE_45.json",
+    "Announcer-a1c10p1.json",
+    "Announcer-a1c10p3.json",
+    "Announcer-a1c8p1.json",
+    "Announcer-a1c9p1.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-04T04:08:08.237Z",
+   "action": "done",
+   "files": [
+    "TooltipUIText.json",
+    "UpgradeCharacterUI.json",
+    "UserAgreements.json",
+    "UserInfoBannerDesc.json"
+   ],
+   "note": "Batch199 nhom Tooltip UserInfo: QA 4 file; 8 chuoi sua; 0 ERROR; UserInfo da doi chieu UserBanner"
   }
  ],
  "files": {
@@ -10094,30 +10122,54 @@
   "Announcer-a1c10p1.json": {
    "group": "ui",
    "size": 224,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T03:46:50.035Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T03:46:50.035Z"
   },
   "Announcer-a1c10p3.json": {
    "group": "ui",
    "size": 231,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T03:46:50.035Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T03:46:50.035Z"
   },
   "Announcer-a1c8p1.json": {
    "group": "ui",
    "size": 142,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T03:46:50.035Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T03:46:50.035Z"
   },
   "Announcer-a1c9p1.json": {
    "group": "ui",
    "size": 119,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T03:46:50.035Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T03:46:50.035Z"
   },
   "Announcer-a1c9p3.json": {
    "group": "ui",
@@ -10203,9 +10255,15 @@
   "Announcer_LCE_45.json": {
    "group": "ui",
    "size": 10563,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T03:46:50.035Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T03:46:50.035Z"
   },
   "Assist-a1c10p2.json": {
    "group": "gameplay",
@@ -49667,9 +49725,22 @@
   "TooltipUIText.json": {
    "group": "ui",
    "size": 1952,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T03:46:50.035Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T04:08:08.232Z",
+     "action": "done",
+     "note": "Batch199 nhom Tooltip UserInfo: QA 4 file; 8 chuoi sua; 0 ERROR; UserInfo da doi chieu UserBanner"
+    }
+   ],
+   "started": "2026-12-04T03:46:50.035Z",
+   "finished": "2026-12-04T04:08:08.232Z",
+   "note": "Batch199 nhom Tooltip UserInfo: QA 4 file; 8 chuoi sua; 0 ERROR; UserInfo da doi chieu UserBanner"
   },
   "TutorialDesc.json": {
    "group": "story",
@@ -50230,16 +50301,42 @@
   "UpgradeCharacterUI.json": {
    "group": "ui",
    "size": 363,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T03:46:50.035Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T04:08:08.232Z",
+     "action": "done",
+     "note": "Batch199 nhom Tooltip UserInfo: QA 4 file; 8 chuoi sua; 0 ERROR; UserInfo da doi chieu UserBanner"
+    }
+   ],
+   "started": "2026-12-04T03:46:50.035Z",
+   "finished": "2026-12-04T04:08:08.232Z",
+   "note": "Batch199 nhom Tooltip UserInfo: QA 4 file; 8 chuoi sua; 0 ERROR; UserInfo da doi chieu UserBanner"
   },
   "UserAgreements.json": {
    "group": "ui",
    "size": 484,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T03:46:50.035Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T04:08:08.232Z",
+     "action": "done",
+     "note": "Batch199 nhom Tooltip UserInfo: QA 4 file; 8 chuoi sua; 0 ERROR; UserInfo da doi chieu UserBanner"
+    }
+   ],
+   "started": "2026-12-04T03:46:50.035Z",
+   "finished": "2026-12-04T04:08:08.232Z",
+   "note": "Batch199 nhom Tooltip UserInfo: QA 4 file; 8 chuoi sua; 0 ERROR; UserInfo da doi chieu UserBanner"
   },
   "UserBanner-a1c6.json": {
    "group": "ui",
@@ -50272,16 +50369,35 @@
   "UserBanner.json": {
    "group": "ui",
    "size": 22622,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T03:46:50.035Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T03:46:50.035Z"
   },
   "UserInfoBannerDesc.json": {
    "group": "ui",
    "size": 272,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T03:46:50.035Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T04:08:08.232Z",
+     "action": "done",
+     "note": "Batch199 nhom Tooltip UserInfo: QA 4 file; 8 chuoi sua; 0 ERROR; UserInfo da doi chieu UserBanner"
+    }
+   ],
+   "started": "2026-12-04T03:46:50.035Z",
+   "finished": "2026-12-04T04:08:08.232Z",
+   "note": "Batch199 nhom Tooltip UserInfo: QA 4 file; 8 chuoi sua; 0 ERROR; UserInfo da doi chieu UserBanner"
   },
   "UserInfo_Friends.json": {
    "group": "ui",
@@ -51668,5 +51784,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-04T03:46:17.351Z"
+ "updated": "2026-12-04T04:08:08.237Z"
 }
