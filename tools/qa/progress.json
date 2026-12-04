@@ -7686,6 +7686,31 @@
     "IAPProduct-a1c9.json"
    ],
    "note": "Batch202 IAPProduct-a1c9: QA 53 record; 92 chuoi sua; verify OK; da xu ly 9 chuoi lech dong ban dau va 7 dong con lai theo EN"
+  },
+  {
+   "ts": "2026-12-04T07:10:10.804Z",
+   "action": "claim",
+   "files": [
+    "MirrorDungeonNode1-1.json",
+    "MirrorDungeonTheme-1.json",
+    "MirrorDungeonUI_2.json",
+    "MirrorDungeonUI_3.json",
+    "MirrorDungeonUI_4.json",
+    "MirrorDungeonUI_5_InfinityFloor.json",
+    "MirrorDungeonUI_5.json",
+    "MirrorDungeonUI_6_Achievement.json",
+    "MirrorDungeonUI_6.json",
+    "MirrorDungeonUI_7_Achievement.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-04T07:46:38.514Z",
+   "action": "done",
+   "files": [
+    "MirrorDungeonUI_2.json"
+   ],
+   "note": "Batch203 MirrorDungeonUI_2: QA 234 record; 69 chuoi sua; 0 ERROR; da xu ly 4 chuoi lech dong"
   }
  ],
  "files": {
@@ -18019,9 +18044,15 @@
   "MirrorDungeonNode1-1.json": {
    "group": "ui",
    "size": 6542,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T07:10:10.799Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T07:10:10.799Z"
   },
   "MirrorDungeonRentalName.json": {
    "group": "ui",
@@ -18066,9 +18097,15 @@
   "MirrorDungeonTheme-1.json": {
    "group": "ui",
    "size": 9800,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T07:10:10.799Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T07:10:10.799Z"
   },
   "MirrorDungeonUI.json": {
    "group": "ui",
@@ -18093,51 +18130,100 @@
   "MirrorDungeonUI_2.json": {
    "group": "ui",
    "size": 31737,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T07:10:10.799Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T07:46:38.510Z",
+     "action": "done",
+     "note": "Batch203 MirrorDungeonUI_2: QA 234 record; 69 chuoi sua; 0 ERROR; da xu ly 4 chuoi lech dong"
+    }
+   ],
+   "started": "2026-12-04T07:10:10.799Z",
+   "finished": "2026-12-04T07:46:38.510Z",
+   "note": "Batch203 MirrorDungeonUI_2: QA 234 record; 69 chuoi sua; 0 ERROR; da xu ly 4 chuoi lech dong"
   },
   "MirrorDungeonUI_3.json": {
    "group": "ui",
    "size": 9351,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T07:10:10.799Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T07:10:10.799Z"
   },
   "MirrorDungeonUI_4.json": {
    "group": "ui",
    "size": 42284,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T07:10:10.799Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T07:10:10.799Z"
   },
   "MirrorDungeonUI_5.json": {
    "group": "ui",
    "size": 19914,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T07:10:10.799Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T07:10:10.799Z"
   },
   "MirrorDungeonUI_5_InfinityFloor.json": {
    "group": "ui",
    "size": 2804,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T07:10:10.799Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T07:10:10.799Z"
   },
   "MirrorDungeonUI_6.json": {
    "group": "ui",
    "size": 18762,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T07:10:10.799Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T07:10:10.799Z"
   },
   "MirrorDungeonUI_6_Achievement.json": {
    "group": "ui",
    "size": 1200,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T07:10:10.799Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T07:10:10.799Z"
   },
   "MirrorDungeonUI_7.json": {
    "group": "ui",
@@ -18149,9 +18235,15 @@
   "MirrorDungeonUI_7_Achievement.json": {
    "group": "ui",
    "size": 1207,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T07:10:10.799Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T07:10:10.799Z"
   },
   "MissionUIText.json": {
    "group": "ui",
@@ -52366,5 +52458,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-04T07:08:45.585Z"
+ "updated": "2026-12-04T07:46:38.514Z"
 }
