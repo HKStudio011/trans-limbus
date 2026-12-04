@@ -7835,6 +7835,15 @@
     "UI_x1p1c1.json"
    ],
    "note": "Batch205 nhom Mission small: QA 5 file; 41 chuoi sua; tat ca verify OK; da xu ly 2 chuoi lech dong"
+  },
+  {
+   "ts": "2026-12-04T10:04:48.151Z",
+   "action": "done",
+   "files": [
+    "UI_Mission_MirrorDungeon6Event.json",
+    "UI_Mission_MirrorDungeon7Event.json"
+   ],
+   "note": "Batch205 nhom Mission MD6 7: QA 2 file; 52 chuoi sua; tat ca verify OK"
   }
  ],
  "files": {
@@ -50976,28 +50985,42 @@
   "UI_Mission_MirrorDungeon6Event.json": {
    "group": "ui",
    "size": 10408,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-04T08:58:06.221Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T10:04:48.149Z",
+     "action": "done",
+     "note": "Batch205 nhom Mission MD6 7: QA 2 file; 52 chuoi sua; tat ca verify OK"
     }
    ],
-   "started": "2026-12-04T08:58:06.221Z"
+   "started": "2026-12-04T08:58:06.221Z",
+   "finished": "2026-12-04T10:04:48.149Z",
+   "note": "Batch205 nhom Mission MD6 7: QA 2 file; 52 chuoi sua; tat ca verify OK"
   },
   "UI_Mission_MirrorDungeon7Event.json": {
    "group": "ui",
    "size": 6598,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-04T08:58:06.221Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T10:04:48.149Z",
+     "action": "done",
+     "note": "Batch205 nhom Mission MD6 7: QA 2 file; 52 chuoi sua; tat ca verify OK"
     }
    ],
-   "started": "2026-12-04T08:58:06.221Z"
+   "started": "2026-12-04T08:58:06.221Z",
+   "finished": "2026-12-04T10:04:48.149Z",
+   "note": "Batch205 nhom Mission MD6 7: QA 2 file; 52 chuoi sua; tat ca verify OK"
   },
   "UI_Mission_NewReturnUserEvent.json": {
    "group": "ui",
@@ -52891,5 +52914,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-04T09:52:28.670Z"
+ "updated": "2026-12-04T10:04:48.151Z"
 }
