@@ -7410,6 +7410,14 @@
     "MirrorDungeonName.json"
    ],
    "note": "Batch196 nhom Mirror descriptions: QA 3 file; 29 chuoi sua; 0 ERROR; WARN nhan hien thi va dong theo KR da kiem tra"
+  },
+  {
+   "ts": "2026-12-04T00:12:52.612Z",
+   "action": "done",
+   "files": [
+    "MirrorDungeonEnemyBuffDesc.json"
+   ],
+   "note": "Batch196 EnemyBuffDesc: QA 167 record theo JP va nguon lien quan; 76 chuoi sua net; 0 ERROR; giu 12.5 phan tram theo JP truc tiep"
   }
  ],
  "files": {
@@ -17241,15 +17249,22 @@
   "MirrorDungeonEnemyBuffDesc.json": {
    "group": "ui",
    "size": 20884,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-03T23:28:44.734Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T00:12:52.608Z",
+     "action": "done",
+     "note": "Batch196 EnemyBuffDesc: QA 167 record theo JP va nguon lien quan; 76 chuoi sua net; 0 ERROR; giu 12.5 phan tram theo JP truc tiep"
     }
    ],
-   "started": "2026-12-03T23:28:44.734Z"
+   "started": "2026-12-03T23:28:44.734Z",
+   "finished": "2026-12-04T00:12:52.608Z",
+   "note": "Batch196 EnemyBuffDesc: QA 167 record theo JP va nguon lien quan; 76 chuoi sua net; 0 ERROR; giu 12.5 phan tram theo JP truc tiep"
   },
   "MirrorDungeonName.json": {
    "group": "ui",
@@ -51296,5 +51311,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-04T00:04:36.033Z"
+ "updated": "2026-12-04T00:12:52.612Z"
 }
