@@ -7670,6 +7670,14 @@
     "MainUIText-a1c7p1.json"
    ],
    "note": "Batch202 nhom small UI: QA 8 file; 72 chuoi sua; 0 ERROR; da xu ly lech dong IAP a1c7"
+  },
+  {
+   "ts": "2026-12-04T06:37:04.677Z",
+   "action": "done",
+   "files": [
+    "IAPProduct-a1c8.json"
+   ],
+   "note": "Batch202 IAPProduct-a1c8: QA 46 record; 73 chuoi sua; verify OK; da xu ly 12 chuoi lech dong va 8 ngoac thua"
   }
  ],
  "files": {
@@ -17324,15 +17332,22 @@
   "IAPProduct-a1c8.json": {
    "group": "ui",
    "size": 16959,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-04T05:37:53.699Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T06:37:04.673Z",
+     "action": "done",
+     "note": "Batch202 IAPProduct-a1c8: QA 46 record; 73 chuoi sua; verify OK; da xu ly 12 chuoi lech dong va 8 ngoac thua"
     }
    ],
-   "started": "2026-12-04T05:37:53.699Z"
+   "started": "2026-12-04T05:37:53.699Z",
+   "finished": "2026-12-04T06:37:04.673Z",
+   "note": "Batch202 IAPProduct-a1c8: QA 46 record; 73 chuoi sua; verify OK; da xu ly 12 chuoi lech dong va 8 ngoac thua"
   },
   "IAPProduct-a1c9.json": {
    "group": "ui",
@@ -52336,5 +52351,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-04T06:27:24.551Z"
+ "updated": "2026-12-04T06:37:04.677Z"
 }
