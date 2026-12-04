@@ -7958,6 +7958,14 @@
     "UserTicket-R-a1c9p3.json"
    ],
    "note": "Batch208 nhom R ticket variants: QA 8 file; 31 chuoi sua; 0 ERROR; file rong giu nguyen"
+  },
+  {
+   "ts": "2026-12-04T12:01:46.333Z",
+   "action": "done",
+   "files": [
+    "UserTicket-L.json"
+   ],
+   "note": "Batch208 UserTicket-L: QA 83 record; 70 chuoi sua; verify OK; da dong bo thuat ngu voi EGO ticket"
   }
  ],
  "files": {
@@ -52006,15 +52014,22 @@
   "UserTicket-L.json": {
    "group": "ui",
    "size": 14225,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-04T11:17:55.217Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T12:01:46.326Z",
+     "action": "done",
+     "note": "Batch208 UserTicket-L: QA 83 record; 70 chuoi sua; verify OK; da dong bo thuat ngu voi EGO ticket"
     }
    ],
-   "started": "2026-12-04T11:17:55.217Z"
+   "started": "2026-12-04T11:17:55.217Z",
+   "finished": "2026-12-04T12:01:46.326Z",
+   "note": "Batch208 UserTicket-L: QA 83 record; 70 chuoi sua; verify OK; da dong bo thuat ngu voi EGO ticket"
   },
   "UserTicket-R-a1c10p1.json": {
    "group": "ui",
@@ -53404,5 +53419,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-04T11:45:36.195Z"
+ "updated": "2026-12-04T12:01:46.333Z"
 }
