@@ -8317,6 +8317,32 @@
     "BattleAnnouncerDlg/Announcer_Yisang_6.json"
    ],
    "note": "Batch215 nhom Xichun Yesod: QA 3 file; 45 chuoi sua; tat ca verify OK; da xu ly newline"
+  },
+  {
+   "ts": "2026-12-04T21:34:52.060Z",
+   "action": "claim",
+   "files": [
+    "BgmLyrics/BgmLyrics_Credit7.json",
+    "BgmLyrics/BgmLyrics_Credit9.json",
+    "BgmLyrics/BgmLyrics_Cromer1.json",
+    "BgmLyrics/BgmLyrics_Cromer2.json",
+    "BgmLyrics/BgmLyrics_DistHeath.json",
+    "BgmLyrics/BgmLyrics_DongLang.json",
+    "BgmLyrics/BgmLyrics_DonQuixote.json",
+    "BgmLyrics/BgmLyrics_MaouHeath.json",
+    "BgmLyrics/BgmLyrics_Pv.json",
+    "BgmLyrics/BgmLyrics_Rendezvous.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-04T21:57:01.937Z",
+   "action": "done",
+   "files": [
+    "BgmLyrics/BgmLyrics_Cromer2.json",
+    "BgmLyrics/BgmLyrics_DistHeath.json"
+   ],
+   "note": "Batch216 nhom Cromer Dist: QA 2 file; 8 chuoi sua; tat ca verify OK"
   }
  ],
  "files": {
@@ -14410,72 +14436,146 @@
   "BgmLyrics/BgmLyrics_Credit7.json": {
    "group": "voice",
    "size": 3070,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T21:34:52.056Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T21:34:52.056Z"
   },
   "BgmLyrics/BgmLyrics_Credit9.json": {
    "group": "voice",
    "size": 2787,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T21:34:52.056Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T21:34:52.056Z"
   },
   "BgmLyrics/BgmLyrics_Cromer1.json": {
    "group": "voice",
    "size": 1163,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T21:34:52.056Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T21:34:52.056Z"
   },
   "BgmLyrics/BgmLyrics_Cromer2.json": {
    "group": "voice",
    "size": 7939,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T21:34:52.056Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T21:57:01.934Z",
+     "action": "done",
+     "note": "Batch216 nhom Cromer Dist: QA 2 file; 8 chuoi sua; tat ca verify OK"
+    }
+   ],
+   "started": "2026-12-04T21:34:52.056Z",
+   "finished": "2026-12-04T21:57:01.934Z",
+   "note": "Batch216 nhom Cromer Dist: QA 2 file; 8 chuoi sua; tat ca verify OK"
   },
   "BgmLyrics/BgmLyrics_DistHeath.json": {
    "group": "voice",
    "size": 1358,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T21:34:52.056Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T21:57:01.934Z",
+     "action": "done",
+     "note": "Batch216 nhom Cromer Dist: QA 2 file; 8 chuoi sua; tat ca verify OK"
+    }
+   ],
+   "started": "2026-12-04T21:34:52.056Z",
+   "finished": "2026-12-04T21:57:01.934Z",
+   "note": "Batch216 nhom Cromer Dist: QA 2 file; 8 chuoi sua; tat ca verify OK"
   },
   "BgmLyrics/BgmLyrics_DonQuixote.json": {
    "group": "voice",
    "size": 5923,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T21:34:52.056Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T21:34:52.056Z"
   },
   "BgmLyrics/BgmLyrics_DongLang.json": {
    "group": "voice",
    "size": 3749,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T21:34:52.056Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T21:34:52.056Z"
   },
   "BgmLyrics/BgmLyrics_MaouHeath.json": {
    "group": "voice",
    "size": 11225,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T21:34:52.056Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T21:34:52.056Z"
   },
   "BgmLyrics/BgmLyrics_Pv.json": {
    "group": "voice",
    "size": 2181,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T21:34:52.056Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T21:34:52.056Z"
   },
   "BgmLyrics/BgmLyrics_Rendezvous.json": {
    "group": "voice",
    "size": 4695,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T21:34:52.056Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T21:34:52.056Z"
   },
   "BgmLyrics/BgmLyrics_Saikai.json": {
    "group": "voice",
@@ -54687,5 +54787,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-04T21:32:35.150Z"
+ "updated": "2026-12-04T21:57:01.937Z"
 }
