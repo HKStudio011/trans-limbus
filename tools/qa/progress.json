@@ -7467,6 +7467,35 @@
     "Quest.json"
    ],
    "note": "Batch197 nhom Mirror Pilgrimage: QA 6 file; 31 chuoi sua; 0 ERROR; da xu ly lech dong"
+  },
+  {
+   "ts": "2026-12-04T02:49:12.005Z",
+   "action": "claim",
+   "files": [
+    "SelectDUI.json",
+    "ShopItemCount.json",
+    "ShopUI.json",
+    "ShotcutKeyManual.json",
+    "SkinUI.json",
+    "StageContinueText.json",
+    "StageStatisticUIText.json",
+    "StoryDungeonUI.json",
+    "StoryUIText.json",
+    "StoryVoiceSettingUI.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-04T03:17:18.376Z",
+   "action": "done",
+   "files": [
+    "StageContinueText.json",
+    "StageStatisticUIText.json",
+    "StoryDungeonUI.json",
+    "StoryUIText.json",
+    "StoryVoiceSettingUI.json"
+   ],
+   "note": "Batch198 nhom Stage Story: QA 5 file; 24 chuoi sua; 0 ERROR; da xu ly lech dong"
   }
  ],
  "files": {
@@ -25230,9 +25259,15 @@
   "SelectDUI.json": {
    "group": "ui",
    "size": 623,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T02:49:11.999Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T02:49:11.999Z"
   },
   "SelectLoadingCgUi.json": {
    "group": "other",
@@ -25244,23 +25279,41 @@
   "ShopItemCount.json": {
    "group": "ui",
    "size": 297,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T02:49:11.999Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T02:49:11.999Z"
   },
   "ShopUI.json": {
    "group": "ui",
    "size": 8392,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T02:49:11.999Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T02:49:11.999Z"
   },
   "ShotcutKeyManual.json": {
    "group": "ui",
    "size": 2094,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T02:49:11.999Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T02:49:11.999Z"
   },
   "SkillTag.json": {
    "group": "gameplay",
@@ -27920,9 +27973,15 @@
   "SkinUI.json": {
    "group": "ui",
    "size": 4214,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T02:49:11.999Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T02:49:11.999Z"
   },
   "StageChapterText-a1c7p1.json": {
    "group": "story",
@@ -27967,9 +28026,22 @@
   "StageContinueText.json": {
    "group": "ui",
    "size": 3079,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T02:49:11.999Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T03:17:18.370Z",
+     "action": "done",
+     "note": "Batch198 nhom Stage Story: QA 5 file; 24 chuoi sua; 0 ERROR; da xu ly lech dong"
+    }
+   ],
+   "started": "2026-12-04T02:49:11.999Z",
+   "finished": "2026-12-04T03:17:18.370Z",
+   "note": "Batch198 nhom Stage Story: QA 5 file; 24 chuoi sua; 0 ERROR; da xu ly lech dong"
   },
   "StageNode-a1c10p1.json": {
    "group": "story",
@@ -28834,9 +28906,22 @@
   "StageStatisticUIText.json": {
    "group": "ui",
    "size": 375,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T02:49:11.999Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T03:17:18.370Z",
+     "action": "done",
+     "note": "Batch198 nhom Stage Story: QA 5 file; 24 chuoi sua; 0 ERROR; da xu ly lech dong"
+    }
+   ],
+   "started": "2026-12-04T02:49:11.999Z",
+   "finished": "2026-12-04T03:17:18.370Z",
+   "note": "Batch198 nhom Stage Story: QA 5 file; 24 chuoi sua; 0 ERROR; da xu ly lech dong"
   },
   "Story-a1c8p3.json": {
    "group": "other",
@@ -48735,9 +48820,22 @@
   "StoryDungeonUI.json": {
    "group": "ui",
    "size": 3479,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T02:49:11.999Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T03:17:18.370Z",
+     "action": "done",
+     "note": "Batch198 nhom Stage Story: QA 5 file; 24 chuoi sua; 0 ERROR; da xu ly lech dong"
+    }
+   ],
+   "started": "2026-12-04T02:49:11.999Z",
+   "finished": "2026-12-04T03:17:18.370Z",
+   "note": "Batch198 nhom Stage Story: QA 5 file; 24 chuoi sua; 0 ERROR; da xu ly lech dong"
   },
   "StoryText.json": {
    "group": "story",
@@ -49422,16 +49520,42 @@
   "StoryUIText.json": {
    "group": "ui",
    "size": 267,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T02:49:11.999Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T03:17:18.370Z",
+     "action": "done",
+     "note": "Batch198 nhom Stage Story: QA 5 file; 24 chuoi sua; 0 ERROR; da xu ly lech dong"
+    }
+   ],
+   "started": "2026-12-04T02:49:11.999Z",
+   "finished": "2026-12-04T03:17:18.370Z",
+   "note": "Batch198 nhom Stage Story: QA 5 file; 24 chuoi sua; 0 ERROR; da xu ly lech dong"
   },
   "StoryVoiceSettingUI.json": {
    "group": "ui",
    "size": 1835,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T02:49:11.999Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T03:17:18.370Z",
+     "action": "done",
+     "note": "Batch198 nhom Stage Story: QA 5 file; 24 chuoi sua; 0 ERROR; da xu ly lech dong"
+    }
+   ],
+   "started": "2026-12-04T02:49:11.999Z",
+   "finished": "2026-12-04T03:17:18.370Z",
+   "note": "Batch198 nhom Stage Story: QA 5 file; 24 chuoi sua; 0 ERROR; da xu ly lech dong"
   },
   "SuccessRate.json": {
    "group": "gameplay",
@@ -51497,5 +51621,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-04T02:46:18.506Z"
+ "updated": "2026-12-04T03:17:18.376Z"
 }
