@@ -7748,6 +7748,33 @@
     "MirrorDungeonUI_3.json"
    ],
    "note": "Batch203 nhom Node Theme UI3: QA 3 file; 85 chuoi sua; 0 ERROR; da xu ly 9 chuoi lech dong"
+  },
+  {
+   "ts": "2026-12-04T08:05:40.044Z",
+   "action": "claim",
+   "files": [
+    "MirrorDungeonUI_7.json",
+    "MirrorDungeonUI_8_Achievement.json",
+    "MirrorDungeonUI_8.json",
+    "Passive_Ego-a1c5p2.json",
+    "Passive_Ego-a1c9p2.json",
+    "Passive_Ego-a1c9p3.json",
+    "Passive_Ego.json",
+    "Passive-a1c971.json",
+    "Passive-walpu2.json",
+    "SeasonTitle-a1c7.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-04T08:34:48.872Z",
+   "action": "done",
+   "files": [
+    "MirrorDungeonUI_7.json",
+    "MirrorDungeonUI_8_Achievement.json",
+    "MirrorDungeonUI_8.json"
+   ],
+   "note": "Batch204 nhom Mirror UI7 8: QA 3 file; 42 chuoi sua; 0 ERROR; da xu ly lech dong"
   }
  ],
  "files": {
@@ -18321,9 +18348,22 @@
   "MirrorDungeonUI_7.json": {
    "group": "ui",
    "size": 8059,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T08:05:40.040Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T08:34:48.857Z",
+     "action": "done",
+     "note": "Batch204 nhom Mirror UI7 8: QA 3 file; 42 chuoi sua; 0 ERROR; da xu ly lech dong"
+    }
+   ],
+   "started": "2026-12-04T08:05:40.040Z",
+   "finished": "2026-12-04T08:34:48.857Z",
+   "note": "Batch204 nhom Mirror UI7 8: QA 3 file; 42 chuoi sua; 0 ERROR; da xu ly lech dong"
   },
   "MirrorDungeonUI_7_Achievement.json": {
    "group": "ui",
@@ -18948,44 +18988,80 @@
   "Passive-a1c971.json": {
    "group": "ui",
    "size": 13254,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T08:05:40.040Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T08:05:40.040Z"
   },
   "Passive-walpu2.json": {
    "group": "ui",
    "size": 1436,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T08:05:40.040Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T08:05:40.040Z"
   },
   "Passive_Ego-a1c5p2.json": {
    "group": "ui",
    "size": 30,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T08:05:40.040Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T08:05:40.040Z"
   },
   "Passive_Ego-a1c9p2.json": {
    "group": "ui",
    "size": 20,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T08:05:40.040Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T08:05:40.040Z"
   },
   "Passive_Ego-a1c9p3.json": {
    "group": "ui",
    "size": 20,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T08:05:40.040Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T08:05:40.040Z"
   },
   "Passive_Ego.json": {
    "group": "ui",
    "size": 55904,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T08:05:40.040Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T08:05:40.040Z"
   },
   "Passives-BossRaid.json": {
    "group": "gameplay",
@@ -26069,9 +26145,15 @@
   "SeasonTitle-a1c7.json": {
    "group": "ui",
    "size": 810,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T08:05:40.040Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T08:05:40.040Z"
   },
   "SeasonTitle.json": {
    "group": "ui",
@@ -51620,16 +51702,42 @@
   "MirrorDungeonUI_8.json": {
    "group": "ui",
    "size": 818,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T08:05:40.040Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T08:34:48.857Z",
+     "action": "done",
+     "note": "Batch204 nhom Mirror UI7 8: QA 3 file; 42 chuoi sua; 0 ERROR; da xu ly lech dong"
+    }
+   ],
+   "started": "2026-12-04T08:05:40.040Z",
+   "finished": "2026-12-04T08:34:48.857Z",
+   "note": "Batch204 nhom Mirror UI7 8: QA 3 file; 42 chuoi sua; 0 ERROR; da xu ly lech dong"
   },
   "MirrorDungeonUI_8_Achievement.json": {
    "group": "ui",
    "size": 1138,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T08:05:40.040Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T08:34:48.857Z",
+     "action": "done",
+     "note": "Batch204 nhom Mirror UI7 8: QA 3 file; 42 chuoi sua; 0 ERROR; da xu ly lech dong"
+    }
+   ],
+   "started": "2026-12-04T08:05:40.040Z",
+   "finished": "2026-12-04T08:34:48.857Z",
+   "note": "Batch204 nhom Mirror UI7 8: QA 3 file; 42 chuoi sua; 0 ERROR; da xu ly lech dong"
   },
   "Passives_Abnormality-mr8.json": {
    "group": "gameplay",
@@ -52558,5 +52666,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-04T08:03:56.396Z"
+ "updated": "2026-12-04T08:34:48.872Z"
 }
