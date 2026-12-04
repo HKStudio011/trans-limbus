@@ -7796,6 +7796,33 @@
     "Passive_Ego.json"
    ],
    "note": "Batch204 Passive_Ego: QA 128 record; 54 chuoi sua; 0 ERROR; da xu ly 9 newline va khoi phuc 2 token co che"
+  },
+  {
+   "ts": "2026-12-04T08:58:06.232Z",
+   "action": "claim",
+   "files": [
+    "StoryDungeonUI-a1c8p2.json",
+    "UI_Mission_CultivationEvent.json",
+    "UI_Mission_MirrorDungeon5Event.json",
+    "UI_Mission_MirrorDungeon6Event.json",
+    "UI_Mission_MirrorDungeon7Event.json",
+    "UI_Mission_NewReturnUserEvent.json",
+    "UI_ModuleDevice.json",
+    "UI_x1p1c1.json",
+    "UserBanner-a1c6.json",
+    "UserBanner-a1c7p1.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-04T09:34:06.040Z",
+   "action": "done",
+   "files": [
+    "UI_Mission_MirrorDungeon5Event.json",
+    "UserBanner-a1c6.json",
+    "UserBanner-a1c7p1.json"
+   ],
+   "note": "Batch205 nhom Mission MD5: QA 3 file; 63 chuoi sua; 0 ERROR; banner da doi chieu nguon lien quan"
   }
  ],
  "files": {
@@ -49837,9 +49864,15 @@
   "StoryDungeonUI-a1c8p2.json": {
    "group": "ui",
    "size": 1065,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T08:58:06.221Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T08:58:06.221Z"
   },
   "StoryDungeonUI.json": {
    "group": "ui",
@@ -50884,51 +50917,100 @@
   "UI_Mission_CultivationEvent.json": {
    "group": "ui",
    "size": 2996,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T08:58:06.221Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T08:58:06.221Z"
   },
   "UI_Mission_MirrorDungeon5Event.json": {
    "group": "ui",
    "size": 17085,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T08:58:06.221Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T09:34:06.038Z",
+     "action": "done",
+     "note": "Batch205 nhom Mission MD5: QA 3 file; 63 chuoi sua; 0 ERROR; banner da doi chieu nguon lien quan"
+    }
+   ],
+   "started": "2026-12-04T08:58:06.221Z",
+   "finished": "2026-12-04T09:34:06.038Z",
+   "note": "Batch205 nhom Mission MD5: QA 3 file; 63 chuoi sua; 0 ERROR; banner da doi chieu nguon lien quan"
   },
   "UI_Mission_MirrorDungeon6Event.json": {
    "group": "ui",
    "size": 10408,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T08:58:06.221Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T08:58:06.221Z"
   },
   "UI_Mission_MirrorDungeon7Event.json": {
    "group": "ui",
    "size": 6598,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T08:58:06.221Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T08:58:06.221Z"
   },
   "UI_Mission_NewReturnUserEvent.json": {
    "group": "ui",
    "size": 6262,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T08:58:06.221Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T08:58:06.221Z"
   },
   "UI_ModuleDevice.json": {
    "group": "ui",
    "size": 2334,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T08:58:06.221Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T08:58:06.221Z"
   },
   "UI_x1p1c1.json": {
    "group": "ui",
    "size": 732,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T08:58:06.221Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T08:58:06.221Z"
   },
   "UnitKeyword-a1c10p1.json": {
    "group": "gameplay",
@@ -51260,16 +51342,42 @@
   "UserBanner-a1c6.json": {
    "group": "ui",
    "size": 385,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T08:58:06.221Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T09:34:06.038Z",
+     "action": "done",
+     "note": "Batch205 nhom Mission MD5: QA 3 file; 63 chuoi sua; 0 ERROR; banner da doi chieu nguon lien quan"
+    }
+   ],
+   "started": "2026-12-04T08:58:06.221Z",
+   "finished": "2026-12-04T09:34:06.038Z",
+   "note": "Batch205 nhom Mission MD5: QA 3 file; 63 chuoi sua; 0 ERROR; banner da doi chieu nguon lien quan"
   },
   "UserBanner-a1c7p1.json": {
    "group": "ui",
    "size": 685,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T08:58:06.221Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T09:34:06.038Z",
+     "action": "done",
+     "note": "Batch205 nhom Mission MD5: QA 3 file; 63 chuoi sua; 0 ERROR; banner da doi chieu nguon lien quan"
+    }
+   ],
+   "started": "2026-12-04T08:58:06.221Z",
+   "finished": "2026-12-04T09:34:06.038Z",
+   "note": "Batch205 nhom Mission MD5: QA 3 file; 63 chuoi sua; 0 ERROR; banner da doi chieu nguon lien quan"
   },
   "UserBanner-a1c7p3.json": {
    "group": "ui",
@@ -52736,5 +52844,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-04T08:55:39.471Z"
+ "updated": "2026-12-04T09:34:06.041Z"
 }
