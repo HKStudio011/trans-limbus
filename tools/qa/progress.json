@@ -7974,6 +7974,34 @@
     "UserTicket-R.json"
    ],
    "note": "Batch208 UserTicket-R: QA 83 record; 48 chuoi sua; verify OK; da dong bo thuat ngu voi EGO ticket"
+  },
+  {
+   "ts": "2026-12-04T12:17:23.511Z",
+   "action": "claim",
+   "files": [
+    "BattleAnnouncerDlg/Announcer_Aengdu_26.json",
+    "BattleAnnouncerDlg/Announcer_Amiya_37.json",
+    "BattleAnnouncerDlg/Announcer_Angela_12.json",
+    "BattleAnnouncerDlg/Announcer_AngelaLoR_43.json",
+    "BattleAnnouncerDlg/Announcer_Binah_50.json",
+    "BattleAnnouncerDlg/Announcer_CallistoAlbina_53.json",
+    "BattleAnnouncerDlg/Announcer_Charon_3.json",
+    "BattleAnnouncerDlg/Announcer_Charon_90002.json",
+    "BattleAnnouncerDlg/Announcer_Chesed_44.json",
+    "BattleAnnouncerDlg/Announcer_Dante_1.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-04T12:57:27.037Z",
+   "action": "done",
+   "files": [
+    "BattleAnnouncerDlg/Announcer_Charon_3.json",
+    "BattleAnnouncerDlg/Announcer_Charon_90002.json",
+    "BattleAnnouncerDlg/Announcer_Chesed_44.json",
+    "BattleAnnouncerDlg/Announcer_Dante_1.json"
+   ],
+   "note": "Batch209 nhom Announcer C: QA 4 file; 63 chuoi sua; tat ca verify OK"
   }
  ],
  "files": {
@@ -11007,72 +11035,160 @@
   "BattleAnnouncerDlg/Announcer_Aengdu_26.json": {
    "group": "voice",
    "size": 6935,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T12:17:23.509Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T12:17:23.509Z"
   },
   "BattleAnnouncerDlg/Announcer_Amiya_37.json": {
    "group": "voice",
    "size": 9834,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T12:17:23.509Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T12:17:23.509Z"
   },
   "BattleAnnouncerDlg/Announcer_AngelaLoR_43.json": {
    "group": "voice",
    "size": 10131,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T12:17:23.509Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T12:17:23.509Z"
   },
   "BattleAnnouncerDlg/Announcer_Angela_12.json": {
    "group": "voice",
    "size": 10237,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T12:17:23.509Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T12:17:23.509Z"
   },
   "BattleAnnouncerDlg/Announcer_Binah_50.json": {
    "group": "voice",
    "size": 7790,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T12:17:23.509Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T12:17:23.509Z"
   },
   "BattleAnnouncerDlg/Announcer_CallistoAlbina_53.json": {
    "group": "voice",
    "size": 11765,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T12:17:23.509Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-04T12:17:23.509Z"
   },
   "BattleAnnouncerDlg/Announcer_Charon_3.json": {
    "group": "voice",
    "size": 4044,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T12:17:23.509Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T12:57:27.027Z",
+     "action": "done",
+     "note": "Batch209 nhom Announcer C: QA 4 file; 63 chuoi sua; tat ca verify OK"
+    }
+   ],
+   "started": "2026-12-04T12:17:23.509Z",
+   "finished": "2026-12-04T12:57:27.027Z",
+   "note": "Batch209 nhom Announcer C: QA 4 file; 63 chuoi sua; tat ca verify OK"
   },
   "BattleAnnouncerDlg/Announcer_Charon_90002.json": {
    "group": "voice",
    "size": 1648,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T12:17:23.509Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T12:57:27.027Z",
+     "action": "done",
+     "note": "Batch209 nhom Announcer C: QA 4 file; 63 chuoi sua; tat ca verify OK"
+    }
+   ],
+   "started": "2026-12-04T12:17:23.509Z",
+   "finished": "2026-12-04T12:57:27.027Z",
+   "note": "Batch209 nhom Announcer C: QA 4 file; 63 chuoi sua; tat ca verify OK"
   },
   "BattleAnnouncerDlg/Announcer_Chesed_44.json": {
    "group": "voice",
    "size": 8377,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T12:17:23.509Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T12:57:27.027Z",
+     "action": "done",
+     "note": "Batch209 nhom Announcer C: QA 4 file; 63 chuoi sua; tat ca verify OK"
+    }
+   ],
+   "started": "2026-12-04T12:17:23.509Z",
+   "finished": "2026-12-04T12:57:27.027Z",
+   "note": "Batch209 nhom Announcer C: QA 4 file; 63 chuoi sua; tat ca verify OK"
   },
   "BattleAnnouncerDlg/Announcer_Dante_1.json": {
    "group": "voice",
    "size": 6183,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-04T12:17:23.509Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T12:57:27.027Z",
+     "action": "done",
+     "note": "Batch209 nhom Announcer C: QA 4 file; 63 chuoi sua; tat ca verify OK"
+    }
+   ],
+   "started": "2026-12-04T12:17:23.509Z",
+   "finished": "2026-12-04T12:57:27.027Z",
+   "note": "Batch209 nhom Announcer C: QA 4 file; 63 chuoi sua; tat ca verify OK"
   },
   "BattleAnnouncerDlg/Announcer_Dawn_19.json": {
    "group": "voice",
@@ -53434,5 +53550,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-04T12:14:18.041Z"
+ "updated": "2026-12-04T12:57:27.037Z"
 }
