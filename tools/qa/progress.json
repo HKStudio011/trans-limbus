@@ -7966,6 +7966,14 @@
     "UserTicket-L.json"
    ],
    "note": "Batch208 UserTicket-L: QA 83 record; 70 chuoi sua; verify OK; da dong bo thuat ngu voi EGO ticket"
+  },
+  {
+   "ts": "2026-12-04T12:14:18.041Z",
+   "action": "done",
+   "files": [
+    "UserTicket-R.json"
+   ],
+   "note": "Batch208 UserTicket-R: QA 83 record; 48 chuoi sua; verify OK; da dong bo thuat ngu voi EGO ticket"
   }
  ],
  "files": {
@@ -52194,15 +52202,22 @@
   "UserTicket-R.json": {
    "group": "ui",
    "size": 14235,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-04T11:17:55.217Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-04T12:14:18.030Z",
+     "action": "done",
+     "note": "Batch208 UserTicket-R: QA 83 record; 48 chuoi sua; verify OK; da dong bo thuat ngu voi EGO ticket"
     }
    ],
-   "started": "2026-12-04T11:17:55.217Z"
+   "started": "2026-12-04T11:17:55.217Z",
+   "finished": "2026-12-04T12:14:18.030Z",
+   "note": "Batch208 UserTicket-R: QA 83 record; 48 chuoi sua; verify OK; da dong bo thuat ngu voi EGO ticket"
   },
   "Walpu3EventText.json": {
    "group": "story",
@@ -53419,5 +53434,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-04T12:01:46.333Z"
+ "updated": "2026-12-04T12:14:18.041Z"
 }
