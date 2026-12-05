@@ -9092,6 +9092,33 @@
     "PersonalityVoiceDlg/Voice_Rodion_Epi_10903.json"
    ],
    "note": "Batch231 nhom Rodion B: QA 3 file; 44 chuoi sua; verify OK qua E; WARN con lai nhan he thong da dich"
+  },
+  {
+   "ts": "2026-12-05T16:58:22.261Z",
+   "action": "claim",
+   "files": [
+    "PersonalityVoiceDlg/Voice_Rodion_Kcorp_10905.json",
+    "PersonalityVoiceDlg/Voice_Rodion_KumoThumb_10916.json",
+    "PersonalityVoiceDlg/Voice_Rodion_Kurokumo_10902.json",
+    "PersonalityVoiceDlg/Voice_Rodion_LCB_10901.json",
+    "PersonalityVoiceDlg/Voice_Rodion_LEGO_10913.json",
+    "PersonalityVoiceDlg/Voice_Rodion_LiuAsso4_10908.json",
+    "PersonalityVoiceDlg/Voice_Rodion_Ncorp_10904.json",
+    "PersonalityVoiceDlg/Voice_Rodion_RCorp_10914.json",
+    "PersonalityVoiceDlg/Voice_Rodion_Rings_10915.json",
+    "PersonalityVoiceDlg/Voice_Rodion_Tcorp_10909.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-05T18:38:58.644Z",
+   "action": "done",
+   "files": [
+    "PersonalityVoiceDlg/Voice_Rodion_LCB_10901.json",
+    "PersonalityVoiceDlg/Voice_Rodion_LEGO_10913.json",
+    "PersonalityVoiceDlg/Voice_Rodion_LiuAsso4_10908.json"
+   ],
+   "note": "Batch232 nhom Rodion B: QA 3 file; 28 chuoi sua; verify OK qua E; da xu ly 1 newline LEGO"
   }
  ],
  "files": {
@@ -26220,72 +26247,153 @@
   "PersonalityVoiceDlg/Voice_Rodion_Kcorp_10905.json": {
    "group": "voice",
    "size": 5624,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T16:58:22.255Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T16:58:22.255Z"
   },
   "PersonalityVoiceDlg/Voice_Rodion_KumoThumb_10916.json": {
    "group": "voice",
    "size": 9016,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T16:58:22.255Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T16:58:22.255Z"
   },
   "PersonalityVoiceDlg/Voice_Rodion_Kurokumo_10902.json": {
    "group": "voice",
    "size": 5340,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T16:58:22.255Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T16:58:22.255Z"
   },
   "PersonalityVoiceDlg/Voice_Rodion_LCB_10901.json": {
    "group": "voice",
    "size": 4857,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T16:58:22.255Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-05T18:38:58.642Z",
+     "action": "done",
+     "note": "Batch232 nhom Rodion B: QA 3 file; 28 chuoi sua; verify OK qua E; da xu ly 1 newline LEGO"
+    }
+   ],
+   "started": "2026-12-05T16:58:22.255Z",
+   "finished": "2026-12-05T18:38:58.642Z",
+   "note": "Batch232 nhom Rodion B: QA 3 file; 28 chuoi sua; verify OK qua E; da xu ly 1 newline LEGO"
   },
   "PersonalityVoiceDlg/Voice_Rodion_LEGO_10913.json": {
    "group": "voice",
    "size": 7425,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T16:58:22.255Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-05T18:38:58.642Z",
+     "action": "done",
+     "note": "Batch232 nhom Rodion B: QA 3 file; 28 chuoi sua; verify OK qua E; da xu ly 1 newline LEGO"
+    }
+   ],
+   "started": "2026-12-05T16:58:22.255Z",
+   "finished": "2026-12-05T18:38:58.642Z",
+   "note": "Batch232 nhom Rodion B: QA 3 file; 28 chuoi sua; verify OK qua E; da xu ly 1 newline LEGO"
   },
   "PersonalityVoiceDlg/Voice_Rodion_LiuAsso4_10908.json": {
    "group": "voice",
    "size": 6756,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T16:58:22.255Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-05T18:38:58.642Z",
+     "action": "done",
+     "note": "Batch232 nhom Rodion B: QA 3 file; 28 chuoi sua; verify OK qua E; da xu ly 1 newline LEGO"
+    }
+   ],
+   "started": "2026-12-05T16:58:22.255Z",
+   "finished": "2026-12-05T18:38:58.642Z",
+   "note": "Batch232 nhom Rodion B: QA 3 file; 28 chuoi sua; verify OK qua E; da xu ly 1 newline LEGO"
   },
   "PersonalityVoiceDlg/Voice_Rodion_Ncorp_10904.json": {
    "group": "voice",
    "size": 5857,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T16:58:22.255Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T16:58:22.255Z"
   },
   "PersonalityVoiceDlg/Voice_Rodion_RCorp_10914.json": {
    "group": "voice",
    "size": 7197,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T16:58:22.255Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T16:58:22.255Z"
   },
   "PersonalityVoiceDlg/Voice_Rodion_Rings_10915.json": {
    "group": "voice",
    "size": 8751,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T16:58:22.255Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T16:58:22.255Z"
   },
   "PersonalityVoiceDlg/Voice_Rodion_Tcorp_10909.json": {
    "group": "voice",
    "size": 7403,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T16:58:22.255Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T16:58:22.255Z"
   },
   "PersonalityVoiceDlg/Voice_Rodion_Zwei_10906.json": {
    "group": "voice",
@@ -57542,5 +57650,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-05T16:57:07.500Z"
+ "updated": "2026-12-05T18:38:58.644Z"
 }
