@@ -8660,6 +8660,33 @@
     "PersonalityVoiceDlg/Voice_Gregor_Kurokumo_11208.json"
    ],
    "note": "Batch222 nhom Gregor B: QA 3 file; 51 chuoi sua; tat ca verify OK; da xu ly 10 newline"
+  },
+  {
+   "ts": "2026-12-05T05:09:37.486Z",
+   "action": "claim",
+   "files": [
+    "PersonalityVoiceDlg/Voice_Gregor_Linton_11209.json",
+    "PersonalityVoiceDlg/Voice_Gregor_LiuAsso6_11202.json",
+    "PersonalityVoiceDlg/Voice_Gregor_Zwei_11206.json",
+    "PersonalityVoiceDlg/Voice_Heathcliff_Contem_10717.json",
+    "PersonalityVoiceDlg/Voice_Heathcliff_Erlking_10710.json",
+    "PersonalityVoiceDlg/Voice_Heathcliff_Erlking_10710A.json",
+    "PersonalityVoiceDlg/Voice_Heathcliff_Fullstop_10711.json",
+    "PersonalityVoiceDlg/Voice_Heathcliff_Heishou_10714.json",
+    "PersonalityVoiceDlg/Voice_Heathcliff_KumoThumb_10716.json",
+    "PersonalityVoiceDlg/Voice_Heathcliff_Kurokumo_10712.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-05T06:01:32.517Z",
+   "action": "done",
+   "files": [
+    "PersonalityVoiceDlg/Voice_Heathcliff_Erlking_10710.json",
+    "PersonalityVoiceDlg/Voice_Heathcliff_Erlking_10710A.json",
+    "PersonalityVoiceDlg/Voice_Heathcliff_Fullstop_10711.json"
+   ],
+   "note": "Batch223 nhom Erlking Fullstop: QA 3 file; 54 chuoi sua; tat ca verify OK; da xu ly 4 newline"
   }
  ],
  "files": {
@@ -24028,65 +24055,140 @@
   "PersonalityVoiceDlg/Voice_Gregor_Linton_11209.json": {
    "group": "voice",
    "size": 6432,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T05:09:37.481Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T05:09:37.481Z"
   },
   "PersonalityVoiceDlg/Voice_Gregor_LiuAsso6_11202.json": {
    "group": "voice",
    "size": 4976,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T05:09:37.481Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T05:09:37.481Z"
   },
   "PersonalityVoiceDlg/Voice_Gregor_Zwei_11206.json": {
    "group": "voice",
    "size": 5550,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T05:09:37.481Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T05:09:37.481Z"
   },
   "PersonalityVoiceDlg/Voice_Heathcliff_Erlking_10710.json": {
    "group": "voice",
    "size": 7694,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T05:09:37.481Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-05T06:01:32.499Z",
+     "action": "done",
+     "note": "Batch223 nhom Erlking Fullstop: QA 3 file; 54 chuoi sua; tat ca verify OK; da xu ly 4 newline"
+    }
+   ],
+   "started": "2026-12-05T05:09:37.481Z",
+   "finished": "2026-12-05T06:01:32.499Z",
+   "note": "Batch223 nhom Erlking Fullstop: QA 3 file; 54 chuoi sua; tat ca verify OK; da xu ly 4 newline"
   },
   "PersonalityVoiceDlg/Voice_Heathcliff_Erlking_10710A.json": {
    "group": "voice",
    "size": 6786,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T05:09:37.481Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-05T06:01:32.499Z",
+     "action": "done",
+     "note": "Batch223 nhom Erlking Fullstop: QA 3 file; 54 chuoi sua; tat ca verify OK; da xu ly 4 newline"
+    }
+   ],
+   "started": "2026-12-05T05:09:37.481Z",
+   "finished": "2026-12-05T06:01:32.499Z",
+   "note": "Batch223 nhom Erlking Fullstop: QA 3 file; 54 chuoi sua; tat ca verify OK; da xu ly 4 newline"
   },
   "PersonalityVoiceDlg/Voice_Heathcliff_Fullstop_10711.json": {
    "group": "voice",
    "size": 6565,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T05:09:37.481Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-05T06:01:32.499Z",
+     "action": "done",
+     "note": "Batch223 nhom Erlking Fullstop: QA 3 file; 54 chuoi sua; tat ca verify OK; da xu ly 4 newline"
+    }
+   ],
+   "started": "2026-12-05T05:09:37.481Z",
+   "finished": "2026-12-05T06:01:32.499Z",
+   "note": "Batch223 nhom Erlking Fullstop: QA 3 file; 54 chuoi sua; tat ca verify OK; da xu ly 4 newline"
   },
   "PersonalityVoiceDlg/Voice_Heathcliff_Heishou_10714.json": {
    "group": "voice",
    "size": 7884,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T05:09:37.481Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T05:09:37.481Z"
   },
   "PersonalityVoiceDlg/Voice_Heathcliff_KumoThumb_10716.json": {
    "group": "voice",
    "size": 8118,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T05:09:37.481Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T05:09:37.481Z"
   },
   "PersonalityVoiceDlg/Voice_Heathcliff_Kurokumo_10712.json": {
    "group": "voice",
    "size": 7461,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T05:09:37.481Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T05:09:37.481Z"
   },
   "PersonalityVoiceDlg/Voice_Heathcliff_LCB_10701.json": {
    "group": "voice",
@@ -55036,9 +55138,15 @@
   "PersonalityVoiceDlg/Voice_Heathcliff_Contem_10717.json": {
    "group": "voice",
    "size": 5690,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T05:09:37.481Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T05:09:37.481Z"
   },
   "PersonalityVoiceDlg/Voice_Honglu_Contem_10617.json": {
    "group": "voice",
@@ -55940,5 +56048,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-05T05:07:43.103Z"
+ "updated": "2026-12-05T06:01:32.517Z"
 }
