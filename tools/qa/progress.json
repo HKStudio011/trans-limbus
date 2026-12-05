@@ -8420,6 +8420,33 @@
     "EGOVoiceDig/Voice_EGO_Faust_2.json"
    ],
    "note": "Batch217 nhom EGO voice A: QA 4 file; 80 chuoi sua; tat ca verify OK"
+  },
+  {
+   "ts": "2026-12-05T00:02:14.755Z",
+   "action": "claim",
+   "files": [
+    "EGOVoiceDig/Voice_EGO_Meursault_5.json",
+    "EGOVoiceDig/Voice_EGO_Outis_11.json",
+    "EGOVoiceDig/Voice_EGO_Rodion_9.json",
+    "EGOVoiceDig/Voice_EGO_Ryoshu_4.json",
+    "EGOVoiceDig/Voice_EGO_Sinclair_10.json",
+    "EGOVoiceDig/Voice_EGO_YiSang_1.json",
+    "PersonalityVoiceDlg/Voice_DonQuixote_Bloodfiend_10310.json",
+    "PersonalityVoiceDlg/Voice_Donquixote_Cinq_10305.json",
+    "PersonalityVoiceDlg/Voice_DonQuixote_CinqEast_10311.json",
+    "PersonalityVoiceDlg/Voice_DonQuixote_Contem_10315.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-05T00:43:16.572Z",
+   "action": "done",
+   "files": [
+    "EGOVoiceDig/Voice_EGO_Meursault_5.json",
+    "EGOVoiceDig/Voice_EGO_Outis_11.json",
+    "EGOVoiceDig/Voice_EGO_Rodion_9.json"
+   ],
+   "note": "Batch218 nhom EGO voice A: QA 3 file; 61 chuoi sua; tat ca verify OK"
   }
  ],
  "files": {
@@ -17120,44 +17147,101 @@
   "EGOVoiceDig/Voice_EGO_Meursault_5.json": {
    "group": "voice",
    "size": 5013,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T00:02:14.751Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-05T00:43:16.568Z",
+     "action": "done",
+     "note": "Batch218 nhom EGO voice A: QA 3 file; 61 chuoi sua; tat ca verify OK"
+    }
+   ],
+   "started": "2026-12-05T00:02:14.751Z",
+   "finished": "2026-12-05T00:43:16.568Z",
+   "note": "Batch218 nhom EGO voice A: QA 3 file; 61 chuoi sua; tat ca verify OK"
   },
   "EGOVoiceDig/Voice_EGO_Outis_11.json": {
    "group": "voice",
    "size": 6020,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T00:02:14.751Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-05T00:43:16.568Z",
+     "action": "done",
+     "note": "Batch218 nhom EGO voice A: QA 3 file; 61 chuoi sua; tat ca verify OK"
+    }
+   ],
+   "started": "2026-12-05T00:02:14.751Z",
+   "finished": "2026-12-05T00:43:16.568Z",
+   "note": "Batch218 nhom EGO voice A: QA 3 file; 61 chuoi sua; tat ca verify OK"
   },
   "EGOVoiceDig/Voice_EGO_Rodion_9.json": {
    "group": "voice",
    "size": 4033,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T00:02:14.751Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-05T00:43:16.568Z",
+     "action": "done",
+     "note": "Batch218 nhom EGO voice A: QA 3 file; 61 chuoi sua; tat ca verify OK"
+    }
+   ],
+   "started": "2026-12-05T00:02:14.751Z",
+   "finished": "2026-12-05T00:43:16.568Z",
+   "note": "Batch218 nhom EGO voice A: QA 3 file; 61 chuoi sua; tat ca verify OK"
   },
   "EGOVoiceDig/Voice_EGO_Ryoshu_4.json": {
    "group": "voice",
    "size": 4852,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T00:02:14.751Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T00:02:14.751Z"
   },
   "EGOVoiceDig/Voice_EGO_Sinclair_10.json": {
    "group": "voice",
    "size": 4215,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T00:02:14.751Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T00:02:14.751Z"
   },
   "EGOVoiceDig/Voice_EGO_YiSang_1.json": {
    "group": "voice",
    "size": 6274,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T00:02:14.751Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T00:02:14.751Z"
   },
   "EGO_Get_Condition.json": {
    "group": "other",
@@ -22830,23 +22914,41 @@
   "PersonalityVoiceDlg/Voice_DonQuixote_Bloodfiend_10310.json": {
    "group": "voice",
    "size": 8138,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T00:02:14.751Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T00:02:14.751Z"
   },
   "PersonalityVoiceDlg/Voice_DonQuixote_CinqEast_10311.json": {
    "group": "voice",
    "size": 7692,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T00:02:14.751Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T00:02:14.751Z"
   },
   "PersonalityVoiceDlg/Voice_DonQuixote_Contem_10315.json": {
    "group": "voice",
    "size": 8191,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T00:02:14.751Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T00:02:14.751Z"
   },
   "PersonalityVoiceDlg/Voice_DonQuixote_Heishou_10313.json": {
    "group": "voice",
@@ -22872,9 +22974,15 @@
   "PersonalityVoiceDlg/Voice_Donquixote_Cinq_10305.json": {
    "group": "voice",
    "size": 6039,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T00:02:14.751Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T00:02:14.751Z"
   },
   "PersonalityVoiceDlg/Voice_Donquixote_LCB_10301.json": {
    "group": "voice",
@@ -55050,5 +55158,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-04T23:59:25.493Z"
+ "updated": "2026-12-05T00:43:16.572Z"
 }
