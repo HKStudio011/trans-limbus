@@ -8458,6 +8458,16 @@
     "PersonalityVoiceDlg/Voice_DonQuixote_Contem_10315.json"
    ],
    "note": "Batch218 nhom Don voices: QA 4 file; 75 chuoi sua; tat ca verify OK; da xu ly 6 newline"
+  },
+  {
+   "ts": "2026-12-05T00:54:45.429Z",
+   "action": "done",
+   "files": [
+    "EGOVoiceDig/Voice_EGO_Ryoshu_4.json",
+    "EGOVoiceDig/Voice_EGO_Sinclair_10.json",
+    "EGOVoiceDig/Voice_EGO_YiSang_1.json"
+   ],
+   "note": "Batch218 nhom EGO voice B: QA 3 file; 79 chuoi sua; tat ca verify OK"
   }
  ],
  "files": {
@@ -17218,41 +17228,62 @@
   "EGOVoiceDig/Voice_EGO_Ryoshu_4.json": {
    "group": "voice",
    "size": 4852,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-05T00:02:14.751Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-05T00:54:45.425Z",
+     "action": "done",
+     "note": "Batch218 nhom EGO voice B: QA 3 file; 79 chuoi sua; tat ca verify OK"
     }
    ],
-   "started": "2026-12-05T00:02:14.751Z"
+   "started": "2026-12-05T00:02:14.751Z",
+   "finished": "2026-12-05T00:54:45.425Z",
+   "note": "Batch218 nhom EGO voice B: QA 3 file; 79 chuoi sua; tat ca verify OK"
   },
   "EGOVoiceDig/Voice_EGO_Sinclair_10.json": {
    "group": "voice",
    "size": 4215,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-05T00:02:14.751Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-05T00:54:45.425Z",
+     "action": "done",
+     "note": "Batch218 nhom EGO voice B: QA 3 file; 79 chuoi sua; tat ca verify OK"
     }
    ],
-   "started": "2026-12-05T00:02:14.751Z"
+   "started": "2026-12-05T00:02:14.751Z",
+   "finished": "2026-12-05T00:54:45.425Z",
+   "note": "Batch218 nhom EGO voice B: QA 3 file; 79 chuoi sua; tat ca verify OK"
   },
   "EGOVoiceDig/Voice_EGO_YiSang_1.json": {
    "group": "voice",
    "size": 6274,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-05T00:02:14.751Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-05T00:54:45.425Z",
+     "action": "done",
+     "note": "Batch218 nhom EGO voice B: QA 3 file; 79 chuoi sua; tat ca verify OK"
     }
    ],
-   "started": "2026-12-05T00:02:14.751Z"
+   "started": "2026-12-05T00:02:14.751Z",
+   "finished": "2026-12-05T00:54:45.425Z",
+   "note": "Batch218 nhom EGO voice B: QA 3 file; 79 chuoi sua; tat ca verify OK"
   },
   "EGO_Get_Condition.json": {
    "group": "other",
@@ -55197,5 +55228,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-05T00:52:38.504Z"
+ "updated": "2026-12-05T00:54:45.429Z"
 }
