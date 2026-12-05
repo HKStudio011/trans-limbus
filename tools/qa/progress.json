@@ -9044,6 +9044,33 @@
     "PersonalityVoiceDlg/Voice_Outis_Rings_11109.json"
    ],
    "note": "Batch230 nhom Outis C: QA 4 file; 64 chuoi sua; verify OK qua E; da xu ly 4 newline"
+  },
+  {
+   "ts": "2026-12-05T15:45:56.825Z",
+   "action": "claim",
+   "files": [
+    "PersonalityVoiceDlg/Voice_Outis_SwordGroup_11102.json",
+    "PersonalityVoiceDlg/Voice_Outis_TCorp_11113.json",
+    "PersonalityVoiceDlg/Voice_Outis_Wcorp_11110.json",
+    "PersonalityVoiceDlg/Voice_Outist_SevenAsso6_11104.json",
+    "PersonalityVoiceDlg/Voice_Rodion_Blackwater_10912.json",
+    "PersonalityVoiceDlg/Voice_Rodion_Bloodfiend_10911.json",
+    "PersonalityVoiceDlg/Voice_Rodion_Contem_10917.json",
+    "PersonalityVoiceDlg/Voice_Rodion_Devjat_10910.json",
+    "PersonalityVoiceDlg/Voice_Rodion_Dieci_10907.json",
+    "PersonalityVoiceDlg/Voice_Rodion_Epi_10903.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-05T16:44:48.564Z",
+   "action": "done",
+   "files": [
+    "PersonalityVoiceDlg/Voice_Rodion_Blackwater_10912.json",
+    "PersonalityVoiceDlg/Voice_Rodion_Bloodfiend_10911.json",
+    "PersonalityVoiceDlg/Voice_Rodion_Contem_10917.json"
+   ],
+   "note": "Batch231 nhom Rodion A: QA 3 file; 56 chuoi sua; verify OK qua E"
   }
  ],
  "files": {
@@ -25972,72 +25999,153 @@
   "PersonalityVoiceDlg/Voice_Outis_SwordGroup_11102.json": {
    "group": "voice",
    "size": 4866,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T15:45:56.823Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T15:45:56.823Z"
   },
   "PersonalityVoiceDlg/Voice_Outis_TCorp_11113.json": {
    "group": "voice",
    "size": 7767,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T15:45:56.823Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T15:45:56.823Z"
   },
   "PersonalityVoiceDlg/Voice_Outis_Wcorp_11110.json": {
    "group": "voice",
    "size": 6812,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T15:45:56.823Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T15:45:56.823Z"
   },
   "PersonalityVoiceDlg/Voice_Outist_SevenAsso6_11104.json": {
    "group": "voice",
    "size": 5063,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T15:45:56.823Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T15:45:56.823Z"
   },
   "PersonalityVoiceDlg/Voice_Rodion_Blackwater_10912.json": {
    "group": "voice",
    "size": 6629,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T15:45:56.823Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-05T16:44:48.556Z",
+     "action": "done",
+     "note": "Batch231 nhom Rodion A: QA 3 file; 56 chuoi sua; verify OK qua E"
+    }
+   ],
+   "started": "2026-12-05T15:45:56.823Z",
+   "finished": "2026-12-05T16:44:48.556Z",
+   "note": "Batch231 nhom Rodion A: QA 3 file; 56 chuoi sua; verify OK qua E"
   },
   "PersonalityVoiceDlg/Voice_Rodion_Bloodfiend_10911.json": {
    "group": "voice",
    "size": 6736,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T15:45:56.823Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-05T16:44:48.556Z",
+     "action": "done",
+     "note": "Batch231 nhom Rodion A: QA 3 file; 56 chuoi sua; verify OK qua E"
+    }
+   ],
+   "started": "2026-12-05T15:45:56.823Z",
+   "finished": "2026-12-05T16:44:48.556Z",
+   "note": "Batch231 nhom Rodion A: QA 3 file; 56 chuoi sua; verify OK qua E"
   },
   "PersonalityVoiceDlg/Voice_Rodion_Contem_10917.json": {
    "group": "voice",
    "size": 8248,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T15:45:56.823Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-05T16:44:48.556Z",
+     "action": "done",
+     "note": "Batch231 nhom Rodion A: QA 3 file; 56 chuoi sua; verify OK qua E"
+    }
+   ],
+   "started": "2026-12-05T15:45:56.823Z",
+   "finished": "2026-12-05T16:44:48.556Z",
+   "note": "Batch231 nhom Rodion A: QA 3 file; 56 chuoi sua; verify OK qua E"
   },
   "PersonalityVoiceDlg/Voice_Rodion_Devjat_10910.json": {
    "group": "voice",
    "size": 6807,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T15:45:56.823Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T15:45:56.823Z"
   },
   "PersonalityVoiceDlg/Voice_Rodion_Dieci_10907.json": {
    "group": "voice",
    "size": 6171,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T15:45:56.823Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T15:45:56.823Z"
   },
   "PersonalityVoiceDlg/Voice_Rodion_Epi_10903.json": {
    "group": "voice",
    "size": 5135,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T15:45:56.823Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T15:45:56.823Z"
   },
   "PersonalityVoiceDlg/Voice_Rodion_Kcorp_10905.json": {
    "group": "voice",
@@ -57364,5 +57472,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-05T15:43:47.728Z"
+ "updated": "2026-12-05T16:44:48.564Z"
 }
