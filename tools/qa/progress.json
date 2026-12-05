@@ -8996,6 +8996,33 @@
     "PersonalityVoiceDlg/Voice_Meursault_Thumb_10512.json"
    ],
    "note": "Batch229 nhom Meur B: QA 4 file; 85 chuoi sua; verify OK qua E; da xu ly 7 newline"
+  },
+  {
+   "ts": "2026-12-05T14:11:07.823Z",
+   "action": "claim",
+   "files": [
+    "PersonalityVoiceDlg/Voice_Outis_Bloodfiend_11111.json",
+    "PersonalityVoiceDlg/Voice_Outis_Butler_11108.json",
+    "PersonalityVoiceDlg/Voice_Outis_Cinq_11106.json",
+    "PersonalityVoiceDlg/Voice_Outis_GCorpBoss_11103.json",
+    "PersonalityVoiceDlg/Voice_Outis_KumoMiddle_11115.json",
+    "PersonalityVoiceDlg/Voice_Outis_LCA_11114.json",
+    "PersonalityVoiceDlg/Voice_Outis_LCB_11101.json",
+    "PersonalityVoiceDlg/Voice_Outis_LEGO_11107.json",
+    "PersonalityVoiceDlg/Voice_Outis_Molar_11105.json",
+    "PersonalityVoiceDlg/Voice_Outis_Rings_11109.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-05T15:30:57.216Z",
+   "action": "done",
+   "files": [
+    "PersonalityVoiceDlg/Voice_Outis_GCorpBoss_11103.json",
+    "PersonalityVoiceDlg/Voice_Outis_KumoMiddle_11115.json",
+    "PersonalityVoiceDlg/Voice_Outis_LCA_11114.json"
+   ],
+   "note": "Batch230 nhom Outis B: QA 3 file; 59 chuoi sua; verify OK qua E; da xu ly 5 newline"
   }
  ],
  "files": {
@@ -25724,72 +25751,153 @@
   "PersonalityVoiceDlg/Voice_Outis_Bloodfiend_11111.json": {
    "group": "voice",
    "size": 6818,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T14:11:07.818Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T14:11:07.818Z"
   },
   "PersonalityVoiceDlg/Voice_Outis_Butler_11108.json": {
    "group": "voice",
    "size": 6805,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T14:11:07.818Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T14:11:07.818Z"
   },
   "PersonalityVoiceDlg/Voice_Outis_Cinq_11106.json": {
    "group": "voice",
    "size": 5968,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T14:11:07.818Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T14:11:07.818Z"
   },
   "PersonalityVoiceDlg/Voice_Outis_GCorpBoss_11103.json": {
    "group": "voice",
    "size": 4944,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T14:11:07.818Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-05T15:30:57.215Z",
+     "action": "done",
+     "note": "Batch230 nhom Outis B: QA 3 file; 59 chuoi sua; verify OK qua E; da xu ly 5 newline"
+    }
+   ],
+   "started": "2026-12-05T14:11:07.818Z",
+   "finished": "2026-12-05T15:30:57.215Z",
+   "note": "Batch230 nhom Outis B: QA 3 file; 59 chuoi sua; verify OK qua E; da xu ly 5 newline"
   },
   "PersonalityVoiceDlg/Voice_Outis_KumoMiddle_11115.json": {
    "group": "voice",
    "size": 7376,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T14:11:07.818Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-05T15:30:57.215Z",
+     "action": "done",
+     "note": "Batch230 nhom Outis B: QA 3 file; 59 chuoi sua; verify OK qua E; da xu ly 5 newline"
+    }
+   ],
+   "started": "2026-12-05T14:11:07.818Z",
+   "finished": "2026-12-05T15:30:57.215Z",
+   "note": "Batch230 nhom Outis B: QA 3 file; 59 chuoi sua; verify OK qua E; da xu ly 5 newline"
   },
   "PersonalityVoiceDlg/Voice_Outis_LCA_11114.json": {
    "group": "voice",
    "size": 7551,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T14:11:07.818Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-05T15:30:57.215Z",
+     "action": "done",
+     "note": "Batch230 nhom Outis B: QA 3 file; 59 chuoi sua; verify OK qua E; da xu ly 5 newline"
+    }
+   ],
+   "started": "2026-12-05T14:11:07.818Z",
+   "finished": "2026-12-05T15:30:57.215Z",
+   "note": "Batch230 nhom Outis B: QA 3 file; 59 chuoi sua; verify OK qua E; da xu ly 5 newline"
   },
   "PersonalityVoiceDlg/Voice_Outis_LCB_11101.json": {
    "group": "voice",
    "size": 4048,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T14:11:07.818Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T14:11:07.818Z"
   },
   "PersonalityVoiceDlg/Voice_Outis_LEGO_11107.json": {
    "group": "voice",
    "size": 6640,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T14:11:07.818Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T14:11:07.818Z"
   },
   "PersonalityVoiceDlg/Voice_Outis_Molar_11105.json": {
    "group": "voice",
    "size": 5118,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T14:11:07.818Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T14:11:07.818Z"
   },
   "PersonalityVoiceDlg/Voice_Outis_Rings_11109.json": {
    "group": "voice",
    "size": 6092,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T14:11:07.818Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T14:11:07.818Z"
   },
   "PersonalityVoiceDlg/Voice_Outis_SwordGroup_11102.json": {
    "group": "voice",
@@ -57186,5 +57294,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-05T14:09:08.844Z"
+ "updated": "2026-12-05T15:30:57.216Z"
 }
