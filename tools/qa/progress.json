@@ -8900,6 +8900,33 @@
     "PersonalityVoiceDlg/Voice_Ishmael_KumoMiddle_10814.json"
    ],
    "note": "Batch227 nhom Ish A: QA 3 file; 64 chuoi sua; verify OK qua E; da xu ly 8 newline KumoMiddle"
+  },
+  {
+   "ts": "2026-12-05T10:45:01.160Z",
+   "action": "claim",
+   "files": [
+    "PersonalityVoiceDlg/Voice_Ishmael_Sode_10804.json",
+    "PersonalityVoiceDlg/Voice_Ishmael_Ucorp_10807.json",
+    "PersonalityVoiceDlg/Voice_Ishmael_Xichun_10812.json",
+    "PersonalityVoiceDlg/Voice_Ishmael_Zwei_10810.json",
+    "PersonalityVoiceDlg/Voice_Meursalut_LEGO_10514.json",
+    "PersonalityVoiceDlg/Voice_Meursault_Bloodfiend_10513.json",
+    "PersonalityVoiceDlg/Voice_Meursault_Cinq_10511.json",
+    "PersonalityVoiceDlg/Voice_Meursault_DeadRabbit_10509.json",
+    "PersonalityVoiceDlg/Voice_Meursault_Dieci_10510.json",
+    "PersonalityVoiceDlg/Voice_Meursault_Kcorp_10505.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-05T11:37:13.669Z",
+   "action": "done",
+   "files": [
+    "PersonalityVoiceDlg/Voice_Meursalut_LEGO_10514.json",
+    "PersonalityVoiceDlg/Voice_Meursault_Bloodfiend_10513.json",
+    "PersonalityVoiceDlg/Voice_Meursault_Cinq_10511.json"
+   ],
+   "note": "Batch228 nhom Meur A: QA 3 file; 51 chuoi sua; verify OK qua E; da xu ly 7 newline"
   }
  ],
  "files": {
@@ -25228,72 +25255,153 @@
   "PersonalityVoiceDlg/Voice_Ishmael_Sode_10804.json": {
    "group": "voice",
    "size": 4922,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T10:45:01.152Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T10:45:01.152Z"
   },
   "PersonalityVoiceDlg/Voice_Ishmael_Ucorp_10807.json": {
    "group": "voice",
    "size": 5419,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T10:45:01.152Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T10:45:01.152Z"
   },
   "PersonalityVoiceDlg/Voice_Ishmael_Xichun_10812.json": {
    "group": "voice",
    "size": 8228,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T10:45:01.152Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T10:45:01.152Z"
   },
   "PersonalityVoiceDlg/Voice_Ishmael_Zwei_10810.json": {
    "group": "voice",
    "size": 7049,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T10:45:01.152Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T10:45:01.152Z"
   },
   "PersonalityVoiceDlg/Voice_Meursalut_LEGO_10514.json": {
    "group": "voice",
    "size": 9372,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T10:45:01.152Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-05T11:37:13.665Z",
+     "action": "done",
+     "note": "Batch228 nhom Meur A: QA 3 file; 51 chuoi sua; verify OK qua E; da xu ly 7 newline"
+    }
+   ],
+   "started": "2026-12-05T10:45:01.152Z",
+   "finished": "2026-12-05T11:37:13.665Z",
+   "note": "Batch228 nhom Meur A: QA 3 file; 51 chuoi sua; verify OK qua E; da xu ly 7 newline"
   },
   "PersonalityVoiceDlg/Voice_Meursault_Bloodfiend_10513.json": {
    "group": "voice",
    "size": 6616,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T10:45:01.152Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-05T11:37:13.665Z",
+     "action": "done",
+     "note": "Batch228 nhom Meur A: QA 3 file; 51 chuoi sua; verify OK qua E; da xu ly 7 newline"
+    }
+   ],
+   "started": "2026-12-05T10:45:01.152Z",
+   "finished": "2026-12-05T11:37:13.665Z",
+   "note": "Batch228 nhom Meur A: QA 3 file; 51 chuoi sua; verify OK qua E; da xu ly 7 newline"
   },
   "PersonalityVoiceDlg/Voice_Meursault_Cinq_10511.json": {
    "group": "voice",
    "size": 7247,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T10:45:01.152Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-05T11:37:13.665Z",
+     "action": "done",
+     "note": "Batch228 nhom Meur A: QA 3 file; 51 chuoi sua; verify OK qua E; da xu ly 7 newline"
+    }
+   ],
+   "started": "2026-12-05T10:45:01.152Z",
+   "finished": "2026-12-05T11:37:13.665Z",
+   "note": "Batch228 nhom Meur A: QA 3 file; 51 chuoi sua; verify OK qua E; da xu ly 7 newline"
   },
   "PersonalityVoiceDlg/Voice_Meursault_DeadRabbit_10509.json": {
    "group": "voice",
    "size": 7197,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T10:45:01.152Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T10:45:01.152Z"
   },
   "PersonalityVoiceDlg/Voice_Meursault_Dieci_10510.json": {
    "group": "voice",
    "size": 6465,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T10:45:01.152Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T10:45:01.152Z"
   },
   "PersonalityVoiceDlg/Voice_Meursault_Kcorp_10505.json": {
    "group": "voice",
    "size": 5278,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T10:45:01.152Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T10:45:01.152Z"
   },
   "PersonalityVoiceDlg/Voice_Meursault_LCB_10501.json": {
    "group": "voice",
@@ -56830,5 +56938,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-05T10:40:03.765Z"
+ "updated": "2026-12-05T11:37:13.669Z"
 }
