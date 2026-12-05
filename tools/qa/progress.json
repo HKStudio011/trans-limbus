@@ -8468,6 +8468,34 @@
     "EGOVoiceDig/Voice_EGO_YiSang_1.json"
    ],
    "note": "Batch218 nhom EGO voice B: QA 3 file; 79 chuoi sua; tat ca verify OK"
+  },
+  {
+   "ts": "2026-12-05T00:56:06.665Z",
+   "action": "claim",
+   "files": [
+    "PersonalityVoiceDlg/Voice_DonQuixote_Heishou_10313.json",
+    "PersonalityVoiceDlg/Voice_DonQuixote_Index_10314.json",
+    "PersonalityVoiceDlg/Voice_Donquixote_LCB_10301.json",
+    "PersonalityVoiceDlg/Voice_Donquixote_LEGO_10307.json",
+    "PersonalityVoiceDlg/Voice_DonQuixote_LEGOMagic_10312.json",
+    "PersonalityVoiceDlg/Voice_Donquixote_MiddleFinger_10306.json",
+    "PersonalityVoiceDlg/Voice_Donquixote_Ncorp_10304.json",
+    "PersonalityVoiceDlg/Voice_Donquixote_Shi_10303.json",
+    "PersonalityVoiceDlg/Voice_Donquixote_SwordGroup_10308.json",
+    "PersonalityVoiceDlg/Voice_Donquixote_Tcorp_10309.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-05T01:38:26.304Z",
+   "action": "done",
+   "files": [
+    "PersonalityVoiceDlg/Voice_Donquixote_Ncorp_10304.json",
+    "PersonalityVoiceDlg/Voice_Donquixote_Shi_10303.json",
+    "PersonalityVoiceDlg/Voice_Donquixote_SwordGroup_10308.json",
+    "PersonalityVoiceDlg/Voice_Donquixote_Tcorp_10309.json"
+   ],
+   "note": "Batch219 nhom Don C: QA 4 file; 49 chuoi sua; tat ca verify OK; da xu ly 6 newline"
   }
  ],
  "files": {
@@ -23016,23 +23044,41 @@
   "PersonalityVoiceDlg/Voice_DonQuixote_Heishou_10313.json": {
    "group": "voice",
    "size": 7705,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T00:56:06.662Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T00:56:06.662Z"
   },
   "PersonalityVoiceDlg/Voice_DonQuixote_Index_10314.json": {
    "group": "voice",
    "size": 7398,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T00:56:06.662Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T00:56:06.662Z"
   },
   "PersonalityVoiceDlg/Voice_DonQuixote_LEGOMagic_10312.json": {
    "group": "voice",
    "size": 9558,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T00:56:06.662Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T00:56:06.662Z"
   },
   "PersonalityVoiceDlg/Voice_Donquixote_Cinq_10305.json": {
    "group": "voice",
@@ -23057,51 +23103,121 @@
   "PersonalityVoiceDlg/Voice_Donquixote_LCB_10301.json": {
    "group": "voice",
    "size": 4267,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T00:56:06.662Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T00:56:06.662Z"
   },
   "PersonalityVoiceDlg/Voice_Donquixote_LEGO_10307.json": {
    "group": "voice",
    "size": 6480,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T00:56:06.662Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T00:56:06.662Z"
   },
   "PersonalityVoiceDlg/Voice_Donquixote_MiddleFinger_10306.json": {
    "group": "voice",
    "size": 6209,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T00:56:06.662Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-05T00:56:06.662Z"
   },
   "PersonalityVoiceDlg/Voice_Donquixote_Ncorp_10304.json": {
    "group": "voice",
    "size": 5059,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T00:56:06.662Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-05T01:38:26.300Z",
+     "action": "done",
+     "note": "Batch219 nhom Don C: QA 4 file; 49 chuoi sua; tat ca verify OK; da xu ly 6 newline"
+    }
+   ],
+   "started": "2026-12-05T00:56:06.662Z",
+   "finished": "2026-12-05T01:38:26.300Z",
+   "note": "Batch219 nhom Don C: QA 4 file; 49 chuoi sua; tat ca verify OK; da xu ly 6 newline"
   },
   "PersonalityVoiceDlg/Voice_Donquixote_Shi_10303.json": {
    "group": "voice",
    "size": 5051,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T00:56:06.662Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-05T01:38:26.300Z",
+     "action": "done",
+     "note": "Batch219 nhom Don C: QA 4 file; 49 chuoi sua; tat ca verify OK; da xu ly 6 newline"
+    }
+   ],
+   "started": "2026-12-05T00:56:06.662Z",
+   "finished": "2026-12-05T01:38:26.300Z",
+   "note": "Batch219 nhom Don C: QA 4 file; 49 chuoi sua; tat ca verify OK; da xu ly 6 newline"
   },
   "PersonalityVoiceDlg/Voice_Donquixote_SwordGroup_10308.json": {
    "group": "voice",
    "size": 6744,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T00:56:06.662Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-05T01:38:26.300Z",
+     "action": "done",
+     "note": "Batch219 nhom Don C: QA 4 file; 49 chuoi sua; tat ca verify OK; da xu ly 6 newline"
+    }
+   ],
+   "started": "2026-12-05T00:56:06.662Z",
+   "finished": "2026-12-05T01:38:26.300Z",
+   "note": "Batch219 nhom Don C: QA 4 file; 49 chuoi sua; tat ca verify OK; da xu ly 6 newline"
   },
   "PersonalityVoiceDlg/Voice_Donquixote_Tcorp_10309.json": {
    "group": "voice",
    "size": 7664,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-05T00:56:06.662Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-05T01:38:26.300Z",
+     "action": "done",
+     "note": "Batch219 nhom Don C: QA 4 file; 49 chuoi sua; tat ca verify OK; da xu ly 6 newline"
+    }
+   ],
+   "started": "2026-12-05T00:56:06.662Z",
+   "finished": "2026-12-05T01:38:26.300Z",
+   "note": "Batch219 nhom Don C: QA 4 file; 49 chuoi sua; tat ca verify OK; da xu ly 6 newline"
   },
   "PersonalityVoiceDlg/Voice_Donquixote_WCorp5_10302.json": {
    "group": "voice",
@@ -55228,5 +55344,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-05T00:54:45.429Z"
+ "updated": "2026-12-05T01:38:26.304Z"
 }
