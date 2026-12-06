@@ -9380,6 +9380,35 @@
     "PersonalityVoiceDlg/Voice_Yisang_Rings_10109.json"
    ],
    "note": "Batch237 nhom Yisang B: QA 3 file; 64 chuoi sua; verify OK qua E; da xu ly 2 newline NEGO va loai nhan Count"
+  },
+  {
+   "ts": "2026-12-06T00:41:18.983Z",
+   "action": "claim",
+   "files": [
+    "AssociationName.json",
+    "Ch8VideoEffectSettings.json",
+    "Fools2025.json",
+    "IntroductionPreset.json",
+    "Limbus3rdAnniversary.json",
+    "ProjectGS.json",
+    "ProjectGSComboName.json",
+    "ProjectGSLessonName.json",
+    "RecordMemoryEvent.json",
+    "SelectLoadingCgUi.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-06T01:14:48.115Z",
+   "action": "done",
+   "files": [
+    "AssociationName.json",
+    "Fools2025.json",
+    "Limbus3rdAnniversary.json",
+    "RecordMemoryEvent.json",
+    "SelectLoadingCgUi.json"
+   ],
+   "note": "Batch238 nhom Other small: QA 5 file; 23 chuoi sua; verify OK qua E; da xu ly 3 newline; WARN con lai nhan Anh"
   }
  ],
  "files": {
@@ -12346,9 +12375,22 @@
   "AssociationName.json": {
    "group": "other",
    "size": 300,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-06T00:41:18.979Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-06T01:14:48.113Z",
+     "action": "done",
+     "note": "Batch238 nhom Other small: QA 5 file; 23 chuoi sua; verify OK qua E; da xu ly 3 newline; WARN con lai nhan Anh"
+    }
+   ],
+   "started": "2026-12-06T00:41:18.979Z",
+   "finished": "2026-12-06T01:14:48.113Z",
+   "note": "Batch238 nhom Other small: QA 5 file; 23 chuoi sua; verify OK qua E; da xu ly 3 newline; WARN con lai nhan Anh"
   },
   "AttendanceCheckS7.json": {
    "group": "ui",
@@ -16853,9 +16895,15 @@
   "Ch8VideoEffectSettings.json": {
    "group": "other",
    "size": 24676,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-06T00:41:18.979Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-06T00:41:18.979Z"
   },
   "ChapterBannerConfig.json": {
    "group": "ui",
@@ -20042,9 +20090,22 @@
   "Fools2025.json": {
    "group": "other",
    "size": 739,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-06T00:41:18.979Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-06T01:14:48.113Z",
+     "action": "done",
+     "note": "Batch238 nhom Other small: QA 5 file; 23 chuoi sua; verify OK qua E; da xu ly 3 newline; WARN con lai nhan Anh"
+    }
+   ],
+   "started": "2026-12-06T00:41:18.979Z",
+   "finished": "2026-12-06T01:14:48.113Z",
+   "note": "Batch238 nhom Other small: QA 5 file; 23 chuoi sua; verify OK qua E; da xu ly 3 newline; WARN con lai nhan Anh"
   },
   "FormationNameEtcFilter.json": {
    "group": "ui",
@@ -20389,9 +20450,15 @@
   "IntroductionPreset.json": {
    "group": "other",
    "size": 59319,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-06T00:41:18.979Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-06T00:41:18.979Z"
   },
   "Items-BossRaid.json": {
    "group": "gameplay",
@@ -20621,9 +20688,22 @@
   "Limbus3rdAnniversary.json": {
    "group": "other",
    "size": 1303,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-06T00:41:18.979Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-06T01:14:48.113Z",
+     "action": "done",
+     "note": "Batch238 nhom Other small: QA 5 file; 23 chuoi sua; verify OK qua E; da xu ly 3 newline; WARN con lai nhan Anh"
+    }
+   ],
+   "started": "2026-12-06T00:41:18.979Z",
+   "finished": "2026-12-06T01:14:48.113Z",
+   "note": "Batch238 nhom Other small: QA 5 file; 23 chuoi sua; verify OK qua E; da xu ly 3 newline; WARN con lai nhan Anh"
   },
   "LobbyBGM-29.json": {
    "group": "ui",
@@ -27715,23 +27795,41 @@
   "ProjectGS.json": {
    "group": "other",
    "size": 21918,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-06T00:41:18.979Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-06T00:41:18.979Z"
   },
   "ProjectGSComboName.json": {
    "group": "other",
    "size": 2048,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-06T00:41:18.979Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-06T00:41:18.979Z"
   },
   "ProjectGSLessonName.json": {
    "group": "other",
    "size": 1765,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-06T00:41:18.979Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-06T00:41:18.979Z"
   },
   "Quest.json": {
    "group": "ui",
@@ -31436,9 +31534,22 @@
   "RecordMemoryEvent.json": {
    "group": "other",
    "size": 2435,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-06T00:41:18.979Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-06T01:14:48.113Z",
+     "action": "done",
+     "note": "Batch238 nhom Other small: QA 5 file; 23 chuoi sua; verify OK qua E; da xu ly 3 newline; WARN con lai nhan Anh"
+    }
+   ],
+   "started": "2026-12-06T00:41:18.979Z",
+   "finished": "2026-12-06T01:14:48.113Z",
+   "note": "Batch238 nhom Other small: QA 5 file; 23 chuoi sua; verify OK qua E; da xu ly 3 newline; WARN con lai nhan Anh"
   },
   "ResistText.json": {
    "group": "gameplay",
@@ -31570,9 +31681,22 @@
   "SelectLoadingCgUi.json": {
    "group": "other",
    "size": 2566,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "done",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-06T00:41:18.979Z",
+     "action": "claim"
+    },
+    {
+     "ts": "2026-12-06T01:14:48.113Z",
+     "action": "done",
+     "note": "Batch238 nhom Other small: QA 5 file; 23 chuoi sua; verify OK qua E; da xu ly 3 newline; WARN con lai nhan Anh"
+    }
+   ],
+   "started": "2026-12-06T00:41:18.979Z",
+   "finished": "2026-12-06T01:14:48.113Z",
+   "note": "Batch238 nhom Other small: QA 5 file; 23 chuoi sua; verify OK qua E; da xu ly 3 newline; WARN con lai nhan Anh"
   },
   "ShopItemCount.json": {
    "group": "ui",
@@ -58610,5 +58734,5 @@
    "note": "Update 28/11: dich moi story/announcer; P10117/P11217/Overseer60 dat OK; tong nhom story 216 chuoi"
   }
  },
- "updated": "2026-12-06T00:38:21.773Z"
+ "updated": "2026-12-06T01:14:48.115Z"
 }
