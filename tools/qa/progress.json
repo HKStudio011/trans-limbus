@@ -9442,6 +9442,32 @@
     "Skills_Enemy-schema.json"
    ],
    "note": ""
+  },
+  {
+   "ts": "2026-12-06T06:47:58.377Z",
+   "action": "claim",
+   "files": [
+    "UiSkin.json",
+    "BattleKeywords-schema.json",
+    "Bufs-schema.json",
+    "Enemies-schema.json",
+    "LimtochessUI.json",
+    "MainUIText.json",
+    "MirrorDungeonRentalName.json",
+    "Passives_Enemy-schema.json",
+    "SchemaCraftChoice.json",
+    "SelectDUI.json",
+    "Skills_Enemy-schema.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-06T07:19:45.443Z",
+   "action": "done",
+   "files": [
+    "IntroductionPreset.json"
+   ],
+   "note": "Batch238 IntroductionPreset: QA 551 record; 132 chuoi sua; verify OK qua E; da khoi phuc newline sentence 71"
   }
  ],
  "files": {
@@ -20490,15 +20516,22 @@
   "IntroductionPreset.json": {
    "group": "other",
    "size": 59441,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-06T00:41:18.979Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-06T07:19:45.443Z",
+     "action": "done",
+     "note": "Batch238 IntroductionPreset: QA 551 record; 132 chuoi sua; verify OK qua E; da khoi phuc newline sentence 71"
     }
    ],
-   "started": "2026-12-06T00:41:18.979Z"
+   "started": "2026-12-06T00:41:18.979Z",
+   "finished": "2026-12-06T07:19:45.443Z",
+   "note": "Batch238 IntroductionPreset: QA 551 record; 132 chuoi sua; verify OK qua E; da khoi phuc newline sentence 71"
   },
   "Items-BossRaid.json": {
    "group": "gameplay",
@@ -20888,8 +20921,8 @@
   "MainUIText.json": {
    "group": "ui",
    "size": 59645,
-   "status": "pending",
-   "attempts": 1,
+   "status": "in_progress",
+   "attempts": 2,
    "history": [
     {
      "ts": "2026-12-03T23:28:44.734Z",
@@ -20903,9 +20936,13 @@
     {
      "ts": "2026-12-06T06:43:02.013Z",
      "action": "reset"
+    },
+    {
+     "ts": "2026-12-06T06:47:58.376Z",
+     "action": "claim"
     }
    ],
-   "started": "2026-12-03T23:28:44.734Z",
+   "started": "2026-12-06T06:47:58.376Z",
    "finished": "2026-12-04T01:51:14.430Z",
    "note": "Batch196 MainUIText: QA 526 record; 231 chuoi sua; 0 ERROR; da xu ly 11 chuoi lech dong"
   },
@@ -21092,8 +21129,8 @@
   "MirrorDungeonRentalName.json": {
    "group": "ui",
    "size": 2862,
-   "status": "pending",
-   "attempts": 1,
+   "status": "in_progress",
+   "attempts": 2,
    "history": [
     {
      "ts": "2026-12-04T01:55:29.984Z",
@@ -21107,9 +21144,13 @@
     {
      "ts": "2026-12-06T06:43:02.013Z",
      "action": "reset"
+    },
+    {
+     "ts": "2026-12-06T06:47:58.376Z",
+     "action": "claim"
     }
    ],
-   "started": "2026-12-04T01:55:29.984Z",
+   "started": "2026-12-06T06:47:58.376Z",
    "finished": "2026-12-04T02:46:18.499Z",
    "note": "Batch197 nhom Mirror Pilgrimage: QA 6 file; 31 chuoi sua; 0 ERROR; da xu ly lech dong"
   },
@@ -31723,8 +31764,8 @@
   "SelectDUI.json": {
    "group": "ui",
    "size": 985,
-   "status": "pending",
-   "attempts": 1,
+   "status": "in_progress",
+   "attempts": 2,
    "history": [
     {
      "ts": "2026-12-04T02:49:11.999Z",
@@ -31738,9 +31779,13 @@
     {
      "ts": "2026-12-06T06:43:02.013Z",
      "action": "reset"
+    },
+    {
+     "ts": "2026-12-06T06:47:58.376Z",
+     "action": "claim"
     }
    ],
-   "started": "2026-12-04T02:49:11.999Z",
+   "started": "2026-12-06T06:47:58.376Z",
    "finished": "2026-12-04T03:46:17.346Z",
    "note": "Batch198 nhom Shop Skin: QA 5 file; 25 chuoi sua; 0 ERROR; da xu ly lech dong ShopUI"
   },
@@ -58592,8 +58637,8 @@
   "BattleKeywords-schema.json": {
    "group": "gameplay",
    "size": 3335,
-   "status": "pending",
-   "attempts": 0,
+   "status": "in_progress",
+   "attempts": 1,
    "history": [
     {
      "ts": "2026-11-27T22:11:27.784Z",
@@ -58603,10 +58648,15 @@
     {
      "ts": "2026-12-06T06:43:02.012Z",
      "action": "reset"
+    },
+    {
+     "ts": "2026-12-06T06:47:58.376Z",
+     "action": "claim"
     }
    ],
    "finished": "2026-11-27T22:11:27.784Z",
-   "note": "Update 28/11: dich moi 8 schema; 138 chuoi; 0 ERROR; 0 newline WARN; WARN con lai chi la ten hien thi [Hac Van]/[Ngon Lua Diem Thu Tu]"
+   "note": "Update 28/11: dich moi 8 schema; 138 chuoi; 0 ERROR; 0 newline WARN; WARN con lai chi la ten hien thi [Hac Van]/[Ngon Lua Diem Thu Tu]",
+   "started": "2026-12-06T06:47:58.376Z"
   },
   "BattleKeywords_Synergy.json": {
    "group": "gameplay",
@@ -58626,8 +58676,8 @@
   "Bufs-schema.json": {
    "group": "gameplay",
    "size": 3335,
-   "status": "pending",
-   "attempts": 0,
+   "status": "in_progress",
+   "attempts": 1,
    "history": [
     {
      "ts": "2026-11-27T22:11:27.784Z",
@@ -58637,10 +58687,15 @@
     {
      "ts": "2026-12-06T06:43:02.013Z",
      "action": "reset"
+    },
+    {
+     "ts": "2026-12-06T06:47:58.376Z",
+     "action": "claim"
     }
    ],
    "finished": "2026-11-27T22:11:27.784Z",
-   "note": "Update 28/11: dich moi 8 schema; 138 chuoi; 0 ERROR; 0 newline WARN; WARN con lai chi la ten hien thi [Hac Van]/[Ngon Lua Diem Thu Tu]"
+   "note": "Update 28/11: dich moi 8 schema; 138 chuoi; 0 ERROR; 0 newline WARN; WARN con lai chi la ten hien thi [Hac Van]/[Ngon Lua Diem Thu Tu]",
+   "started": "2026-12-06T06:47:58.376Z"
   },
   "Bufs_Synergy.json": {
    "group": "gameplay",
@@ -58660,8 +58715,8 @@
   "Enemies-schema.json": {
    "group": "gameplay",
    "size": 1051,
-   "status": "pending",
-   "attempts": 0,
+   "status": "in_progress",
+   "attempts": 1,
    "history": [
     {
      "ts": "2026-11-27T22:11:27.784Z",
@@ -58671,16 +58726,21 @@
     {
      "ts": "2026-12-06T06:43:02.013Z",
      "action": "reset"
+    },
+    {
+     "ts": "2026-12-06T06:47:58.376Z",
+     "action": "claim"
     }
    ],
    "finished": "2026-11-27T22:11:27.784Z",
-   "note": "Update 28/11: dich moi 8 schema; 138 chuoi; 0 ERROR; 0 newline WARN; WARN con lai chi la ten hien thi [Hac Van]/[Ngon Lua Diem Thu Tu]"
+   "note": "Update 28/11: dich moi 8 schema; 138 chuoi; 0 ERROR; 0 newline WARN; WARN con lai chi la ten hien thi [Hac Van]/[Ngon Lua Diem Thu Tu]",
+   "started": "2026-12-06T06:47:58.376Z"
   },
   "LimtochessUI.json": {
    "group": "ui",
    "size": 144243,
-   "status": "pending",
-   "attempts": 0,
+   "status": "in_progress",
+   "attempts": 1,
    "history": [
     {
      "ts": "2026-11-28T06:12:17.097Z",
@@ -58690,10 +58750,15 @@
     {
      "ts": "2026-12-06T06:43:02.013Z",
      "action": "reset"
+    },
+    {
+     "ts": "2026-12-06T06:47:58.376Z",
+     "action": "claim"
     }
    ],
    "finished": "2026-11-28T06:12:17.097Z",
-   "note": "Update 28/11: dich 967 chuoi trong 1024 record; 0 ERROR; numeric diffs=0; WARN chi la ten hien thi trong []"
+   "note": "Update 28/11: dich 967 chuoi trong 1024 record; 0 ERROR; numeric diffs=0; WARN chi la ten hien thi trong []",
+   "started": "2026-12-06T06:47:58.376Z"
   },
   "PanicInfo-schema.json": {
    "group": "gameplay",
@@ -58713,8 +58778,8 @@
   "Passives_Enemy-schema.json": {
    "group": "gameplay",
    "size": 14646,
-   "status": "pending",
-   "attempts": 0,
+   "status": "in_progress",
+   "attempts": 1,
    "history": [
     {
      "ts": "2026-11-27T22:11:27.784Z",
@@ -58724,10 +58789,15 @@
     {
      "ts": "2026-12-06T06:43:02.013Z",
      "action": "reset"
+    },
+    {
+     "ts": "2026-12-06T06:47:58.376Z",
+     "action": "claim"
     }
    ],
    "finished": "2026-11-27T22:11:27.784Z",
-   "note": "Update 28/11: dich moi 8 schema; 138 chuoi; 0 ERROR; 0 newline WARN; WARN con lai chi la ten hien thi [Hac Van]/[Ngon Lua Diem Thu Tu]"
+   "note": "Update 28/11: dich moi 8 schema; 138 chuoi; 0 ERROR; 0 newline WARN; WARN con lai chi la ten hien thi [Hac Van]/[Ngon Lua Diem Thu Tu]",
+   "started": "2026-12-06T06:47:58.376Z"
   },
   "PersonalityVoiceDlg/Voice_Gregor_Contem_11217.json": {
    "group": "voice",
@@ -58762,8 +58832,8 @@
   "SchemaCraftChoice.json": {
    "group": "other",
    "size": 17508,
-   "status": "pending",
-   "attempts": 0,
+   "status": "in_progress",
+   "attempts": 1,
    "history": [
     {
      "ts": "2026-11-28T00:41:52.624Z",
@@ -58773,16 +58843,21 @@
     {
      "ts": "2026-12-06T06:43:02.013Z",
      "action": "reset"
+    },
+    {
+     "ts": "2026-12-06T06:47:58.376Z",
+     "action": "claim"
     }
    ],
    "finished": "2026-11-28T00:41:52.624Z",
-   "note": "Update 28/11: dich moi 59 chuoi; verify OK; nhom Tutorial/SchemaCraft tong 176 chuoi"
+   "note": "Update 28/11: dich moi 59 chuoi; verify OK; nhom Tutorial/SchemaCraft tong 176 chuoi",
+   "started": "2026-12-06T06:47:58.376Z"
   },
   "Skills_Enemy-schema.json": {
    "group": "gameplay",
    "size": 22560,
-   "status": "pending",
-   "attempts": 0,
+   "status": "in_progress",
+   "attempts": 1,
    "history": [
     {
      "ts": "2026-11-27T22:11:27.784Z",
@@ -58792,10 +58867,15 @@
     {
      "ts": "2026-12-06T06:43:02.013Z",
      "action": "reset"
+    },
+    {
+     "ts": "2026-12-06T06:47:58.376Z",
+     "action": "claim"
     }
    ],
    "finished": "2026-11-27T22:11:27.784Z",
-   "note": "Update 28/11: dich moi 8 schema; 138 chuoi; 0 ERROR; 0 newline WARN; WARN con lai chi la ten hien thi [Hac Van]/[Ngon Lua Diem Thu Tu]"
+   "note": "Update 28/11: dich moi 8 schema; 138 chuoi; 0 ERROR; 0 newline WARN; WARN con lai chi la ten hien thi [Hac Van]/[Ngon Lua Diem Thu Tu]",
+   "started": "2026-12-06T06:47:58.376Z"
   },
   "StoryData/P10117.json": {
    "group": "story",
@@ -58830,10 +58910,16 @@
   "UiSkin.json": {
    "group": "ui",
    "size": 157,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-06T06:47:58.376Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-06T06:47:58.376Z"
   }
  },
- "updated": "2026-12-06T06:43:02.014Z"
+ "updated": "2026-12-06T07:19:45.444Z"
 }
