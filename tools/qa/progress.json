@@ -9551,6 +9551,14 @@
     "Personality_Get_Condition.json"
    ],
    "note": "Batch239 Personality_Get_Condition: QA 370 record; 144 chuoi sua; verify OK qua E; da dung ngoac 【Biến điệu】 cho Alteration"
+  },
+  {
+   "ts": "2026-12-06T08:45:14.442Z",
+   "action": "done",
+   "files": [
+    "ScenarioModelCodes-AutoCreated.json"
+   ],
+   "note": "Batch239 ScenarioModelCodes: QA 758 record; 265 chuoi sua; verify OK qua E; giu nguyen model identifiers"
   }
  ],
  "files": {
@@ -31843,15 +31851,22 @@
   "ScenarioModelCodes-AutoCreated.json": {
    "group": "other",
    "size": 79800,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-06T07:44:57.839Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-06T08:45:14.441Z",
+     "action": "done",
+     "note": "Batch239 ScenarioModelCodes: QA 758 record; 265 chuoi sua; verify OK qua E; giu nguyen model identifiers"
     }
    ],
-   "started": "2026-12-06T07:44:57.839Z"
+   "started": "2026-12-06T07:44:57.839Z",
+   "finished": "2026-12-06T08:45:14.441Z",
+   "note": "Batch239 ScenarioModelCodes: QA 758 record; 265 chuoi sua; verify OK qua E; giu nguyen model identifiers"
   },
   "SeasonTitle-a1c7.json": {
    "group": "ui",
@@ -59165,5 +59180,5 @@
    "note": "Update nhom UI nho: dich 18 record moi; 22 chuoi sua gom 3 khoi phuc newline; verify OK qua E"
   }
  },
- "updated": "2026-12-06T08:42:10.709Z"
+ "updated": "2026-12-06T08:45:14.442Z"
 }
