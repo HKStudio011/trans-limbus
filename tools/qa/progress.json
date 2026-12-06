@@ -9500,6 +9500,29 @@
     "ProjectGS.json"
    ],
    "note": "Batch238 ProjectGS: QA 137 record; 45 chuoi sua; 0 ERROR; da xu ly 2 newline; WARN con lai 23 nhan hien thi"
+  },
+  {
+   "ts": "2026-12-06T07:44:57.840Z",
+   "action": "claim",
+   "files": [
+    "EGO_Get_Condition.json",
+    "kr_settings-ui-donttranslate.json",
+    "Personality_Get_Condition.json",
+    "reward-popup-text-ProjectGS.json",
+    "ScenarioModelCodes-AutoCreated.json",
+    "settings-ui-donttranslate.json",
+    "Story-a1c8p3.json",
+    "UnlockCode-1.json"
+   ],
+   "note": ""
+  },
+  {
+   "ts": "2026-12-06T07:46:50.722Z",
+   "action": "done",
+   "files": [
+    "LimtochessUI.json"
+   ],
+   "note": "Update Limtochess: xu ly 109 record moi; 111 chuoi thay doi gom 6 QA cu; 0 ERROR; khong con WARN newline; WARN nhan hien thi duoc giu"
   }
  ],
  "files": {
@@ -18346,9 +18369,15 @@
   "EGO_Get_Condition.json": {
    "group": "other",
    "size": 4645,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-06T07:44:57.839Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-06T07:44:57.839Z"
   },
   "EGOgift.json": {
    "group": "gameplay",
@@ -27899,9 +27928,15 @@
   "Personality_Get_Condition.json": {
    "group": "other",
    "size": 55418,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-06T07:44:57.839Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-06T07:44:57.839Z"
   },
   "PilgrimageUIText.json": {
    "group": "ui",
@@ -31766,9 +31801,15 @@
   "ScenarioModelCodes-AutoCreated.json": {
    "group": "other",
    "size": 79800,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-06T07:44:57.839Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-06T07:44:57.839Z"
   },
   "SeasonTitle-a1c7.json": {
    "group": "ui",
@@ -35541,9 +35582,15 @@
   "Story-a1c8p3.json": {
    "group": "other",
    "size": 181,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-06T07:44:57.839Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-06T07:44:57.839Z"
   },
   "StoryData/1D101A.json": {
    "group": "story",
@@ -56908,9 +56955,15 @@
   "UnlockCode-1.json": {
    "group": "other",
    "size": 8806,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-06T07:44:57.839Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-06T07:44:57.839Z"
   },
   "UpgradeCharacterUI.json": {
    "group": "ui",
@@ -57775,23 +57828,41 @@
   "kr_settings-ui-donttranslate.json": {
    "group": "other",
    "size": 7613,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-06T07:44:57.839Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-06T07:44:57.839Z"
   },
   "reward-popup-text-ProjectGS.json": {
    "group": "other",
    "size": 3107,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-06T07:44:57.839Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-06T07:44:57.839Z"
   },
   "settings-ui-donttranslate.json": {
    "group": "other",
    "size": 7754,
-   "status": "pending",
-   "attempts": 0,
-   "history": []
+   "status": "in_progress",
+   "attempts": 1,
+   "history": [
+    {
+     "ts": "2026-12-06T07:44:57.839Z",
+     "action": "claim"
+    }
+   ],
+   "started": "2026-12-06T07:44:57.839Z"
   },
   "AbEvents_Mirror8.json": {
    "group": "story",
@@ -58808,7 +58879,7 @@
   "LimtochessUI.json": {
    "group": "ui",
    "size": 144243,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
@@ -58823,10 +58894,15 @@
     {
      "ts": "2026-12-06T06:47:58.376Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-06T07:46:50.721Z",
+     "action": "done",
+     "note": "Update Limtochess: xu ly 109 record moi; 111 chuoi thay doi gom 6 QA cu; 0 ERROR; khong con WARN newline; WARN nhan hien thi duoc giu"
     }
    ],
-   "finished": "2026-11-28T06:12:17.097Z",
-   "note": "Update 28/11: dich 967 chuoi trong 1024 record; 0 ERROR; numeric diffs=0; WARN chi la ten hien thi trong []",
+   "finished": "2026-12-06T07:46:50.721Z",
+   "note": "Update Limtochess: xu ly 109 record moi; 111 chuoi thay doi gom 6 QA cu; 0 ERROR; khong con WARN newline; WARN nhan hien thi duoc giu",
    "started": "2026-12-06T06:47:58.376Z"
   },
   "PanicInfo-schema.json": {
@@ -59012,5 +59088,5 @@
    "note": "Update nhom UI nho: dich 18 record moi; 22 chuoi sua gom 3 khoi phuc newline; verify OK qua E"
   }
  },
- "updated": "2026-12-06T07:44:01.767Z"
+ "updated": "2026-12-06T07:46:50.722Z"
 }
