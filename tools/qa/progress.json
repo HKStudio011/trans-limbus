@@ -9543,6 +9543,14 @@
     "UnlockCode-1.json"
    ],
    "note": "Batch239 nhom Conditions small: QA 4 file; 41 chuoi sua; verify OK qua E"
+  },
+  {
+   "ts": "2026-12-06T08:42:10.709Z",
+   "action": "done",
+   "files": [
+    "Personality_Get_Condition.json"
+   ],
+   "note": "Batch239 Personality_Get_Condition: QA 370 record; 144 chuoi sua; verify OK qua E; da dung ngoac 【Biến điệu】 cho Alteration"
   }
  ],
  "files": {
@@ -27955,15 +27963,22 @@
   "Personality_Get_Condition.json": {
    "group": "other",
    "size": 55418,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 1,
    "history": [
     {
      "ts": "2026-12-06T07:44:57.839Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-06T08:42:10.708Z",
+     "action": "done",
+     "note": "Batch239 Personality_Get_Condition: QA 370 record; 144 chuoi sua; verify OK qua E; da dung ngoac 【Biến điệu】 cho Alteration"
     }
    ],
-   "started": "2026-12-06T07:44:57.839Z"
+   "started": "2026-12-06T07:44:57.839Z",
+   "finished": "2026-12-06T08:42:10.708Z",
+   "note": "Batch239 Personality_Get_Condition: QA 370 record; 144 chuoi sua; verify OK qua E; da dung ngoac 【Biến điệu】 cho Alteration"
   },
   "PilgrimageUIText.json": {
    "group": "ui",
@@ -59150,5 +59165,5 @@
    "note": "Update nhom UI nho: dich 18 record moi; 22 chuoi sua gom 3 khoi phuc newline; verify OK qua E"
   }
  },
- "updated": "2026-12-06T08:23:32.784Z"
+ "updated": "2026-12-06T08:42:10.709Z"
 }
