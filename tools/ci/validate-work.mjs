@@ -71,10 +71,34 @@ export function validateWork({
     if (!progressPath)
       throw new Error("progressPath is required when requireComplete is true");
     const progress = readJson(progressPath);
-    if (progress.pending)
-      errors.push(`pending=${progress.pending} — release is blocked`);
-    if (progress.in_progress)
-      errors.push(`in_progress=${progress.in_progress} — release is blocked`);
+    if (
+      !progress.files ||
+      typeof progress.files !== "object" ||
+      Array.isArray(progress.files)
+    ) {
+      errors.push("progress.files must be an object keyed by file path");
+    } else {
+      const entries = Object.values(progress.files);
+      if (
+        entries.some(
+          (entry) =>
+            !entry ||
+            typeof entry !== "object" ||
+            typeof entry.status !== "string",
+        )
+      ) {
+        errors.push("progress.files contains an entry without a valid status");
+      }
+      const pending = entries.filter(
+        (entry) => entry && entry.status === "pending",
+      ).length;
+      const inProgress = entries.filter(
+        (entry) => entry && entry.status === "in_progress",
+      ).length;
+      if (pending) errors.push(`pending=${pending} — release is blocked`);
+      if (inProgress)
+        errors.push(`in_progress=${inProgress} — release is blocked`);
+    }
   }
 
   if (errors.length) throw new Error(errors.join("\n"));

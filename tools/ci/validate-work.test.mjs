@@ -27,9 +27,24 @@ function writeJson(dir, name, text, { bom = false, nested = false } = {}) {
   return file;
 }
 
-function writeProgress(dir, value) {
+function writeProgress(dir, { pending = 0, in_progress = 0, done = 0 }) {
+  const files = {};
+  for (let i = 0; i < pending; i++)
+    files[`pending-${i}.json`] = { status: "pending" };
+  for (let i = 0; i < in_progress; i++)
+    files[`progress-${i}.json`] = { status: "in_progress" };
+  for (let i = 0; i < done; i++) files[`done-${i}.json`] = { status: "done" };
   const file = path.join(dir, "progress.json");
-  fs.writeFileSync(file, JSON.stringify(value), "utf8");
+  fs.writeFileSync(
+    file,
+    JSON.stringify({
+      version: 1,
+      events: [],
+      files,
+      updated: "2026-12-09T00:00:00.000Z",
+    }),
+    "utf8",
+  );
   return file;
 }
 
@@ -73,6 +88,27 @@ test("rejects dataList that is not an array and includes the file name", (t) => 
   const workDir = makeTempDir(t);
   writeJson(workDir, "not-array.json", '{"dataList":{}}');
   assert.throws(() => validateWork({ workDir }), /not-array\.json/);
+});
+
+test("fails closed for malformed progress schema", (t) => {
+  const workDir = makeTempDir(t);
+  const progressDir = makeTempDir(t);
+  writeJson(workDir, "valid.json", '{"dataList":[]}');
+  fs.writeFileSync(
+    path.join(progressDir, "progress.json"),
+    JSON.stringify({ files: null }),
+    "utf8",
+  );
+
+  assert.throws(
+    () =>
+      validateWork({
+        workDir,
+        progressPath: path.join(progressDir, "progress.json"),
+        requireComplete: true,
+      }),
+    /progress\.files/,
+  );
 });
 
 test("completion gate is opt-in and blocks pending or in_progress only when requested", (t) => {
