@@ -3282,6 +3282,370 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1011701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Lột Da",
+          "desc": "[WhenUse] Tiêu hao 3 Số lượng [ChargeNoirAlly] để nhận Sức mạnh Cuối cùng +1\n[DefeatDuel] Nhận Khiên bằng 5% HP tối đa của bản thân và nhận +4 Số lượng [ChargeNoirAlly] (1 lần mỗi lượt)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận +6 Số lượng [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Vibration]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Lột Da",
+          "desc": "[WhenUse] Tiêu hao 3 Số lượng [ChargeNoirAlly] để nhận Sức mạnh Cuối cùng +1\n<style=\"highlight\">[WhenUse] Nếu Cường độ [ChargeNoirAlly] từ 3 trở lên, Sức mạnh Đồng xu +1 và sát thương +10%</style>\n[DefeatDuel] Nhận Khiên bằng 5% HP tối đa của bản thân và nhận +4 Số lượng [ChargeNoirAlly] (1 lần mỗi lượt)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận +6 Số lượng [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây <style=\"highlight\">2</style> [Vibration]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Lột Da",
+          "desc": "<style=\"highlight\">[WhenUse] Với mỗi 4 tổng (Cường độ [Vibration] + [MoodooJoesu]) trên mục tiêu, Sức mạnh Cuối cùng +1 (Tối đa 3)</style>\n[WhenUse] Tiêu hao 3 Số lượng [ChargeNoirAlly] để nhận Sức mạnh Cuối cùng +1\n[WhenUse] Nếu Cường độ [ChargeNoirAlly] từ 3 trở lên, Sức mạnh Đồng xu +1 và sát thương +<style=\"highlight\">20</style>%\n[DefeatDuel] Nhận Khiên bằng 5% HP tối đa của bản thân và nhận +4 Số lượng [ChargeNoirAlly] (1 lần mỗi lượt)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận +6 Số lượng [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây <style=\"highlight\">3</style> [Vibration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1011702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Chẻ Đôi",
+          "desc": "[WhenUse] Tiêu hao 3 Số lượng [ChargeNoirAlly] để nhận Sức mạnh Cuối cùng +1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận +8 Số lượng [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nếu có từ 3 [BulletJoesu] trở lên, gây 1 [HitTakeDamageUp] (1 lần mỗi lượt)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Tiêu hao 3 [BulletJoesu]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion]; sau đó, Số lượng [Vibration] của mục tiêu giảm 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Chẻ Đôi",
+          "desc": "[WhenUse] Tiêu hao 3 Số lượng [ChargeNoirAlly] để nhận Sức mạnh Cuối cùng +1\n<style=\"highlight\">[WhenUse] Nếu Cường độ [ChargeNoirAlly] từ 3 trở lên, Sức mạnh Đồng xu +1 và sát thương +10%</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận +8 Số lượng [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nếu có từ 3 [BulletJoesu] trở lên, gây 1 [HitTakeDamageUp] (1 lần mỗi lượt)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Tiêu hao 3 [BulletJoesu]"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Số lượng [Vibration] tăng thêm 1</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion]; sau đó, Số lượng [Vibration] của mục tiêu giảm 1<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Chẻ Đôi",
+          "desc": "<style=\"highlight\">[WhenUse] Nếu tổng (Cường độ [Vibration] + [MoodooJoesu]) trên mục tiêu từ 6 trở lên, Sức mạnh Đồng xu +1</style>\n[WhenUse] Tiêu hao 3 Số lượng [ChargeNoirAlly] để nhận Sức mạnh Cuối cùng +1\n[WhenUse] Nếu Cường độ [ChargeNoirAlly] từ 3 trở lên, Sức mạnh Đồng xu +1 và sát thương +<style=\"highlight\">20</style>%",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận +8 Số lượng [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nếu có từ 3 [BulletJoesu] trở lên, gây 1 [HitTakeDamageUp] (1 lần mỗi lượt)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Tiêu hao 3 [BulletJoesu]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [Vibration] tăng thêm <style=\"highlight\">2</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion]; sau đó, Số lượng [Vibration] của mục tiêu giảm 1<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1011703,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Nhồi Da Trong Mỡ Não: Phái Nguyên Tội",
+          "desc": "[BeforeUse] Nếu có 6 [BulletJoesu], kích hoạt dưới dạng [WideAreaRampage] và nhận +2 Trọng lượng Tấn công (1 lần mỗi lượt)\n\n[WhenUse] Nếu tổng (Cường độ [Vibration] + [MoodooJoesu]) trên mục tiêu chính từ 6 trở lên, Sức mạnh Đồng xu +1\n[WhenUse] Tiêu hao 5 Số lượng [ChargeNoirAlly] để nhận Sức mạnh Cuối cùng +2\n[WhenUse] Nếu Cường độ [ChargeNoirAlly] từ 3 trở lên, Sức mạnh Đồng xu +1 và sát thương +10%\n[WhenUse] Với mỗi Trọng lượng Tấn công vượt quá số mục tiêu thực tế, sát thương +20% (trong Trận chiến Tập trung, tính theo bộ phận)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận +4 Số lượng [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 4 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Tiêu hao 6 [BulletJoesu]"
+                },
+                {
+                  "desc": "Đồng xu này đánh trúng tất cả mục tiêu của đòn tấn công"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [Vibration] tăng thêm 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion]; sau đó, Số lượng [Vibration] của mục tiêu giảm 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Nhồi Da Trong Mỡ Não: Phái Nguyên Tội",
+          "desc": "[BeforeUse] Nếu có 6 [BulletJoesu], kích hoạt dưới dạng [WideAreaRampage] và nhận +2 Trọng lượng Tấn công (1 lần mỗi lượt)\n\n<style=\"highlight\">[WhenUse] Với mỗi 6 tổng (Cường độ [Vibration] + [MoodooJoesu]) trên mục tiêu chính, Sức mạnh Đồng xu +1 (Tối đa 2)</style>\n[WhenUse] Tiêu hao 5 Số lượng [ChargeNoirAlly] để nhận Sức mạnh Cuối cùng +2\n[WhenUse] Nếu Cường độ [ChargeNoirAlly] từ 3 trở lên, Sức mạnh Đồng xu +1 và sát thương +<style=\"highlight\">20</style>%\n[WhenUse] Với mỗi Trọng lượng Tấn công vượt quá số mục tiêu thực tế, sát thương +<style=\"highlight\">30</style>% (trong Trận chiến Tập trung, tính theo bộ phận)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận +4 Số lượng [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 4 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Tiêu hao 6 [BulletJoesu]"
+                },
+                {
+                  "desc": "Đồng xu này đánh trúng tất cả mục tiêu của đòn tấn công"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [Vibration] tăng thêm <style=\"highlight\">2</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion]; sau đó, Số lượng [Vibration] của mục tiêu giảm 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1011704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<size=120%>G</size>IÁM SÁT <size=120%>K</size>IỂM SOÁT <size=120%>V</size>Ì <size=120%>K</size>IỂM SOÁT",
+          "desc": "[CanDuelGuard]\n\n[StartBattle] Nhận +4 Số lượng [ChargeNoirAlly] (1 lần mỗi lượt)\n\n[WhenUse] Với mỗi 2 [MoodooJoesu] trên mục tiêu, Sức mạnh Đồng xu +1 (Tối đa 3)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "name": "<size=120%>G</size>IÁM SÁT <size=120%>K</size>IỂM SOÁT <size=120%>V</size>Ì <size=120%>K</size>IỂM SOÁT",
+          "desc": "[CanDuelGuard]\n\n[StartBattle] Nhận +4 Số lượng [ChargeNoirAlly] (1 lần mỗi lượt)\n\n[WhenUse] Với mỗi 2 [MoodooJoesu] trên mục tiêu, Sức mạnh Đồng xu +1 (Tối đa 3)\n\n<style=\"highlight\">[StartDuel] Nhận 1 [RuleSanction] (1 lần mỗi lượt)</style>\n<style=\"highlight\">[WinDuel] Gây 1 [RuleViolation] (1 lần mỗi lượt)</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "<size=120%>G</size>IÁM SÁT <size=120%>K</size>IỂM SOÁT <size=120%>V</size>Ì <size=120%>K</size>IỂM SOÁT",
+          "desc": "[CanDuelGuard]\n\n[StartBattle] Nhận +4 Số lượng [ChargeNoirAlly] (1 lần mỗi lượt)\n\n<style=\"highlight\">[WhenUse] Nếu Cường độ [ChargeNoirAlly] từ 3 trở lên, Sức mạnh Cuối cùng +1</style>\n[WhenUse] Với mỗi 2 [MoodooJoesu] trên mục tiêu, Sức mạnh Đồng xu +1 (Tối đa 3)\n\n[StartDuel] Nhận 1 [RuleSanction] (1 lần mỗi lượt)\n[WinDuel] Gây 1 [RuleViolation] (1 lần mỗi lượt)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1011705,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Trừng Phạt, Đánh Bóng, Kết Liễu",
+          "desc": "[CantDuel]\n[WhenUse] Với mỗi 4 tổng (Cường độ [Vibration] + [MoodooJoesu]) trên mục tiêu, Sức mạnh Cuối cùng +1 (Tối đa 2)\n[WhenUse] Tiêu hao 3 Số lượng [ChargeNoirAlly] để nhận Sức mạnh Cuối cùng +2 và sát thương +20%\n[WhenUse] Nếu Cường độ [ChargeNoirAlly] từ 3 trở lên, Sức mạnh Cuối cùng +1 và sát thương +30%\n\n[EndSkill] Mất 3 [RuleSanction]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "Sát thương +100%"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nhận +4 Số lượng [ChargeNoirAlly]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion]; sau đó, Số lượng [Vibration] của mục tiêu giảm 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây sát thương Đập bằng ([MoodooJoesu] x 4)% sát thương cuối cùng của đồng xu này (Tối đa 16%; làm tròn xuống)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Trừng Phạt, Đánh Bóng, Kết Liễu",
+          "desc": "[CantDuel]\n[WhenUse] Với mỗi 4 tổng (Cường độ [Vibration] + [MoodooJoesu]) trên mục tiêu, Sức mạnh Cuối cùng +1 (Tối đa <style=\"highlight\">3</style>)\n[WhenUse] Tiêu hao 3 Số lượng [ChargeNoirAlly] để nhận Sức mạnh Cuối cùng +2 và sát thương +<style=\"highlight\">40</style>%\n[WhenUse] Nếu Cường độ [ChargeNoirAlly] từ 3 trở lên, Sức mạnh Cuối cùng +<style=\"highlight\">2</style> và sát thương +<style=\"highlight\">60</style>%\n\n[EndSkill] Mất 3 [RuleSanction]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "Sát thương +<style=\"highlight\">120</style>%"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nhận +4 Số lượng [ChargeNoirAlly]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây <style=\"highlight\">4</style> [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion]; sau đó, Số lượng [Vibration] của mục tiêu giảm 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây sát thương Đập bằng ([MoodooJoesu] x <style=\"highlight\">5</style>)% sát thương cuối cùng của đồng xu này (Tối đa <style=\"highlight\">20%</style>; làm tròn xuống)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

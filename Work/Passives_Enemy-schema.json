@@ -1,0 +1,99 @@
+{
+  "dataList": [
+    {
+      "id": 600201,
+      "name": "Dựng Sơ đồ",
+      "desc": "Áp dụng hiệu ứng [PanicChangeLock]\n\nTinh thần không giảm xuống dưới -15\nKhi ở -15 Tinh thần, nhận sát thương U sầu từ [Sinking] thay vì mất Tinh thần\n\nTrong trận chiến này, áp dụng các hiệu ứng sau cho Mine, Tổ trưởng Tổ thứ Ba của Hội Hắc Vân:\n- <color=#ff6000><mark=#ff000040><b><u>Khi Đối kháng với Kĩ năng E.G.O Trảm kích, Sức mạnh Đối kháng -5</u></b></mark></color>\n- <color=#ff6000><mark=#ff000040><b><u>Nhận +(150 / Số Đồng xu)% sát thương từ Kĩ năng E.G.O Trảm kích</u></b></mark></color>",
+      "flavor": "\"Một chuỗi biểu tượng, được kiến tạo theo từng nhóm sơ đồ. Có rất nhiều điều cậu có thể trải nghiệm qua khóa huấn luyện này, nên... bon courage, Quản lý. Riêng cậu thì... tôi phải nói rằng nó đặc biệt hợp với cậu.\"\n\n\"Nếu Tháp Sisyphe vẫn còn nguyên vẹn, tôi tự hỏi phiên bản hệ thống của cậu sẽ mang hình hài ra sao?\""
+    },
+    {
+      "id": 600202,
+      "name": "Bạt Đao Thuật [Hắc Vân]",
+      "desc": "Khi bắt đầu lượt 3: Đơn vị này trang bị \"Tư thế Rút kiếm\" vào các ô Kĩ năng và liên tục sử dụng nó trong lượt này\n- Khi bắt đầu lượt nói trên: Nhận (25 + (tỷ lệ HP đã mất của bản thân) / 2)[SharpSensibility] (làm tròn xuống)\n- Trong lượt nói trên, <color=#ff6000><mark=#ff000040><b><u>khi bị Kĩ năng E.G.O của Tù nhân có Trọng lượng Tấn công cơ bản là 1 đánh trúng 1 lần, hủy \"Tư thế Rút kiếm\"</u></b></mark></color> và kích hoạt các hiệu ứng sau (mỗi Kĩ năng chỉ được tính 1 lần đánh trúng):\n  · Đổi [SharpSensibility] thành 0\n  · Nhận +1 cho mọi Tài nguyên E.G.O\n  · Nhận 5 [Vulnerable] trong lượt tiếp theo; Sức mạnh Đối kháng của \"Vân Trảm\" và \"Chém Không Gian\" -5\n- Lặp lại các hiệu ứng trên sau mỗi 2 lượt. <color=#ff6000><mark=#ff000040><b><u>Mỗi khi đơn vị này bước vào mô thức này, số lần đánh trúng cần thiết để hủy \"Tư thế Rút kiếm\" +1 (tối đa +3)</u></b></mark></color>\n\nKhi bắt đầu lượt: Nếu đơn vị này đã trang bị \"Tư thế Rút kiếm\" khi kết thúc lượt trước, sử dụng \"Vân Trảm\"\n\nKhi HP của đơn vị này lần đầu giảm xuống 50% hoặc thấp hơn trong trận chiến này, lập tức kết thúc lượt; sau đó, nếu có ít hơn 5 đồng minh \"Hội Hắc Vân\" ngoài đơn vị này và Jun, triệu hồi tối đa 5 đồng minh gồm Thành viên Hội Hắc Vân Thạo Việc và Thành viên Hội Hắc Vân Uể Oải.\n(các đơn vị trên được triệu hồi với 30 Tinh thần)\n\nSau khi bước vào mô thức khác, nhận các hiệu ứng sau:\n- Gây +(tỷ lệ HP đã mất của bản thân)% sát thương (tối đa 100%)\n- Thay \"Vân Trảm\" bằng \"Chém Không Gian\"",
+      "summary": "Mỗi 2 lượt, sử dụng \"Tư thế Rút kiếm\", sau đó dùng \"Vân Trảm\"\nKĩ năng \"Tư thế Rút kiếm\" bị hủy khi bị Kĩ năng E.G.O đánh trúng\nKhi HP từ 50% trở xuống, triệu hồi đồng minh và gây thêm sát thương",
+      "flavor": "Kĩ thuật rút kiếm đặc trưng của Hội Hắc Vân bắt nguồn từ chính Tổ trưởng đời đầu. Dù có chăm chú dõi theo dải mây đen đến đâu, cũng không thể đoán được ánh kiếm nhanh như lôi điện sẽ giáng xuống nơi nào, vào lúc nào."
+    },
+    {
+      "id": 600203,
+      "name": "Tổ trưởng Tổ thứ Ba, Chi nhánh Hội Hắc Vân",
+      "desc": "Các đơn vị đồng minh thuộc \"Hội Hắc Vân\", kể cả đơn vị này, nhận 1 [BlackCloudBladeEnemy] trong suốt trận chiến này\n- Khi HP của đơn vị chịu hiệu ứng lần đầu giảm xuống 50% hoặc thấp hơn trong trận chiến này, nhận thêm 1 [EngageToBattleEnemy]\n\n<color=#ff6000><mark=#ff000040><b><u>Mỗi khi một đơn vị đồng minh thuộc \"Hội Hắc Vân\" bị đánh bại, Tốc độ Tối thiểu & Tối đa của Mine, Tổ trưởng Tổ thứ Ba của Hội Hắc Vân +1 (tối đa +5 mỗi loại)</u></b></mark></color>",
+      "flavor": "Ảnh hưởng của Hội Hắc Vân trải dài từ phía Nam Thành phố tận phía Đông. Hội có vô số chi nhánh, nhưng chỉ từ Tổ thứ Nhất đến Tổ thứ Tư mới tự hình thành được nét riêng cho mình. Nhìn vào bản sắc của mỗi Tổ, ta có thể nhận ra dấu ấn từ Tổ trưởng của họ.\n\nTổ trưởng Tổ thứ Nhất cai quản Hội. Tổ trưởng Tổ thứ Hai đã trở thành lưỡi kiếm sắc bén nhất của Hội. Tổ trưởng Tổ thứ Ba ưa thích những trận đọ kiếm và cả sự tàn sát đi kèm, cứ thế lăn lộn đến bất cứ nơi nào có đủ cả hai. Còn Tổ trưởng Tổ thứ Tư... một ngày nọ, người này đơn giản là biến mất. Đã đi đâu, không ai biết được."
+    },
+    {
+      "id": 601305,
+      "name": "Dựng Sơ đồ",
+      "desc": "Trong trận chiến này, áp dụng các hiệu ứng sau cho Phó Tổ trưởng Hội Hắc Vân Jun:\n- HP tối đa +75%, xóa một Ngưỡng Choáng (30%)\n- <color=#ff6000><mark=#ff000040><b><u>Nhận +50% sát thương từ Kĩ năng Trảm kích (với Kĩ năng E.G.O, thay vào đó nhận +100% sát thương)</u></b></mark></color>",
+      "flavor": "\"Một chuỗi biểu tượng, được kiến tạo theo từng nhóm sơ đồ. Có rất nhiều điều cậu có thể trải nghiệm qua khóa huấn luyện này, nên... bon courage, Quản lý. Riêng cậu thì... tôi phải nói rằng nó đặc biệt hợp với cậu.\"\n\n\"Nếu Tháp Sisyphe vẫn còn nguyên vẹn, tôi tự hỏi phiên bản hệ thống của cậu sẽ mang hình hài ra sao?\""
+    },
+    {
+      "id": 600405,
+      "name": "Dựng Sơ đồ",
+      "desc": "Trong trận chiến này, áp dụng các hiệu ứng sau cho Phó Tổ trưởng Hội Hắc Vân Jun:\n- HP tối đa +75%, xóa một Ngưỡng Choáng (30%)\n- <color=#ff6000><mark=#ff000040><b><u>Nhận +50% sát thương từ Kĩ năng Trảm kích (với Kĩ năng E.G.O, thay vào đó nhận +100% sát thương)</u></b></mark></color>\n- Khi HP của đơn vị này lần đầu giảm xuống 50% hoặc thấp hơn, lượt kết thúc ngay lập tức;\nNếu đơn vị này có ít hơn 5 đồng minh \"Hội Hắc Vân\" trên sân (không tính đơn vị này), triệu hồi tối đa 5 đồng minh (gồm Thành viên Hội Hắc Vân <noparse>Quyết Tâm</noparse> và Thành viên Hội Hắc Vân Căng Thẳng; các đơn vị mới triệu hồi bước vào sân với 30 Tinh thần)",
+      "flavor": "\"Một chuỗi biểu tượng, được kiến tạo theo từng nhóm sơ đồ. Có rất nhiều điều cậu có thể trải nghiệm qua khóa huấn luyện này, nên... bon courage, Quản lý. Riêng cậu thì... tôi phải nói rằng nó đặc biệt hợp với cậu.\"\n\n\"Nếu Tháp Sisyphe vẫn còn nguyên vẹn, tôi tự hỏi phiên bản hệ thống của cậu sẽ mang hình hài ra sao?\""
+    },
+    {
+      "id": 600508,
+      "name": "Dựng Sơ đồ",
+      "desc": "Trong trận chiến này, áp dụng các hiệu ứng sau cho Ricardo:\n- HP tối đa +25%, xóa một Ngưỡng Choáng (25%)\n- <color=#ff6000><mark=#ff000040><b><u>Nhận +50% sát thương từ Kĩ năng Đập (với Kĩ năng E.G.O, thay vào đó nhận +100% sát thương)</u></b></mark></color>\n- Tinh thần không giảm xuống dưới -15\n- Khi ở -15 Tinh thần, nhận sát thương U sầu từ [Sinking] thay vì mất Tinh thần\n- Mỗi khi đồng minh thuộc \"Ngón Giữa\" của đơn vị này bị giết, Tốc độ Tối thiểu & Tối đa +1 (tối đa 3 mỗi loại)\n- Khi sử dụng Kĩ năng \"Tập hợp\", triệu hồi thêm 2 đồng minh",
+      "flavor": "\"Một chuỗi biểu tượng, được kiến tạo theo từng nhóm sơ đồ. Có rất nhiều điều cậu có thể trải nghiệm qua khóa huấn luyện này, nên... bon courage, Quản lý. Riêng cậu thì... tôi phải nói rằng nó đặc biệt hợp với cậu.\"\n\n\"Nếu Tháp Sisyphe vẫn còn nguyên vẹn, tôi tự hỏi phiên bản hệ thống của cậu sẽ mang hình hài ra sao?\""
+    },
+    {
+      "id": 600605,
+      "name": "Dựng Sơ đồ",
+      "desc": "Trong trận chiến này, áp dụng hiệu ứng sau cho Em út Werner:\n- <color=#ff6000><mark=#ff000040><b><u>Nhận +25% sát thương từ Kĩ năng Đập (với Kĩ năng E.G.O, thay vào đó nhận +100% sát thương)</u></b></mark></color>",
+      "flavor": "\"Một chuỗi biểu tượng, được kiến tạo theo từng nhóm sơ đồ. Có rất nhiều điều cậu có thể trải nghiệm qua khóa huấn luyện này, nên... bon courage, Quản lý. Riêng cậu thì... tôi phải nói rằng nó đặc biệt hợp với cậu.\"\n\n\"Nếu Tháp Sisyphe vẫn còn nguyên vẹn, tôi tự hỏi phiên bản hệ thống của cậu sẽ mang hình hài ra sao?\""
+    },
+    {
+      "id": 601101,
+      "name": "Lóe Sáng",
+      "desc": "Vào những lượt nhất định, bộ phận \"Cột Điện\" nhận 10 [ElectricPolePower]\nNếu [ElectricPolePower] giảm về 0 do hiệu ứng của nó, bộ phận \"Cột Điện\" sẽ bị phá hủy\nNếu [ElectricPolePower] vẫn còn đến khi kết thúc lượt, đơn vị này sử dụng một Kĩ năng mạnh vào lượt tiếp theo"
+    },
+    {
+      "id": 601102,
+      "name": "Cột Thu Lôi",
+      "desc": "Khi có từ 5 [DogThunder] trở lên, bắt đầu từ lượt tiếp theo, mọi bộ phận sẽ gây 3 [ElectricShock] lên kẻ tấn công khi bị đánh trúng (kéo dài đến khi [DogThunder] về 0)\nKhi bị đòn tấn công Lười biếng đánh trúng, lượng [ElectricShock] gây ra giảm một nửa (làm tròn lên)"
+    },
+    {
+      "id": 601103,
+      "name": "Sét",
+      "desc": "Trong khi Cột Điện chưa bị phá hủy, nhận 1 [DogThunder] sau khi kết thúc đòn tấn công\nMỗi khi Cột Điện bị đòn tấn công đánh trúng, mất 1 [DogThunder]"
+    },
+    {
+      "id": 601104,
+      "name": "Mảnh Vỡ Tan Tành",
+      "desc": "Khi Cột Điện bị Choáng hoặc bị phá hủy bộ phận, mất toàn bộ [DogThunder];\nSau đó, toàn bộ Kĩ năng Tấn công của Chó Canh Hẻm Nhỏ bị hủy trong lượt này"
+    },
+    {
+      "id": 600101,
+      "name": "Càng Trống Rỗng, Càng Sinh Sôi",
+      "desc": "Nhận 1 Cường độ [ChargeRouge] cho mỗi 20 Số lượng [ChargeRouge] tích lũy mà đơn vị này tiêu thụ trong trận chiến này\n\nỞ 3+/5+ Cường độ [ChargeRouge], tất cả Kĩ năng nhận Sức mạnh Đồng xu +1/+2",
+      "summary": "Nhận Sức mạnh Đồng xu dựa trên Cường độ Nhịp đập"
+    },
+    {
+      "id": 600102,
+      "name": "Bàn Tay Nâng đỡ Cái Nôi",
+      "desc": "Vào những lượt nhất định trong Giai đoạn 2, tạo 6 bộ phận Vạt Tay áo Đặc trưng Le Rouge và hồi 15 Tinh thần\n- Các bộ phận Vạt Tay áo được tạo nhận [RougeManagerTentacle]\n- Đơn vị này không thể bị Choáng trong khi vẫn còn bất kỳ bộ phận Vạt Tay áo nào\n- Mỗi khi một bộ phận Vạt Tay áo bị phá hủy, nhận 2 tài nguyên E.G.O ngẫu nhiên thuộc những loại đang sở hữu ít nhất; đơn vị đã phá hủy bộ phận hồi 10 Tinh thần\n\n<color=#ff6000><mark=#ff000040><b><u>Nếu còn ít nhất 1 bộ phận Vạt Tay áo</u></b></mark></color> vào cuối lượt tạo chúng, sử dụng \"Điều phối\" vào lượt tiếp theo\n- Tất cả bộ phận Vạt Tay áo còn lại biến mất vào cuối lượt đơn vị này sử dụng \"Điều phối\"\n\n<color=#ff6000><mark=#ff000040><b><u>Nếu tất cả bộ phận Vạt Tay áo bị phá hủy hoặc \"Điều phối\" thua Đối kháng</u></b></mark></color>, số ô Kĩ năng của đơn vị này giảm vào lượt tiếp theo\n- Nếu tất cả bộ phận Vạt Tay áo bị phá hủy, đơn vị này nhận 3 [Vulnerable] và 2 [Binding] vào lượt tiếp theo",
+      "summary": "Sử dụng \"Điều phối\" vào lượt tiếp theo nếu còn bất kỳ bộ phận Vạt Tay áo nào\nSố ô Kĩ năng giảm vào lượt tiếp theo nếu tất cả bộ phận Vạt Tay áo bị phá hủy",
+      "flavor": "Tôi thích xem thương hiệu như một sinh vật sống. Nó cần một bàn tay nuôi dưỡng, một người chăm sóc nó—và điều đó càng đúng hơn vào <b>lúc này</b>, khi một định hướng mới sắp cất lên hơi thở đầu tiên."
+    },
+    {
+      "id": 600103,
+      "name": "Thông báo Chuyển Mùa",
+      "desc": "Khi bắt đầu lượt: Trong Giai đoạn 1, <color=#ff6000><mark=#ff000040><b><u>nếu tất cả Nhân viên cấp cao Le Rouge đã bị đánh bại</u></b></mark></color>, số ô Kĩ năng của đơn vị này giảm trong lượt này, và đơn vị này triệu hồi 3 Nhân viên cấp cao Le Rouge khi kết thúc lượt (các đơn vị mới triệu hồi bước vào sân với 30 Tinh thần)\n\nKhi HP của đơn vị này lần đầu giảm xuống dưới 70% trong trận chiến này, lập tức kết thúc lượt và bước vào Giai đoạn 2\n- Tất cả Nhân viên cấp cao Le Rouge trên sân rồi khỏi chiến trường\n\nKhi HP của đơn vị này lần đầu giảm xuống dưới 35% trong Giai đoạn 2, lập tức kết thúc lượt và tạo 6 bộ phận Vạt Tay áo Đặc trưng Le Rouge vào lượt tiếp theo\n- Hiệu ứng này không kích hoạt trong lượt đã tạo các bộ phận Vạt Tay áo Đặc trưng Le Rouge",
+      "summary": "Số ô Kĩ năng giảm nếu tất cả Nhân viên cấp cao Le Rouge bị đánh bại\nBước vào Giai đoạn 2 khi HP giảm xuống dưới 70%",
+      "flavor": "Mùa này đã cúi chào lần cuối. Mùa mới của chúng ta bắt đầu ngay bây giờ với chủ đề thời trang Rough-out."
+    },
+    {
+      "id": 600104,
+      "name": "Dựng Sơ đồ",
+      "desc": "Áp dụng hiệu ứng [PanicChangeLock]\nTinh thần không giảm xuống dưới -15\nỞ -15 Tinh thần, nhận sát thương U sầu từ [Sinking] thay vì mất Tinh thần\n\nKhi bộ phận Vạt Tay áo Đặc trưng Le Rouge sử dụng Kĩ năng Tấn công, hồi 5 Tinh thần",
+      "flavor": "\"Một chuỗi biểu tượng, được kiến tạo theo từng nhóm sơ đồ. Có rất nhiều điều cậu có thể trải nghiệm qua khóa huấn luyện này, nên... bon courage, Quản lý. Riêng cậu thì... tôi phải nói rằng nó đặc biệt hợp với cậu.\"\n\n\"Nếu Tháp Sisyphe vẫn còn nguyên vẹn, tôi tự hỏi phiên bản hệ thống của cậu sẽ mang hình hài ra sao?\""
+    },
+    {
+      "id": 600301,
+      "name": "Lưỡi Liềm Tìm Kẻ Chậm",
+      "desc": "Ưu tiên mục tiêu có Tốc độ chậm hơn bản thân\n\nKhi dùng Kĩ năng, nếu Tốc độ của đơn vị này nhanh hơn mục tiêu, nhận Cấp độ Tấn công bằng với chênh lệch Tốc độ\n\nKhi bắt đầu lượt: Ở 2+ Cường độ [ChargeRouge] và 10+ Số lượng [ChargeRouge], sử dụng một Kĩ năng mạnh",
+      "flavor": "Những kẻ săn mồi nhịp đập đuổi theo con mồi chậm chạp, tìm cách cắm răng vào cổ. Sự tử vong của chúng được quyết định bởi chênh lệch tốc độ."
+    }
+  ]
+}

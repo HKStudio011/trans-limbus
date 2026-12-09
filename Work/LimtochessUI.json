@@ -1,0 +1,4536 @@
+{
+  "dataList": [
+    {
+      "id": "limtochess_entrance_continue",
+      "content": "Tiếp tục"
+    },
+    {
+      "id": "limtochess_entrance_new_game",
+      "content": "Bắt đầu mới"
+    },
+    {
+      "id": "limtochess_entrance_pass",
+      "content": "Vé\nDựng Sơ đồ"
+    },
+    {
+      "id": "limtochess_entrance_overwrite_title",
+      "content": "Bắt đầu mới"
+    },
+    {
+      "id": "limtochess_entrance_overwrite_desc",
+      "content": "Kết thúc lượt Dựng Sơ đồ đang chơi và bắt đầu lượt mới?\nChọn \"Xác nhận\" để nhận phần thưởng theo tiến độ Dựng Sơ đồ hiện tại trước khi bắt đầu lượt mới."
+    },
+    {
+      "id": "limtochess_mode_name",
+      "content": "Dựng Sơ đồ"
+    },
+    {
+      "id": "limtochess_mode_title",
+      "content": "Dựng Sơ đồ (Beta)"
+    },
+    {
+      "id": "limtochess_entrance_enter",
+      "content": "Vào"
+    },
+    {
+      "id": "limtochess_entrance_auto_select_bonus",
+      "content": "Thêm +{0} lượt làm mới Đội hình Ngẫu nhiên cho lượt chơi này"
+    },
+    {
+      "id": "limtochess_entrance_locked",
+      "content": "Có thể vào sau {0}."
+    },
+    {
+      "id": "limtochess_room_type_start",
+      "content": "Phòng Bắt đầu"
+    },
+    {
+      "id": "limtochess_room_type_empty",
+      "content": "Phòng Trống"
+    },
+    {
+      "id": "limtochess_room_type_normal",
+      "content": "Thường"
+    },
+    {
+      "id": "limtochess_room_type_elite",
+      "content": "Tinh nhuệ"
+    },
+    {
+      "id": "limtochess_room_type_rest",
+      "content": "Nghỉ ngơi"
+    },
+    {
+      "id": "limtochess_room_type_temptation",
+      "content": "Cám dỗ"
+    },
+    {
+      "id": "limtochess_room_type_event",
+      "content": "Sự kiện"
+    },
+    {
+      "id": "limtochess_room_type_segment_boss",
+      "content": "Boss"
+    },
+    {
+      "id": "limtochess_room_type_final_boss",
+      "content": "Boss Cuối"
+    },
+    {
+      "id": "limtochess_roominfo_title_room",
+      "content": "Sơ đồ {0} {1} #{2}"
+    },
+    {
+      "id": "limtochess_roominfo_bonus_none",
+      "content": "-"
+    },
+    {
+      "id": "limtochess_roominfo_bonus_mp_recover",
+      "content": "Hồi SP +{0} (kích hoạt khi vào phòng)"
+    },
+    {
+      "id": "limtochess_roominfo_bonus_mp_risk",
+      "content": "Mất SP ={0} (kích hoạt khi vào phòng)"
+    },
+    {
+      "id": "limtochess_roominfo_list_effect",
+      "content": "Hiệu ứng"
+    },
+    {
+      "id": "limtochess_roominfo_list_penalty",
+      "content": "Hình phạt"
+    },
+    {
+      "id": "limtochess_roominfo_list_event_boss",
+      "content": "Vẽ nên điều sẽ gặp ở cuối lượt Dựng Sơ đồ này."
+    },
+    {
+      "id": "limtochess_roominfo_list_event_skip",
+      "content": "Rời đi mà không chọn để không nhận hiệu ứng hay hình phạt"
+    },
+    {
+      "id": "limtochess_roominfo_list_tempt_offer",
+      "content": "Khi vào, bạn có thể chọn nhận một Bản sắc hoặc E.G.O (cũng có thể không chọn gì)."
+    },
+    {
+      "id": "limtochess_roominfo_list_tempt_mp",
+      "content": "Tùy đề nghị, SP của toàn bộ Bản sắc trong đội {0}"
+    },
+    {
+      "id": "limtochess_roominfo_list_rest_pick",
+      "content": "Khi vào, chọn một trong các hiệu ứng Nghỉ ngơi bên dưới"
+    },
+    {
+      "id": "limtochess_roominfo_list_rest_mp",
+      "content": "Hồi SP"
+    },
+    {
+      "id": "limtochess_roominfo_list_rest_reroll",
+      "content": "Lượt làm mới"
+    },
+    {
+      "id": "limtochess_roominfo_list_rest_syncup",
+      "content": "Đồng bộ hóa +1 cho 1 Bản sắc trong đội"
+    },
+    {
+      "id": "limtochess_roominfo_list_rest_freeroll_carry",
+      "content": "Lượt gieo thêm (lượt chưa dùng được chuyển sang Sơ đồ tiếp theo)"
+    },
+    {
+      "id": "limtochess_roominfo_list_event_pool",
+      "content": "Khi vào, một trong các sự kiện bên dưới sẽ xuất hiện. Chọn một tùy chọn để nhận hiệu ứng"
+    },
+    {
+      "id": "limtochess_roominfo_to_formation",
+      "content": "Triển khai Đội hình"
+    },
+    {
+      "id": "limtochess_roominfo_move",
+      "content": "Vào Biểu tượng"
+    },
+    {
+      "id": "limtochess_roominfo_cannot_move",
+      "content": "Không thể tới"
+    },
+    {
+      "id": "limtochess_battleprep_step_formation",
+      "content": "Đội hình"
+    },
+    {
+      "id": "limtochess_battleprep_step_defense",
+      "content": "Chiến lược\nPhòng thủ"
+    },
+    {
+      "id": "limtochess_battleprep_step_briefing",
+      "content": "Thông tin trận"
+    },
+    {
+      "id": "limtochess_battleprep_back",
+      "content": "Quay lại"
+    },
+    {
+      "id": "limtochess_packpreview_grade",
+      "content": "Bậc {0}"
+    },
+    {
+      "id": "limtochess_packpreview_label_random",
+      "content": "Ngẫu nhiên"
+    },
+    {
+      "id": "limtochess_pack_mix_identity",
+      "content": "Nhận {1} trong {0} Bản sắc"
+    },
+    {
+      "id": "limtochess_pack_mix_ego",
+      "content": "Nhận {1} trong {0} E.G.O"
+    },
+    {
+      "id": "limtochess_pack_keep_identity",
+      "content": "{0} Bản sắc"
+    },
+    {
+      "id": "limtochess_pack_keep_ego",
+      "content": "E.G.O: {0}"
+    },
+    {
+      "id": "limtochess_pack_keep_suffix",
+      "content": "Có sẵn"
+    },
+    {
+      "id": "limtochess_pack_mix_identity_none",
+      "content": "Không có Bản sắc"
+    },
+    {
+      "id": "limtochess_pack_mix_ego_none",
+      "content": "Không có E.G.O"
+    },
+    {
+      "id": "limtochess_pack_cost",
+      "content": "CHI PHÍ {0}"
+    },
+    {
+      "id": "limtochess_packpreview_tier_line",
+      "content": "{0} / {1} Bản sắc"
+    },
+    {
+      "id": "limtochess_personality_name",
+      "content": "{0} {1}"
+    },
+    {
+      "id": "limtochess_level",
+      "content": "Cấp {0}"
+    },
+    {
+      "id": "limtochess_battleprep_start",
+      "content": "Vào trận!"
+    },
+    {
+      "id": "limtochess_defense_option_placeholder",
+      "content": "N"
+    },
+    {
+      "id": "limtochess_defense_option_queue",
+      "content": "x{0}"
+    },
+    {
+      "id": "limtochess_defense_type_guard",
+      "content": "Phòng thủ"
+    },
+    {
+      "id": "limtochess_defense_type_evade",
+      "content": "Né tránh"
+    },
+    {
+      "id": "limtochess_defense_type_counter",
+      "content": "Phản đòn"
+    },
+    {
+      "id": "limtochess_defense_preset_name_0",
+      "content": "Không phòng thủ"
+    },
+    {
+      "id": "limtochess_defense_preset_name_4",
+      "content": "Khi bị tấn công"
+    },
+    {
+      "id": "limtochess_defense_preset_name_6",
+      "content": "Dự cảm tử vong"
+    },
+    {
+      "id": "limtochess_defense_preset_name_7",
+      "content": "Khi bị tấn công mạnh"
+    },
+    {
+      "id": "limtochess_defense_preset_name_11",
+      "content": "{0}+ Cộng hưởng Thuộc tính Kĩ năng Phòng thủ"
+    },
+    {
+      "id": "limtochess_defense_preset_name_12",
+      "content": "Điều kiện riêng"
+    },
+    {
+      "id": "limtochess_defense_preset_desc_0",
+      "content": "Không dùng Kĩ năng Phòng thủ"
+    },
+    {
+      "id": "limtochess_defense_preset_desc_4",
+      "content": "Khi kẻ địch sắp dùng Kĩ năng Tấn công lên đơn vị này"
+    },
+    {
+      "id": "limtochess_defense_preset_desc_6",
+      "content": "Khi đơn vị này sắp nhận sát thương trí mạng"
+    },
+    {
+      "id": "limtochess_defense_preset_desc_7",
+      "content": "Khi kẻ địch sắp dùng Kĩ năng 3 hoặc Kĩ năng 3 Cường hóa lên đơn vị này"
+    },
+    {
+      "id": "limtochess_defense_preset_desc_11",
+      "content": "Khi hàng chờ có {0} Kĩ năng cùng Thuộc tính trở lên"
+    },
+    {
+      "id": "limtochess_defense_preset_desc_12",
+      "content": "Khi đáp ứng điều kiện riêng của Bản sắc"
+    },
+    {
+      "id": "limtochess_defense_default",
+      "content": "Mặc định"
+    },
+    {
+      "id": "limtochess_defense_all_default",
+      "content": "Đặt tất cả về Mặc định"
+    },
+    {
+      "id": "limtochess_defense_all_selected",
+      "content": "Áp dụng thiết lập của Bản sắc đã chọn cho tất cả"
+    },
+    {
+      "id": "limtochess_defense_all_none",
+      "content": "Không ai Phòng thủ"
+    },
+    {
+      "id": "limtochess_briefing_average_level",
+      "content": "Cấp TB"
+    },
+    {
+      "id": "limtochess_briefing_enemy_status",
+      "content": "Trạng thái Kẻ địch"
+    },
+    {
+      "id": "limtochess_briefing_speed",
+      "content": "Tốc độ"
+    },
+    {
+      "id": "limtochess_briefing_ally",
+      "content": "Phe ta"
+    },
+    {
+      "id": "limtochess_briefing_enemy",
+      "content": "Phe địch"
+    },
+    {
+      "id": "limtochess_briefing_headcount",
+      "content": "Số đơn vị"
+    },
+    {
+      "id": "limtochess_briefing_threat_0",
+      "content": "Thấp"
+    },
+    {
+      "id": "limtochess_briefing_threat_1",
+      "content": "Trung bình"
+    },
+    {
+      "id": "limtochess_briefing_threat_2",
+      "content": "Cao"
+    },
+    {
+      "id": "limtochess_briefing_threat_3",
+      "content": "Rất cao"
+    },
+    {
+      "id": "limtochess_briefing_script_0",
+      "content": "Thường"
+    },
+    {
+      "id": "limtochess_briefing_script_1",
+      "content": "Tinh nhuệ"
+    },
+    {
+      "id": "limtochess_briefing_script_2",
+      "content": "Boss"
+    },
+    {
+      "id": "limtochess_briefing_wave_tag",
+      "content": "Đợt x{0}"
+    },
+    {
+      "id": "limtochess_briefing_enemy_count",
+      "content": "x{0}"
+    },
+    {
+      "id": "limtochess_briefing_refill",
+      "content": "{0} đơn vị tiếp viện địch sẽ xuất hiện."
+    },
+    {
+      "id": "limtochess_briefing_no_refill",
+      "content": "Không có thêm kẻ địch xuất hiện."
+    },
+    {
+      "id": "limtochess_briefing_speed_faster",
+      "content": "Phe ta thường hành động trước."
+    },
+    {
+      "id": "limtochess_briefing_speed_slower",
+      "content": "Phe địch thường hành động trước."
+    },
+    {
+      "id": "limtochess_briefing_speed_similar",
+      "content": "Phe ta và phe địch có Tốc độ tương đương."
+    },
+    {
+      "id": "limtochess_briefing_multi_action_tag",
+      "content": "Hành động Liên tiếp x{0}"
+    },
+    {
+      "id": "limtochess_briefing_multi_action_grow_tag",
+      "content": "Hành động Liên tiếp x{0}→x{1}"
+    },
+    {
+      "id": "limtochess_packselect_my_deck",
+      "content": "Xem Đội hình"
+    },
+    {
+      "id": "limtochess_packselect_deck_tag",
+      "content": "{0} {1}"
+    },
+    {
+      "id": "limtochess_packselect_reroll",
+      "content": "Lượt làm mới"
+    },
+    {
+      "id": "limtochess_packselect_deck_count",
+      "content": "{0} trong Đội hình"
+    },
+    {
+      "id": "limtochess_packselect_swap",
+      "content": "Làm mới Gói"
+    },
+    {
+      "id": "limtochess_packselect_swap_cost",
+      "content": "Làm mới Gói · Dùng {0} lượt làm mới"
+    },
+    {
+      "id": "limtochess_packselect_swap_done",
+      "content": "Đã làm mới"
+    },
+    {
+      "id": "limtochess_packselect_card_reroll",
+      "content": "Thay thế"
+    },
+    {
+      "id": "limtochess_packselect_rest_title",
+      "content": "Các Gói trong Phòng này"
+    },
+    {
+      "id": "limtochess_packselect_rest_desc",
+      "content": "Làm mới để thay Gói hiện tại bằng một trong các Gói bên dưới"
+    },
+    {
+      "id": "limtochess_packselect_open_pack",
+      "content": "Mở Gói"
+    },
+    {
+      "id": "limtochess_packselect_open_pack_mix",
+      "content": "Mở Gói · {0} Bản sắc · {1} E.G.O"
+    },
+    {
+      "id": "limtochess_packselect_open_pack_step",
+      "content": "{0} ({1}/{2})"
+    },
+    {
+      "id": "limtochess_packselect_odds_cost",
+      "content": "Chi phí Bản sắc"
+    },
+    {
+      "id": "limtochess_packselect_odds_ego",
+      "content": "Bậc E.G.O"
+    },
+    {
+      "id": "limtochess_packselect_odds_sync",
+      "content": "Thẻ Đồng bộ hóa"
+    },
+    {
+      "id": "limtochess_packselect_odds_item_cost",
+      "content": "CHI PHÍ {0} {1}%"
+    },
+    {
+      "id": "limtochess_packselect_odds_item_sync",
+      "content": "Đồng bộ hóa {0} {1}%"
+    },
+    {
+      "id": "limtochess_packselect_odds_item",
+      "content": "{0} {1}%"
+    },
+    {
+      "id": "limtochess_packselect_pack_title",
+      "content": "Gói [ {0} ]"
+    },
+    {
+      "id": "limtochess_packselect_confirm",
+      "content": "Xác nhận"
+    },
+    {
+      "id": "limtochess_packselect_confirm_count",
+      "content": "{0}/{1}%"
+    },
+    {
+      "id": "limtochess_packselect_confirm_preview",
+      "content": "Đã chọn:"
+    },
+    {
+      "id": "limtochess_packselect_toggle_recruit",
+      "content": "Đội hình"
+    },
+    {
+      "id": "limtochess_packselect_toggle_replace",
+      "content": "Thay thế"
+    },
+    {
+      "id": "limtochess_packselect_toggle_fragment",
+      "content": "Mảnh"
+    },
+    {
+      "id": "limtochess_packselect_toggle_fragment_count",
+      "content": "Mảnh +{0}"
+    },
+    {
+      "id": "limtochess_packselect_toggle_fragment_generic_count",
+      "content": "Mảnh Dùng chung +{0}"
+    },
+    {
+      "id": "limtochess_packselect_toggle_syncup",
+      "content": "Đồng bộ hóa"
+    },
+    {
+      "id": "limtochess_packselect_desc_recruit",
+      "content": "Thêm vào đội.\nBắt đầu ở Đồng bộ hóa {0}."
+    },
+    {
+      "id": "limtochess_packselect_desc_replace",
+      "content": "Thay thế Bản sắc hiện tại, [{0}]."
+    },
+    {
+      "id": "limtochess_packselect_desc_ego_equip",
+      "content": "Trang bị vào ô {0} đang trống."
+    },
+    {
+      "id": "limtochess_packselect_ego_tier",
+      "content": "Bậc Dệt Tơ {0}"
+    },
+    {
+      "id": "limtochess_packselect_sync_change",
+      "content": "Đồng bộ {0} → Đồng bộ {1}"
+    },
+    {
+      "id": "limtochess_packselect_summary_recruit",
+      "content": "Chiêu mộ {0}"
+    },
+    {
+      "id": "limtochess_packselect_summary_replace",
+      "content": "Thay thế Bản sắc {0}"
+    },
+    {
+      "id": "limtochess_packselect_summary_syncup",
+      "content": "{0} Đồng bộ {1}"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment",
+      "content": "Nhận Mảnh của {0} ({1}/{2} Mảnh cần để Đồng bộ hóa)"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_keep",
+      "content": "Nhận {1} Mảnh của {0}"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_generic",
+      "content": "{0} nhận Mảnh Dùng chung +{1}"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_gain",
+      "content": "Mảnh của {0} +{1} ({2} / {3})"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_syncup",
+      "content": "Mảnh của {0} +{1} → Đồng bộ lên {2} ({3}/{4})"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_synccap",
+      "content": "Mảnh của {0} +{1} → Đồng bộ lên {2}"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_synccap_generic",
+      "content": "Mảnh của {0} +{1} → Đồng bộ lên {2} và Mảnh Dùng chung +{3}"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_keep_gain",
+      "content": "Mảnh của {0} +{1} (Lưu trữ: {2})"
+    },
+    {
+      "id": "limtochess_packselect_summary_none",
+      "content": "Chưa chọn Bản sắc / E.G.O.\n※ Cần lần lượt 2/3/3 Mảnh để Đồng bộ hóa Bản sắc 1/2/3"
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_equip",
+      "content": "Trang bị E.G.O {0}"
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_replace",
+      "content": "Thay thế E.G.O {0}"
+    },
+    {
+      "id": "limtochess_packselect_discard",
+      "content": ""
+    },
+    {
+      "id": "limtochess_packselect_full",
+      "content": "Có thể chọn tối đa {0} thẻ. Chọn lại thẻ đã chọn để bỏ chọn."
+    },
+    {
+      "id": "limtochess_packselect_full_identity",
+      "content": "Có thể chọn tối đa {0} Bản sắc. Chọn lại thẻ đã chọn để bỏ chọn."
+    },
+    {
+      "id": "limtochess_packselect_full_ego",
+      "content": "Có thể chọn tối đa {0} thẻ E.G.O. Chọn lại thẻ đã chọn để bỏ chọn."
+    },
+    {
+      "id": "limtochess_packselect_count_identity",
+      "content": "Bản sắc {0}/{1}"
+    },
+    {
+      "id": "limtochess_packselect_count_ego",
+      "content": "E.G.O {0}/{1}"
+    },
+    {
+      "id": "limtochess_packselect_need_identity",
+      "content": "Chọn thêm {0} thẻ Bản sắc để xác nhận."
+    },
+    {
+      "id": "limtochess_packselect_need_ego",
+      "content": "Chọn thêm {0} thẻ E.G.O để xác nhận."
+    },
+    {
+      "id": "limtochess_packselect_need_both",
+      "content": "Chọn thêm {0} thẻ Bản sắc và {1} thẻ E.G.O để xác nhận."
+    },
+    {
+      "id": "limtochess_roster_count",
+      "content": "Đội hình {0}/{1}"
+    },
+    {
+      "id": "limtochess_roster_replace_note",
+      "content": "Đã đạt giới hạn số thành viên của Sơ đồ này ({0}). Loại bỏ {1} thành viên."
+    },
+    {
+      "id": "limtochess_confirm_unclaimed_title",
+      "content": "Bạn còn phần thưởng chưa nhận."
+    },
+    {
+      "id": "limtochess_confirm_unclaimed_desc",
+      "content": "{0}\nVẫn tiếp tục?"
+    },
+    {
+      "id": "limtochess_confirm_overwrite_title",
+      "content": "Bắt đầu mới"
+    },
+    {
+      "id": "limtochess_packselect_reroll_bonus_title",
+      "content": "Lượt làm mới Thưởng"
+    },
+    {
+      "id": "limtochess_packselect_reroll_count",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_elite_swap_title",
+      "content": "Thay thế Bản sắc: {0}"
+    },
+    {
+      "id": "limtochess_elite_swap_head",
+      "content": "Bản sắc cần thay thế"
+    },
+    {
+      "id": "limtochess_elite_personality_sync",
+      "content": "{0} Đồng bộ {1}"
+    },
+    {
+      "id": "limtochess_elite_recruit_title",
+      "content": "Chiêu mộ: {0}"
+    },
+    {
+      "id": "limtochess_elite_replace_title",
+      "content": "Thay thế: {0}"
+    },
+    {
+      "id": "limtochess_elite_keyword_head",
+      "content": "Đồng bộ hóa Bản sắc {0}"
+    },
+    {
+      "id": "limtochess_elite_base_ego",
+      "content": "E.G.O Cơ bản của Tù nhân"
+    },
+    {
+      "id": "limtochess_elite_growth_title",
+      "content": "Nâng cấp: Mảnh +{0}"
+    },
+    {
+      "id": "limtochess_elite_growth_head",
+      "content": "Trao Mảnh cho 1 Tù nhân trong Đội hình"
+    },
+    {
+      "id": "limtochess_elite_growth_desc",
+      "content": "Dùng để Đồng bộ hóa Bản sắc."
+    },
+    {
+      "id": "limtochess_elite_skip_title",
+      "content": "Từ chối"
+    },
+    {
+      "id": "limtochess_elite_skip_head",
+      "content": "Giữ Đội hình Hiện tại"
+    },
+    {
+      "id": "limtochess_elite_sync",
+      "content": "Đồng bộ hóa {0}"
+    },
+    {
+      "id": "limtochess_elite_fragments_label",
+      "content": "Đang có {0} Mảnh"
+    },
+    {
+      "id": "limtochess_elite_back",
+      "content": "Quay lại"
+    },
+    {
+      "id": "limtochess_elite_confirm",
+      "content": "Xác nhận"
+    },
+    {
+      "id": "limtochess_confirm_pack_none",
+      "content": "Bạn chưa chọn thẻ Bản sắc nào. Có thể nhận tối đa {0} thẻ."
+    },
+    {
+      "id": "limtochess_confirm_pack_left",
+      "content": "Bạn có thể nhận thêm {0} thẻ Bản sắc (đã chọn {1}/{2})."
+    },
+    {
+      "id": "limtochess_confirm_pack_none_ego",
+      "content": "Bạn chưa chọn thẻ E.G.O nào. Có thể nhận tối đa {0} thẻ."
+    },
+    {
+      "id": "limtochess_confirm_pack_none_both",
+      "content": "Bạn chưa chọn thẻ nào. Có thể nhận tối đa {0} thẻ Bản sắc và {1} thẻ E.G.O."
+    },
+    {
+      "id": "limtochess_confirm_pack_left_ego",
+      "content": "Bạn có thể nhận thêm {0} thẻ E.G.O (đã chọn {1}/{2})."
+    },
+    {
+      "id": "limtochess_confirm_pack_left_both",
+      "content": "Bạn có thể nhận thêm {0} thẻ Bản sắc và {1} thẻ E.G.O (đã chọn {2}/{3})."
+    },
+    {
+      "id": "limtochess_confirm_reward_skip",
+      "content": "Bỏ qua toàn bộ {0} phần thưởng có sẵn và tiếp tục."
+    },
+    {
+      "id": "limtochess_confirm_reward_rest_generic",
+      "content": "Bạn vẫn có thể dùng {0} Mảnh Dùng chung tại điểm Nghỉ ngơi này (tối đa {1} lần).\nNhận phần thưởng Nghỉ ngơi sẽ kết thúc điểm này, nên sau đó bạn không thể dùng chúng ở đây nữa."
+    },
+    {
+      "id": "limtochess_confirm_ego_replace_title",
+      "content": "Thay thế E.G.O"
+    },
+    {
+      "id": "limtochess_confirm_ego_replace_desc",
+      "content": "Ô {1} của {0} đã có '{2}' (Bậc {3}).\nThay bằng '{4}' (Bậc {5})?\nHủy sẽ loại bỏ E.G.O mới."
+    },
+    {
+      "id": "limtochess_elite_disabled_swap",
+      "content": "Không có Bản sắc nào có thể thay thế."
+    },
+    {
+      "id": "limtochess_elite_disabled_keyword",
+      "content": "Không có Bản sắc nào để chọn."
+    },
+    {
+      "id": "limtochess_elite_disabled_growth",
+      "content": "Không có Tù nhân nào để nhận Mảnh."
+    },
+    {
+      "id": "limtochess_elite_head_swap",
+      "content": "Thay thế Bản sắc"
+    },
+    {
+      "id": "limtochess_elite_head_recruit",
+      "content": "Chiêu mộ Bản sắc"
+    },
+    {
+      "id": "limtochess_elite_head_growth",
+      "content": "Nâng cấp"
+    },
+    {
+      "id": "limtochess_elite_growth_target",
+      "content": "Trao {0} Mảnh cho 1 Tù nhân trong Đội hình"
+    },
+    {
+      "id": "limtochess_elite_base_ego_equipped",
+      "content": "Đã trang bị E.G.O Cơ bản của Tù nhân"
+    },
+    {
+      "id": "limtochess_elite_roster_full_head",
+      "content": "Đội hình Đầy"
+    },
+    {
+      "id": "limtochess_elite_roster_full_desc",
+      "content": "Phải loại {0} Bản sắc khỏi Đội hình để chiêu mộ"
+    },
+    {
+      "id": "limtochess_elite_skip_desc",
+      "content": "Tiếp tục mà không nhận\nphần thưởng Tinh nhuệ."
+    },
+    {
+      "id": "limtochess_start_title_direct",
+      "content": "Đội hình Ban đầu"
+    },
+    {
+      "id": "limtochess_start_title_auto",
+      "content": "Đội hình Ban đầu"
+    },
+    {
+      "id": "limtochess_start_toggle_direct",
+      "content": "Đội hình Tự chọn"
+    },
+    {
+      "id": "limtochess_start_toggle_auto",
+      "content": "Đội hình Ngẫu nhiên"
+    },
+    {
+      "id": "limtochess_start_count",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_start_remaining_cost",
+      "content": "Chi phí Còn lại"
+    },
+    {
+      "id": "limtochess_start_clear_all",
+      "content": "Bỏ chọn Tất cả"
+    },
+    {
+      "id": "limtochess_start_empty_slot",
+      "content": "Ô Trống"
+    },
+    {
+      "id": "limtochess_start_empty",
+      "content": "Bỏ chọn"
+    },
+    {
+      "id": "limtochess_start_locked_band",
+      "content": "Không thể triển khai"
+    },
+    {
+      "id": "limtochess_start_locked_list",
+      "content": "※ Không thể chỉnh sửa danh sách của Đội hình Ngẫu nhiên."
+    },
+    {
+      "id": "limtochess_start_block_budget",
+      "content": "Không đủ Chi phí"
+    },
+    {
+      "id": "limtochess_start_block_topcost",
+      "content": "Giới hạn Chi phí {0}"
+    },
+    {
+      "id": "limtochess_start_block_full",
+      "content": "Đội hình Đầy"
+    },
+    {
+      "id": "limtochess_start_block_auto",
+      "content": "Đang dùng Đội hình Ngẫu nhiên"
+    },
+    {
+      "id": "limtochess_start_desc_auto",
+      "content": "※ Dùng Đội hình Ngẫu nhiên để nhận thêm EXP Vé"
+    },
+    {
+      "id": "limtochess_start_desc_topcost",
+      "content": ""
+    },
+    {
+      "id": "limtochess_start_start",
+      "content": "Bắt đầu"
+    },
+    {
+      "id": "limtochess_start_saved_deck",
+      "content": "Đội hình Ngẫu nhiên"
+    },
+    {
+      "id": "limtochess_start_reroll",
+      "content": "Làm mới Đội hình Ngẫu nhiên"
+    },
+    {
+      "id": "limtochess_start_rolls_left",
+      "content": "Lượt gieo\nCòn lại"
+    },
+    {
+      "id": "limtochess_start_rolls_bonus",
+      "content": "· +{0} lượt làm mới Đội hình Ngẫu nhiên dựa trên tiến độ lượt chơi trước"
+    },
+    {
+      "id": "limtochess_start_reroll_help",
+      "content": "(Dữ liệu tạm) Làm mới Đội hình Ngẫu nhiên.\n\n· Mỗi ngày nhận <color=#5f77fa>{0} lượt</color>, được làm đầy lại khi sang ngày mới.\n· Khi lượt chơi kết thúc (dù thắng, thua hay bỏ), nhận <color=#f8c200>thưởng làm mới</color> cho lượt tiếp theo dựa trên số Boss Sơ đồ đã đánh bại. Phần thưởng được đặt mới, không cộng dồn với thưởng trước.\n{1}\n· Thưởng được dùng trước lượt hằng ngày và không biến mất khi sang ngày mới.\n· Có thể dùng tối đa {2} lượt, tính tổng lượt hằng ngày còn lại và thưởng.\n\nThưởng hiện tại : <color=#f8c200>{3}</color>"
+    },
+    {
+      "id": "limtochess_start_reroll_help_tier",
+      "content": "    - Boss Sơ đồ đã đánh bại {0} : <color=#f8c200>+{1}</color>"
+    },
+    {
+      "id": "limtochess_start_reroll_help_single",
+      "content": "{0} lượt"
+    },
+    {
+      "id": "limtochess_start_reroll_help_range",
+      "content": "{0} ~ {1} lượt"
+    },
+    {
+      "id": "limtochess_start_reroll_help_open",
+      "content": "{0}+ lượt"
+    },
+    {
+      "id": "limtochess_packselect_deck_tag_more",
+      "content": "..."
+    },
+    {
+      "id": "limtochess_confirm_underfilled_desc",
+      "content": "Chưa chọn đủ Bản sắc có thể triển khai. (Đã triển khai {0} / {1})"
+    },
+    {
+      "id": "limtochess_confirm_underfilled_proceed",
+      "content": "Vẫn tiếp tục?"
+    },
+    {
+      "id": "limtochess_map_roster_standby",
+      "content": "Dự bị"
+    },
+    {
+      "id": "limtochess_map_extra_move_steps",
+      "content": "Lượt gieo thêm"
+    },
+    {
+      "id": "limtochess_map_extra_roll_warning",
+      "content": "Gieo vượt lượt sẽ kích hoạt Biến dạng Sơ đồ"
+    },
+    {
+      "id": "limtochess_map_unreachable_room",
+      "content": "Không thể di chuyển. Biểu tượng này ở quá xa."
+    },
+    {
+      "id": "limtochess_map_legend_title",
+      "content": "Chú thích"
+    },
+    {
+      "id": "limtochess_map_legend_normal",
+      "content": "Trận Thường"
+    },
+    {
+      "id": "limtochess_map_legend_elite",
+      "content": "Trận Tinh nhuệ"
+    },
+    {
+      "id": "limtochess_map_legend_boss",
+      "content": "Trận Boss"
+    },
+    {
+      "id": "limtochess_map_legend_rest",
+      "content": "Nghỉ ngơi"
+    },
+    {
+      "id": "limtochess_map_legend_temptation",
+      "content": "Cám dỗ"
+    },
+    {
+      "id": "limtochess_map_section",
+      "content": "Sơ đồ {0}"
+    },
+    {
+      "id": "limtochess_roll_penalty_title",
+      "content": "Biến dạng Sơ đồ"
+    },
+    {
+      "id": "limtochess_roll_penalty_count",
+      "content": "{0} Biến dạng Sơ đồ"
+    },
+    {
+      "id": "limtochess_roll_penalty_next",
+      "content": "1 Biến dạng Ngẫu nhiên (trong {0})"
+    },
+    {
+      "id": "limtochess_roll_penalty_next_short",
+      "content": "+1"
+    },
+    {
+      "id": "limtochess_roll_penalty_level",
+      "content": "Cấp Kẻ địch +{0}"
+    },
+    {
+      "id": "limtochess_roll_penalty_clash_power",
+      "content": "Uy lực Đối kháng +{0}"
+    },
+    {
+      "id": "limtochess_roll_penalty_final_power",
+      "content": "Sức mạnh Cuối cùng +{0}"
+    },
+    {
+      "id": "limtochess_roll_penalty_damage",
+      "content": "Sát thương gây ra +{0}%"
+    },
+    {
+      "id": "limtochess_roll_penalty_max_hp",
+      "content": "HP Tối đa +{0}%"
+    },
+    {
+      "id": "limtochess_roll_penalty_boss_max_hp",
+      "content": "HP Tối đa Boss +{0}%"
+    },
+    {
+      "id": "limtochess_roll_penalty_level_name",
+      "content": "Cấp Kẻ địch"
+    },
+    {
+      "id": "limtochess_roll_penalty_clash_power_name",
+      "content": "Uy lực Đối kháng"
+    },
+    {
+      "id": "limtochess_roll_penalty_final_power_name",
+      "content": "Sức mạnh Cuối cùng"
+    },
+    {
+      "id": "limtochess_roll_penalty_damage_name",
+      "content": "Sát thương Gây ra"
+    },
+    {
+      "id": "limtochess_roll_penalty_max_hp_name",
+      "content": "HP Tối đa"
+    },
+    {
+      "id": "limtochess_roll_penalty_boss_max_hp_name",
+      "content": "HP Tối đa Boss"
+    },
+    {
+      "id": "limtochess_map_setting_title",
+      "content": "Cài đặt"
+    },
+    {
+      "id": "limtochess_map_setting_leave",
+      "content": "Tạm dừng và Thoát"
+    },
+    {
+      "id": "limtochess_map_setting_abandon",
+      "content": "Từ bỏ lượt Dựng Sơ đồ"
+    },
+    {
+      "id": "limtochess_map_setting_close",
+      "content": "Đóng"
+    },
+    {
+      "id": "limtochess_map_setting_wait",
+      "content": "Hiện không thể thoát. Vui lòng thử lại sau."
+    },
+    {
+      "id": "limtochess_confirm_leave_title",
+      "content": "Tạm dừng và Thoát"
+    },
+    {
+      "id": "limtochess_confirm_leave_desc",
+      "content": "Tạm dừng lượt Dựng Sơ đồ đang chơi và quay về sảnh?\nĐể tiếp tục lượt đã tạm dừng, chọn \"Tiếp tục\" ở sảnh."
+    },
+    {
+      "id": "limtochess_confirm_abandon_title",
+      "content": "Từ bỏ lượt Dựng Sơ đồ"
+    },
+    {
+      "id": "limtochess_confirm_abandon_desc",
+      "content": "Từ bỏ lượt Dựng Sơ đồ đang chơi?\nChọn \"Xác nhận\" để từ bỏ lượt chơi và nhận phần thưởng theo tiến độ Dựng Sơ đồ hiện tại."
+    },
+    {
+      "id": "limtochess_report_title",
+      "content": "Báo cáo Trận đấu"
+    },
+    {
+      "id": "limtochess_report_tab_hp",
+      "content": "Biểu đồ HP Phe ta / Phe địch"
+    },
+    {
+      "id": "limtochess_report_ally",
+      "content": "Phe ta"
+    },
+    {
+      "id": "limtochess_report_enemy",
+      "content": "Phe địch"
+    },
+    {
+      "id": "limtochess_report_legend_death",
+      "content": "Tử vong"
+    },
+    {
+      "id": "limtochess_report_legend_ego",
+      "content": "Dùng E.G.O"
+    },
+    {
+      "id": "limtochess_report_detail_ally_death",
+      "content": "Tử vong Phe ta"
+    },
+    {
+      "id": "limtochess_report_detail_ego",
+      "content": "Dùng E.G.O"
+    },
+    {
+      "id": "limtochess_report_retry_title",
+      "content": "Đấu lại"
+    },
+    {
+      "id": "limtochess_report_retry_desc",
+      "content": "Thử lại Cuộc gặp này ngay?\nChọn \"Hủy\" để quay về bản đồ Sơ đồ. Bạn có thể chọn vào lại Cuộc gặp này."
+    },
+    {
+      "id": "limtochess_report_retry_button",
+      "content": "Thử lại (Còn: <color=#6F87FF>{2}</color>)"
+    },
+    {
+      "id": "limtochess_report_retry_button_unlimited",
+      "content": "Thử lại <color=#6F87FF>{0}</color>"
+    },
+    {
+      "id": "limtochess_final_clear",
+      "content": "HOÀN THÀNH"
+    },
+    {
+      "id": "limtochess_final_fail",
+      "content": "THẤT BẠI"
+    },
+    {
+      "id": "limtochess_report_defeat_title",
+      "content": "THẤT BẠI Ở SƠ ĐỒ"
+    },
+    {
+      "id": "limtochess_report_defeat_title_alt",
+      "content": "THẤT BẠI Ở SƠ ĐỒ"
+    },
+    {
+      "id": "limtochess_report_p0_line",
+      "content": "Lượt chung {0} · Đối kháng: Thắng {1}, Thua {2} · Tấn công một chiều: Phe ta {3} / Phe địch {4} · SP {5} → {6} · Hạ {7} · Phòng thủ kích hoạt {8} / Điều kiện đạt {9} / Bỏ lỡ hàng chờ {10}"
+    },
+    {
+      "id": "limtochess_report_p0_death",
+      "content": "{0} ← {1}「{2}」"
+    },
+    {
+      "id": "limtochess_report_p0_death_more",
+      "content": "{0} và {1} khác"
+    },
+    {
+      "id": "limtochess_report_p0_death_noskill",
+      "content": "{0} ← {1}"
+    },
+    {
+      "id": "limtochess_final_stage",
+      "content": "{0} / {1}"
+    },
+    {
+      "id": "limtochess_final_time",
+      "content": "Tổng thời gian {0}"
+    },
+    {
+      "id": "limtochess_final_count",
+      "content": "{0}<color=#a16a3b>/{1}</color>"
+    },
+    {
+      "id": "limtochess_final_complete",
+      "content": "Hoàn thành"
+    },
+    {
+      "id": "limtochess_final_incomplete",
+      "content": "Chưa hoàn thành"
+    },
+    {
+      "id": "limtochess_final_gift_enhance",
+      "content": "{0} +{1}"
+    },
+    {
+      "id": "limtochess_final_empty",
+      "content": "-"
+    },
+    {
+      "id": "limtochess_final_completion",
+      "content": "Đánh giá Hoàn thành"
+    },
+    {
+      "id": "limtochess_final_ego",
+      "content": "E.G.O"
+    },
+    {
+      "id": "limtochess_rest_mp_title",
+      "content": "SP +{0}"
+    },
+    {
+      "id": "limtochess_rest_mp_desc",
+      "content": "TB hiện tại {0} → {1}"
+    },
+    {
+      "id": "limtochess_rest_reroll_title",
+      "content": "Lượt làm mới +{0}"
+    },
+    {
+      "id": "limtochess_rest_reroll_desc",
+      "content": "Dùng để làm mới Gói / Bản sắc / E.G.O."
+    },
+    {
+      "id": "limtochess_rest_syncup_title",
+      "content": "Đồng bộ hóa +{0} cho 1 Bản sắc"
+    },
+    {
+      "id": "limtochess_rest_syncup_desc",
+      "content": "Chọn 1 Bản sắc trong Đội hình để Đồng bộ hóa. Phải ở Đồng bộ hóa {0} trở xuống."
+    },
+    {
+      "id": "limtochess_rest_syncup_disabled",
+      "content": "Không có Bản sắc nào để Đồng bộ hóa."
+    },
+    {
+      "id": "limtochess_rest_syncup_unowned_cap",
+      "content": "Bản sắc không có trong tài khoản bị giới hạn ở Đồng bộ hóa {0}."
+    },
+    {
+      "id": "limtochess_rest_freeroll_title",
+      "content": "Lượt gieo thêm +{0}"
+    },
+    {
+      "id": "limtochess_rest_freeroll_carry",
+      "content": "Lượt gieo thêm chưa dùng được chuyển sang Sơ đồ tiếp theo."
+    },
+    {
+      "id": "limtochess_rest_generic_label",
+      "content": "Mảnh Dùng chung"
+    },
+    {
+      "id": "limtochess_rest_generic_use",
+      "content": "Dùng Mảnh Dùng chung"
+    },
+    {
+      "id": "limtochess_rest_generic_desc",
+      "content": "Dùng Mảnh Dùng chung để Đồng bộ hóa Bản sắc ở Đồng bộ hóa {1} trở xuống.\n※ Cần lần lượt 4/6/6 Mảnh Dùng chung để Đồng bộ hóa Bản sắc 1/2/3.\n※ Mỗi Mảnh Bản sắc đang có giảm 2 Mảnh Dùng chung cần dùng."
+    },
+    {
+      "id": "limtochess_rest_generic_none",
+      "content": "Không có Bản sắc nào có thể Đồng bộ hóa bằng Mảnh Dùng chung. (chỉ áp dụng cho Bản sắc ở Đồng bộ hóa {0} trở xuống)"
+    },
+    {
+      "id": "limtochess_rest_generic_confirm",
+      "content": "Dùng Mảnh Dùng chung?"
+    },
+    {
+      "id": "limtochess_rest_growth_title",
+      "content": "Nghỉ ngơi: Nâng cấp"
+    },
+    {
+      "id": "limtochess_rest_generic_title",
+      "content": "Dùng Mảnh Dùng chung"
+    },
+    {
+      "id": "limtochess_rest_empty",
+      "content": "Chưa trang bị"
+    },
+    {
+      "id": "limtochess_bossreward_empty_slot",
+      "content": "Chưa trang bị"
+    },
+    {
+      "id": "limtochess_rest_sync_change",
+      "content": "Đồng bộ {0} → Đồng bộ {1}"
+    },
+    {
+      "id": "limtochess_rest_sync_cap",
+      "content": "Giới hạn Đồng bộ ở Bậc {0}"
+    },
+    {
+      "id": "limtochess_rest_generic_need",
+      "content": "Cần {0} Mảnh Dùng chung"
+    },
+    {
+      "id": "limtochess_rest_not_target",
+      "content": "Không đủ điều kiện"
+    },
+    {
+      "id": "limtochess_rest_select",
+      "content": "Chọn"
+    },
+    {
+      "id": "limtochess_current_deck",
+      "content": "Xem Đội hình"
+    },
+    {
+      "id": "limtochess_current_deck_sync",
+      "content": "Đồng bộ hóa {0}"
+    },
+    {
+      "id": "limtochess_giftstatus_title",
+      "content": "Trạng thái Quà E.G.O"
+    },
+    {
+      "id": "limtochess_tempt_title_original",
+      "content": "Cám dỗ"
+    },
+    {
+      "id": "limtochess_tempt_original_title",
+      "content": "Nhận Bản sắc Đồng bộ {0} + E.G.O"
+    },
+    {
+      "id": "limtochess_tempt_recruit",
+      "content": "Thêm {0} vào Đội hình"
+    },
+    {
+      "id": "limtochess_tempt_replace",
+      "content": "Thay thế {0}"
+    },
+    {
+      "id": "limtochess_tempt_replace_before",
+      "content": "Bản sắc hiện tại: {0} · Đồng bộ {1}"
+    },
+    {
+      "id": "limtochess_tempt_ego_equip",
+      "content": "Trang bị {1} Bậc {2} cho {0}"
+    },
+    {
+      "id": "limtochess_tempt_ego_no_slot",
+      "content": "Không nhận được E.G.O vì không còn ô E.G.O trống."
+    },
+    {
+      "id": "limtochess_tempt_ego_none",
+      "content": "Không có E.G.O nào để nhận."
+    },
+    {
+      "id": "limtochess_tempt_skip_title",
+      "content": "Từ chối"
+    },
+    {
+      "id": "limtochess_tempt_skip_desc",
+      "content": "Giữ nguyên Đội hình hiện tại."
+    },
+    {
+      "id": "limtochess_tempt_roll_cost",
+      "content": "Mất {1} lượt gieo lại Xúc xắc"
+    },
+    {
+      "id": "limtochess_tempt_roll_free",
+      "content": "Không mất lượt gieo lại Xúc xắc"
+    },
+    {
+      "id": "limtochess_tempt_roll_penalty",
+      "content": "Không đủ lượt gieo lại. Biến dạng Sơ đồ +{0}"
+    },
+    {
+      "id": "limtochess_tempt_before_label",
+      "content": "Bản sắc Hiện tại"
+    },
+    {
+      "id": "limtochess_tempt_before_sync",
+      "content": "Đồng bộ hóa"
+    },
+    {
+      "id": "limtochess_battleprep_level_label",
+      "content": "Cấp Bản sắc hiện tại"
+    },
+    {
+      "id": "limtochess_briefing_threat_title",
+      "content": "Mức Đe dọa"
+    },
+    {
+      "id": "limtochess_briefing_threat_reason",
+      "content": "Chênh lệch Cấp {0}"
+    },
+    {
+      "id": "limtochess_briefing_threat_reason_script",
+      "content": "Chênh lệch Cấp {0} · {2}"
+    },
+    {
+      "id": "limtochess_briefing_threat_script_1",
+      "content": "Tinh nhuệ +1"
+    },
+    {
+      "id": "limtochess_briefing_threat_script_2",
+      "content": "Boss +2"
+    },
+    {
+      "id": "limtochess_briefing_weak_label",
+      "content": "Điểm yếu"
+    },
+    {
+      "id": "limtochess_briefing_weak_none",
+      "content": "Không có Điểm yếu"
+    },
+    {
+      "id": "limtochess_briefing_egores_title",
+      "content": "Tài nguyên Nhận"
+    },
+    {
+      "id": "limtochess_briefing_egores_demand",
+      "content": "Tài nguyên Cần"
+    },
+    {
+      "id": "limtochess_briefing_appear",
+      "content": "Kẻ địch\nXuất hiện"
+    },
+    {
+      "id": "limtochess_briefing_reinforce",
+      "content": "{0} tiếp viện địch"
+    },
+    {
+      "id": "limtochess_briefing_refill_card",
+      "content": "{0} Dự bị"
+    },
+    {
+      "id": "limtochess_packselect_screen_title",
+      "content": "Phần thưởng Trận đấu: Chọn Gói"
+    },
+    {
+      "id": "limtochess_elite_screen_title",
+      "content": "Chọn phần thưởng Tinh nhuệ"
+    },
+    {
+      "id": "limtochess_bossreward_screen_title",
+      "content": "Phần thưởng Hoàn thành Sơ đồ"
+    },
+    {
+      "id": "limtochess_bossreward_gift_rule",
+      "content": "Một ô theo từ khóa đội hình chiến đấu, ba ô còn lại ngẫu nhiên."
+    },
+    {
+      "id": "limtochess_bossreward_gift_rule_pair",
+      "content": "1 ô từ khóa đội hình chiến đấu · 1 ô ghép cặp Quà đang có · 2 ô ngẫu nhiên"
+    },
+    {
+      "id": "limtochess_bossreward_gift_skip_full",
+      "content": "Đang có {0} Quà"
+    },
+    {
+      "id": "limtochess_bossreward_gift_skip_none",
+      "content": "Không có Quà nào để chọn"
+    },
+    {
+      "id": "limtochess_bossreward_progress",
+      "content": "Đội hình: {0}/{1} đơn vị Đồng bộ 4; {2}/{1} đã trang bị E.G.O"
+    },
+    {
+      "id": "limtochess_bossreward_gift_enhance_title",
+      "content": "Cường hóa Quà +1"
+    },
+    {
+      "id": "limtochess_bossreward_gift_enhance_desc",
+      "content": "Khi chọn, 1 Quà bạn đang có sẽ được cường hóa."
+    },
+    {
+      "id": "limtochess_bossreward_gift_enhance_twice_title",
+      "content": "Cường hóa Quà +1 ({0} lần)"
+    },
+    {
+      "id": "limtochess_bossreward_gift_enhance_twice_desc",
+      "content": "Khi chọn, bạn sẽ chọn Quà đang có để cường hóa {0} lần."
+    },
+    {
+      "id": "limtochess_bossreward_gift_enhance_disabled",
+      "content": "Không có Quà nào để cường hóa."
+    },
+    {
+      "id": "limtochess_bossreward_reroll_title",
+      "content": "Lượt làm mới +{0}"
+    },
+    {
+      "id": "limtochess_bossreward_reroll_desc",
+      "content": "Nhận {0} lượt làm mới."
+    },
+    {
+      "id": "limtochess_bossreward_sync_under_title",
+      "content": "Đồng bộ hóa +{1} cho 1 Bản sắc có bậc Đồng bộ {0} trở xuống"
+    },
+    {
+      "id": "limtochess_bossreward_sync_plus_title",
+      "content": "Đồng bộ hóa +{1} cho 1 Bản sắc có bậc Đồng bộ {0} trở xuống"
+    },
+    {
+      "id": "limtochess_bossreward_sync_desc",
+      "content": "Chọn 1 trong {0} Bản sắc đáp ứng điều kiện."
+    },
+    {
+      "id": "limtochess_bossreward_sync_disabled",
+      "content": "Không có Bản sắc nào để Đồng bộ hóa."
+    },
+    {
+      "id": "limtochess_bossreward_generic_title",
+      "content": "Mảnh Dùng chung +{0}"
+    },
+    {
+      "id": "limtochess_bossreward_generic_desc",
+      "content": "Nhận +{0} Mảnh Dùng chung. Dùng để Đồng bộ hóa Bản sắc khác tại điểm Nghỉ ngơi."
+    },
+    {
+      "id": "limtochess_bossreward_gift_pick",
+      "content": "Phần thưởng Hoàn thành Sơ đồ: Cường hóa Quà"
+    },
+    {
+      "id": "limtochess_bossreward_gift_pick_count",
+      "content": "Phần thưởng Hoàn thành Sơ đồ: Cường hóa Quà ({0}/{1})"
+    },
+    {
+      "id": "limtochess_bossreward_enhance_change",
+      "content": "Cường hóa {0} → {1}"
+    },
+    {
+      "id": "limtochess_bossreward_enhance_max",
+      "content": "Cường hóa Tối đa"
+    },
+    {
+      "id": "limtochess_bossreward_sync_pick",
+      "content": "Phần thưởng Hoàn thành Sơ đồ: Nâng cấp"
+    },
+    {
+      "id": "limtochess_bossreward_enhance_none",
+      "content": "Không thể cường hóa"
+    },
+    {
+      "id": "limtochess_bossreward_pack_random",
+      "content": "+ 1 Gói Ngẫu nhiên (Bậc {0})"
+    },
+    {
+      "id": "limtochess_bossreward_pack_sinner",
+      "content": "+ Nhận 1 Gói của Tù nhân được chọn (Bậc {0})"
+    },
+    {
+      "id": "limtochess_bossreward_pack_sinner_pick",
+      "content": "Phần thưởng Hoàn thành Sơ đồ: Gói Tù nhân"
+    },
+    {
+      "id": "limtochess_bossreward_pack_sinner_change",
+      "content": "Gói Tù nhân Bậc {0}"
+    },
+    {
+      "id": "limtochess_bossreward_pack_sinner_not_joined",
+      "content": "Chưa có trong Đội hình — Chiêu mộ bằng Thẻ Bản sắc"
+    },
+    {
+      "id": "limtochess_gauge_cycle",
+      "content": "LƯỢT {0}"
+    },
+    {
+      "id": "limtochess_unitstatus_break",
+      "content": "CHOÁNG"
+    },
+    {
+      "id": "limtochess_unitstatus_panic",
+      "content": "Hoảng loạn"
+    },
+    {
+      "id": "limtochess_unitstatus_erode",
+      "content": "Xâm thực"
+    },
+    {
+      "id": "limtochess_skillart_awaken",
+      "content": "Thức tỉnh"
+    },
+    {
+      "id": "limtochess_skillart_erosion",
+      "content": "Xâm thực"
+    },
+    {
+      "id": "limtochess_unitstatus_lowmorale",
+      "content": "Bất ổn"
+    },
+    {
+      "id": "limtochess_egobar_auto_target",
+      "content": "Tự động nhắm"
+    },
+    {
+      "id": "limtochess_egobar_waiting",
+      "content": "Chờ Kích hoạt"
+    },
+    {
+      "id": "limtochess_egobar_waiting_target",
+      "content": "Chờ Kích hoạt → {0}"
+    },
+    {
+      "id": "limtochess_egobar_lethal",
+      "content": "Sắp Tử vong"
+    },
+    {
+      "id": "limtochess_egobar_aimed",
+      "content": "Đã nhắm {0}"
+    },
+    {
+      "id": "limtochess_egobar_retreat",
+      "content": "Đang Rút lui"
+    },
+    {
+      "id": "limtochess_egobar_block_defect",
+      "content": "Bị lỗi"
+    },
+    {
+      "id": "limtochess_egobar_block_inactionable",
+      "content": "Bất động"
+    },
+    {
+      "id": "limtochess_egobar_block_resource",
+      "content": "Thiếu Tài nguyên"
+    },
+    {
+      "id": "limtochess_egobar_block_unusable",
+      "content": "Không thể dùng"
+    },
+    {
+      "id": "limtochess_egobar_onesided",
+      "content": "Tấn công\nmột chiều"
+    },
+    {
+      "id": "limtochess_egobar_resonance",
+      "content": "Cộng hưởng"
+    },
+    {
+      "id": "limtochess_egobar_notice_lack",
+      "content": "Thiếu Tài nguyên — Cần thêm {0}"
+    },
+    {
+      "id": "limtochess_egobar_notice_no_overclock",
+      "content": "Không thể Quá tải — Không có Kĩ năng Xâm thực"
+    },
+    {
+      "id": "limtochess_roominfo_pack_label",
+      "content": "Bậc {0} {1}"
+    },
+    {
+      "id": "limtochess_battle_pause",
+      "content": "Tạm dừng"
+    },
+    {
+      "id": "limtochess_battle_resume",
+      "content": "Tiếp tục"
+    },
+    {
+      "id": "limtochess_battle_speed",
+      "content": "x{0}"
+    },
+    {
+      "id": "limtochess_battle_resume_hint",
+      "content": "Nhấn nút [Phát/Tạm dừng] để tiếp tục"
+    },
+    {
+      "id": "limtochess_battle_resume_hint_key",
+      "content": "Nhấn nút [Phát/Tạm dừng] để tiếp tục"
+    },
+    {
+      "id": "limtochess_battle_tail_speed",
+      "content": "Tua nhanh đoạn cuối x{0}"
+    },
+    {
+      "id": "limtochess_battle_toggle_damage",
+      "content": "Số Sát thương"
+    },
+    {
+      "id": "limtochess_battle_toggle_hitfx",
+      "content": "Hiệu ứng Đánh trúng"
+    },
+    {
+      "id": "limtochess_battle_toggle_ally_cards",
+      "content": "Thẻ Phe ta"
+    },
+    {
+      "id": "limtochess_battle_toggle_enemy_cards",
+      "content": "Thẻ Phe địch"
+    },
+    {
+      "id": "limtochess_battle_stage",
+      "content": "Sơ đồ {0} Ải {1}"
+    },
+    {
+      "id": "limtochess_battle_turn",
+      "content": "Lượt chung {0}"
+    },
+    {
+      "id": "limtochess_report_seconds",
+      "content": "{0} giây"
+    },
+    {
+      "id": "limtochess_report_time",
+      "content": "Thời gian đã trôi qua"
+    },
+    {
+      "id": "limtochess_roominfo_enemy_avg_level",
+      "content": "Cấp TB Kẻ địch"
+    },
+    {
+      "id": "limtochess_gauge_skill_tier",
+      "content": "Kĩ năng {0}"
+    },
+    {
+      "id": "limtochess_gauge_clash",
+      "content": "Đối kháng"
+    },
+    {
+      "id": "limtochess_gauge_onesided",
+      "content": "Tấn công\nmột chiều"
+    },
+    {
+      "id": "limtochess_battle_retry_used_up",
+      "content": "Đây là lượt thử lại cuối! Thất bại sẽ kết thúc lượt Dựng Sơ đồ này."
+    },
+    {
+      "id": "limtochess_battle_retry_count",
+      "content": "Đã dùng {0} lượt thử lại (Còn: {2})"
+    },
+    {
+      "id": "limtochess_battle_retry_count_unlimited",
+      "content": "Đã dùng {0} lượt thử lại (Không giới hạn)"
+    },
+    {
+      "id": "limtochess_battle_retry_confirm_title",
+      "content": "Đấu lại"
+    },
+    {
+      "id": "limtochess_battle_retry_confirm_desc",
+      "content": "Bắt đầu lại sẽ tiêu hao 1 lượt thử lại. (Còn: {2})\nBắt đầu lại?"
+    },
+    {
+      "id": "limtochess_battle_giveup_confirm_title",
+      "content": "Từ bỏ Trận đấu"
+    },
+    {
+      "id": "limtochess_battle_giveup_confirm_desc",
+      "content": "Từ bỏ sẽ tiêu hao 1 lượt thử lại. (Còn: {2})\nBạn sẽ quay về bản đồ Sơ đồ và có thể chọn vào lại Cuộc gặp này. Từ bỏ?"
+    },
+    {
+      "id": "limtochess_battle_giveup_confirm_desc_last",
+      "content": "Đã hết lượt thử lại.\nTừ bỏ sẽ kết thúc lượt Dựng Sơ đồ này. Từ bỏ?"
+    },
+    {
+      "id": "limtochess_room_info_elite_fx",
+      "content": "Hiệu ứng Tinh nhuệ"
+    },
+    {
+      "id": "limtochess_elite_fx_brawler",
+      "content": "Đấu sĩ"
+    },
+    {
+      "id": "limtochess_elite_fx_brawler_desc",
+      "content": "Mọi kẻ địch nhận Uy lực Đối kháng +{0}"
+    },
+    {
+      "id": "limtochess_elite_fx_footwork",
+      "content": "Nhanh chân"
+    },
+    {
+      "id": "limtochess_elite_fx_footwork_desc",
+      "content": "Tốc độ Tối thiểu & Tối đa của mọi kẻ địch +{0}"
+    },
+    {
+      "id": "limtochess_elite_fx_weapon",
+      "content": "Dụng cụ Hành nghề"
+    },
+    {
+      "id": "limtochess_elite_fx_weapon_desc",
+      "content": "Mọi kẻ địch gây +{0}% sát thương"
+    },
+    {
+      "id": "limtochess_elite_fx_firststrike",
+      "content": "Ra đòn Trước"
+    },
+    {
+      "id": "limtochess_elite_fx_firststrike_desc",
+      "content": "Kẻ địch trên sân gây +{1}% sát thương trong {0} lượt"
+    },
+    {
+      "id": "limtochess_elite_fx_tough",
+      "content": "Dẻo dai"
+    },
+    {
+      "id": "limtochess_elite_fx_tough_desc",
+      "content": "HP Tối đa của mọi kẻ địch +{0}%"
+    },
+    {
+      "id": "limtochess_elite_fx_struggle",
+      "content": "Nổi nóng"
+    },
+    {
+      "id": "limtochess_elite_fx_struggle_desc",
+      "content": "Đầu lượt: Kẻ địch có HP từ 50% trở xuống nhận {0} Tăng Sát thương và {1} Nhanh nhẹn"
+    },
+    {
+      "id": "limtochess_elite_fx_boss",
+      "content": "Đại Boss"
+    },
+    {
+      "id": "limtochess_elite_fx_boss_desc",
+      "content": "Đầu Cuộc gặp: 1 kẻ địch có HP cao nhất nhận HP Tối đa +{0}% và gây +{1}% sát thương"
+    },
+    {
+      "id": "limtochess_elite_fx_brawl",
+      "content": "Đấu sĩ Hẻm sau"
+    },
+    {
+      "id": "limtochess_elite_fx_brawl_desc",
+      "content": "Kẻ địch gây +{0}% và nhận +{1}% sát thương"
+    },
+    {
+      "id": "limtochess_elite_fx_loyalty",
+      "content": "Trung thành"
+    },
+    {
+      "id": "limtochess_elite_fx_loyalty_desc",
+      "content": "Khi một kẻ địch bị đánh bại, mọi kẻ địch khác nhận Cấp Tấn công {0} vào lượt sau"
+    },
+    {
+      "id": "limtochess_elite_fx_interest",
+      "content": "Sinh lãi"
+    },
+    {
+      "id": "limtochess_elite_fx_interest_desc",
+      "content": "Mọi kẻ địch nhận Cấp Tấn công +{0}; tăng thêm +{1} sau mỗi lượt (tổng tối đa +{2})"
+    },
+    {
+      "id": "limtochess_elite_fx_companion",
+      "content": "Kéo theo Ngươi"
+    },
+    {
+      "id": "limtochess_elite_fx_companion_desc",
+      "content": "Kẻ địch nhận +{0}% sát thương Kĩ năng; phản {1}% sát thương cuối cùng đã nhận lên Tù nhân"
+    },
+    {
+      "id": "limtochess_elite_fx_intimidate",
+      "content": "Hống hách"
+    },
+    {
+      "id": "limtochess_elite_fx_intimidate_desc",
+      "content": "Mất x{0} SP khi Tù nhân thua Đối kháng hoặc Tù nhân khác bị đánh bại"
+    },
+    {
+      "id": "limtochess_elite_fx_backer",
+      "content": "Chống lưng"
+    },
+    {
+      "id": "limtochess_elite_fx_backer_desc",
+      "content": "Mỗi khi kẻ địch Dự bị vào sân, mọi kẻ địch có SP hồi +{0} SP, rồi nhận {1} Nhanh nhẹn và {2} Cường hóa Đồng xu Cộng vào lượt sau"
+    },
+    {
+      "id": "limtochess_event_deck_title",
+      "content": "Lựa chọn {0}"
+    },
+    {
+      "id": "limtochess_event_deck_text",
+      "content": "Đã đến lúc tôi luyện Đội hình. Mọi kẻ địch nhận \"Hậu quả\" đến khi kết thúc lượt chơi."
+    },
+    {
+      "id": "limtochess_event_boss_title",
+      "content": "Chọn Boss {0}"
+    },
+    {
+      "id": "limtochess_event_boss_text",
+      "content": "Chọn Boss Cuối của lượt chơi này. Không có Hậu quả."
+    },
+    {
+      "id": "limtochess_event_effect_none",
+      "content": "Không có hiệu ứng"
+    },
+    {
+      "id": "limtochess_event_effect_reroll_segment",
+      "content": "Lượt làm mới cho Sơ đồ này +{0}"
+    },
+    {
+      "id": "limtochess_event_effect_reroll_carry",
+      "content": "Lượt làm mới +{0} (chuyển sang Sơ đồ tiếp theo)"
+    },
+    {
+      "id": "limtochess_event_effect_sync_pick",
+      "content": "Đồng bộ hóa +1 cho {0} Bản sắc đã chọn"
+    },
+    {
+      "id": "limtochess_event_effect_sync_pick_set",
+      "content": "Nâng {0} Bản sắc đã chọn lên Đồng bộ {1}"
+    },
+    {
+      "id": "limtochess_event_effect_sync_random",
+      "content": "Đồng bộ hóa +1 cho {0} Bản sắc ngẫu nhiên"
+    },
+    {
+      "id": "limtochess_event_effect_recruit_pick",
+      "content": "Chiêu mộ 1 Tù nhân chưa có trong Đội hình\nChiêu mộ ở Đồng bộ {1}"
+    },
+    {
+      "id": "limtochess_event_effect_pack_random",
+      "content": "Nhận một Gói ngẫu nhiên"
+    },
+    {
+      "id": "limtochess_event_effect_pack_keyword",
+      "content": "Chọn và nhận một Gói Từ khóa"
+    },
+    {
+      "id": "limtochess_event_effect_pack_random_grade",
+      "content": "Nhận một Gói Bậc {0}"
+    },
+    {
+      "id": "limtochess_event_effect_pack_keyword_grade",
+      "content": "Chọn và nhận một Gói Từ khóa Bậc {0}"
+    },
+    {
+      "id": "limtochess_event_effect_ego_pick",
+      "content": "Trang bị 1 E.G.O cho Tù nhân trong Đội hình"
+    },
+    {
+      "id": "limtochess_event_effect_ego_keyword",
+      "content": "Trang bị 1 E.G.O thuộc Từ khóa đã chọn"
+    },
+    {
+      "id": "limtochess_event_effect_reroll_to_generic",
+      "content": "Nhận 1 Mảnh Dùng chung cho mỗi {0} lượt làm mới còn lại"
+    },
+    {
+      "id": "limtochess_event_effect_swap_affiliation_random",
+      "content": "Đổi Bản sắc của {0} Tù nhân ngẫu nhiên thành Bản sắc cùng phe phái"
+    },
+    {
+      "id": "limtochess_event_effect_swap_affiliation_pick",
+      "content": "Đổi Bản sắc của 1 Tù nhân thành Bản sắc cùng phe phái"
+    },
+    {
+      "id": "limtochess_event_effect_cost_up_tail",
+      "content": "\n{0}% khả năng Chi phí +1"
+    },
+    {
+      "id": "limtochess_event_effect_swap_pick",
+      "content": "Đổi 1 Tù nhân trong Đội hình sang một Bản sắc khác\nGiữ nguyên bậc Đồng bộ"
+    },
+    {
+      "id": "limtochess_event_effect_swap_all_cost_up",
+      "content": "Đổi toàn bộ Đội hình sang các Bản sắc ngẫu nhiên khác\nGiữ nguyên bậc Đồng bộ; {0} khả năng Chi phí +1"
+    },
+    {
+      "id": "limtochess_event_effect_swap_one_random",
+      "content": "Đổi 1 Tù nhân ngẫu nhiên trong Đội hình sang Bản sắc ngẫu nhiên\nBậc Đồng bộ ngẫu nhiên"
+    },
+    {
+      "id": "limtochess_event_effect_swap_one_cost_up",
+      "content": "Đổi 1 Tù nhân ngẫu nhiên trong Đội hình sang Bản sắc ngẫu nhiên\nGiữ nguyên bậc Đồng bộ; {0}% khả năng Chi phí +1"
+    },
+    {
+      "id": "limtochess_event_effect_pack_grade_open",
+      "content": "Dùng {0} lượt làm mới còn lại · Nhận một Gói Bậc {1}"
+    },
+    {
+      "id": "limtochess_event_effect_pack_sync_tail",
+      "content": "\nBậc Đồng bộ Bản sắc {0}"
+    },
+    {
+      "id": "limtochess_event_reroll_left",
+      "content": "Lượt làm mới còn lại: {0}"
+    },
+    {
+      "id": "limtochess_event_effect_swap_cost_up_pick",
+      "content": "Chọn 1 Tù nhân và đổi sang Bản sắc có Chi phí cao hơn 1\nGiữ nguyên bậc Đồng bộ"
+    },
+    {
+      "id": "limtochess_event_effect_swap_cost_up_pick_multi",
+      "content": "Chọn {0} Tù nhân và đổi sang Bản sắc có Chi phí cao hơn 1\nGiữ nguyên bậc Đồng bộ"
+    },
+    {
+      "id": "limtochess_event_effect_swap_one_pick",
+      "content": "Chọn 1 Tù nhân và đổi sang Bản sắc ngẫu nhiên\nGiữ nguyên bậc Đồng bộ; Chi phí {0}"
+    },
+    {
+      "id": "limtochess_event_effect_final_boss",
+      "content": "Boss Cuối → {0}"
+    },
+    {
+      "id": "limtochess_event_effect_segment_boss",
+      "content": "Boss Sơ đồ {0} → {1}"
+    },
+    {
+      "id": "limtochess_event_effect_segment_pool",
+      "content": "Đã thêm Sơ đồ {0}"
+    },
+    {
+      "id": "limtochess_event_effect_stage_unlock",
+      "content": "Không đổi Boss · Tùy chọn Boss {0} có thể xuất hiện"
+    },
+    {
+      "id": "limtochess_event_effect_decline",
+      "content": "Không đổi Boss"
+    },
+    {
+      "id": "limtochess_event_locked",
+      "content": "Bị khóa: Đánh bại {0}"
+    },
+    {
+      "id": "limtochess_event_hardship_hp",
+      "content": "HP của mọi kẻ địch +{0}%"
+    },
+    {
+      "id": "limtochess_event_hardship_dmg",
+      "content": "Mọi kẻ địch gây +{0}% sát thương"
+    },
+    {
+      "id": "limtochess_event_hardship_none",
+      "content": "Không có Trở ngại"
+    },
+    {
+      "id": "limtochess_event_pick_cost_up_sinner",
+      "content": "Chọn Tù nhân sẽ đổi sang Bản sắc có Chi phí cao hơn 1."
+    },
+    {
+      "id": "limtochess_event_pick_swap_one_sinner",
+      "content": "Chọn Tù nhân sẽ đổi sang Bản sắc ngẫu nhiên."
+    },
+    {
+      "id": "limtochess_event_pick_sinner",
+      "content": "Chọn Bản sắc để Đồng bộ hóa."
+    },
+    {
+      "id": "limtochess_event_pick_personality",
+      "content": "Chọn Bản sắc để chiêu mộ."
+    },
+    {
+      "id": "limtochess_event_pick_ego",
+      "content": "Chọn E.G.O để trang bị."
+    },
+    {
+      "id": "limtochess_event_pick_keyword",
+      "content": "Chọn Từ khóa Gói."
+    },
+    {
+      "id": "limtochess_event_boss_name_jun",
+      "content": "Phó Tổ trưởng Hội Hắc Vân Jun"
+    },
+    {
+      "id": "limtochess_event_boss_name_ricardo",
+      "content": "Ricardo"
+    },
+    {
+      "id": "limtochess_event_boss_name_cleaners",
+      "content": "Người Quét Dọn Thành phố"
+    },
+    {
+      "id": "limtochess_event_boss_name_alley",
+      "content": "Chó Canh Hẻm & Four-legs"
+    },
+    {
+      "id": "limtochess_event_boss_name_blackcloud",
+      "content": "Hội Hắc Vân"
+    },
+    {
+      "id": "limtochess_event_boss_name_leruse",
+      "content": "Giám đốc Thương hiệu Le Rouge"
+    },
+    {
+      "id": "limtochess_event_skip_text",
+      "content": "Hình phạt Ngẫu nhiên x1 (chọn trong: mất SP/Mảnh/HP/Cấp Tấn công/Uy lực Đối kháng)"
+    },
+    {
+      "id": "limtochess_event_skip_short",
+      "content": "Từ chối"
+    },
+    {
+      "id": "limtochess_event_skip_text_reserve_roll",
+      "content": "Hình phạt Ngẫu nhiên x1 (chọn trong: mất SP/Mảnh/HP/Cấp Tấn công/Uy lực Đối kháng)"
+    },
+    {
+      "id": "limtochess_event_skip_short_reserve_roll",
+      "content": "Từ chối & Lượt gieo thêm +{0}"
+    },
+    {
+      "id": "limtochess_event_penalty_none",
+      "content": "Không có Hình phạt"
+    },
+    {
+      "id": "limtochess_event_penalty_mentalall",
+      "content": "Toàn bộ Tù nhân trong Đội hình: SP -{0}"
+    },
+    {
+      "id": "limtochess_event_penalty_mentalrandom",
+      "content": "{0} Tù nhân Ngẫu nhiên: SP -{1}"
+    },
+    {
+      "id": "limtochess_event_penalty_fragmentsinner",
+      "content": "Mảnh Đồng bộ của {0} giảm về 0"
+    },
+    {
+      "id": "limtochess_event_penalty_fragmentgeneric",
+      "content": "Mất {0} Mảnh Dùng chung"
+    },
+    {
+      "id": "limtochess_event_penalty_fragment_random",
+      "content": "1 Tù nhân ngẫu nhiên"
+    },
+    {
+      "id": "limtochess_event_penalty_hpall",
+      "content": "Đầu Cuộc gặp: Toàn bộ Bản sắc trên sân mất {0}% HP"
+    },
+    {
+      "id": "limtochess_event_penalty_hprandom",
+      "content": "Đầu Cuộc gặp: {0} Bản sắc ngẫu nhiên trên sân mất {1}% HP"
+    },
+    {
+      "id": "limtochess_event_penalty_attackdownall",
+      "content": "Đầu Cuộc gặp: Toàn bộ Bản sắc trên sân mất {0} Cấp Tấn công"
+    },
+    {
+      "id": "limtochess_event_penalty_attackdownrandom",
+      "content": "Đầu Cuộc gặp: {0} Bản sắc ngẫu nhiên trên sân mất {1} Cấp Tấn công"
+    },
+    {
+      "id": "limtochess_event_penalty_clashdownall",
+      "content": "Đầu Cuộc gặp: Toàn bộ Bản sắc trên sân mất {0} Uy lực Đối kháng"
+    },
+    {
+      "id": "limtochess_event_penalty_clashdownrandom",
+      "content": "Đầu Cuộc gặp: {0} Bản sắc ngẫu nhiên trên sân mất {1} Uy lực Đối kháng"
+    },
+    {
+      "id": "limtochess_event_penalty_pending",
+      "content": "{0} Hình phạt trong Cuộc gặp tiếp theo"
+    },
+    {
+      "id": "limtochess_event_penalty_nextbattle",
+      "content": "1 trận tiếp theo — {0}"
+    },
+    {
+      "id": "limtochess_event_penalty_immediate",
+      "content": "Ngay lập tức — {0}"
+    },
+    {
+      "id": "limtochess_event_penalty_fragment_now",
+      "content": "(hiện có {0})"
+    },
+    {
+      "id": "limtochess_event_penalty_label",
+      "content": "Hình phạt"
+    },
+    {
+      "id": "limtochess_hud_hardship",
+      "content": "Trở ngại: {0}"
+    },
+    {
+      "id": "limtochess_hud_segment_penalty",
+      "content": "Biến dạng Sơ đồ: {0}"
+    },
+    {
+      "id": "limtochess_hud_none",
+      "content": "Không có"
+    },
+    {
+      "id": "limtochess_hud_hardship_hp",
+      "content": "HP Kẻ địch {0}%"
+    },
+    {
+      "id": "limtochess_hud_hardship_dmg",
+      "content": "Sát thương Kẻ địch {0}%"
+    },
+    {
+      "id": "limtochess_hud_hardship_atk",
+      "content": "Cấp Tấn công {0}"
+    },
+    {
+      "id": "limtochess_hud_hardship_def",
+      "content": "Cấp Phòng thủ {0}"
+    },
+    {
+      "id": "limtochess_hud_hardship_order",
+      "content": "Trở ngại Đã chọn: {0}"
+    },
+    {
+      "id": "limtochess_hud_penalty_order",
+      "content": "Thứ tự: {0}"
+    },
+    {
+      "id": "limtochess_hud_penalty_target_all",
+      "content": "Biến dạng Sơ đồ ảnh hưởng đến mọi Cuộc gặp trong Sơ đồ này."
+    },
+    {
+      "id": "limtochess_hud_penalty_target_boss",
+      "content": "Biến dạng Sơ đồ ảnh hưởng đến Cuộc gặp Boss trong Sơ đồ này."
+    },
+    {
+      "id": "limtochess_event_pick_swap",
+      "content": "Chọn Bản sắc để thay vào. (Giữ nguyên bậc Đồng bộ)"
+    },
+    {
+      "id": "limtochess_synergy_line",
+      "content": "Liên kết: {0}"
+    },
+    {
+      "id": "limtochess_synergy_item",
+      "content": "{0} (đội {1} người)"
+    },
+    {
+      "id": "limtochess_synergy_item_strength",
+      "content": "{0} {1} (đội {2} người)"
+    },
+    {
+      "id": "limtochess_synergy_more",
+      "content": "+{0}"
+    },
+    {
+      "id": "limtochess_synergy_tag",
+      "content": "{0} {1} người"
+    },
+    {
+      "id": "limtochess_synergy_strength_1",
+      "content": "Yếu"
+    },
+    {
+      "id": "limtochess_synergy_strength_2",
+      "content": "Trung bình"
+    },
+    {
+      "id": "limtochess_synergy_strength_3",
+      "content": "Mạnh"
+    },
+    {
+      "id": "limtochess_synergy_set_full_stop_office",
+      "content": "Văn phòng Full-Stop"
+    },
+    {
+      "id": "limtochess_synergy_set_black_beast_hongyuan_lord",
+      "content": "Hắc Thú + Hong Lu Chúa Tể Hồng Viên"
+    },
+    {
+      "id": "limtochess_synergy_set_black_beast_horse_family_ga",
+      "content": "Hắc Thú - Ngọ Thủ lĩnh Yi Sang + Ứng cử viên Gia chủ Ishmael"
+    },
+    {
+      "id": "limtochess_synergy_set_blade_lineage",
+      "content": "Kiếm Hệ"
+    },
+    {
+      "id": "limtochess_synergy_set_blade_lineage_chakyeong_hwido",
+      "content": "Kiếm Hệ + Kiếm Ca Khoác Bóng"
+    },
+    {
+      "id": "limtochess_synergy_set_black_cloud",
+      "content": "Hội Hắc Vân"
+    },
+    {
+      "id": "limtochess_synergy_set_wedge_office",
+      "content": "Văn phòng Wedge"
+    },
+    {
+      "id": "limtochess_synergy_set_wedge_dawn_office",
+      "content": "Văn phòng Wedge + Dawn"
+    },
+    {
+      "id": "limtochess_synergy_set_dawn_office",
+      "content": "Văn phòng Dawn"
+    },
+    {
+      "id": "limtochess_synergy_set_spider_house",
+      "content": "Nhà Nhện"
+    },
+    {
+      "id": "limtochess_synergy_set_spider_house_thumb",
+      "content": "Nhà Nhện: Ngón Cái"
+    },
+    {
+      "id": "limtochess_synergy_set_spider_house_middle",
+      "content": "Nhà Nhện: Ngón Giữa"
+    },
+    {
+      "id": "limtochess_synergy_set_spider_house_ring",
+      "content": "Nhà Nhện: Ngón Áp Út"
+    },
+    {
+      "id": "limtochess_synergy_set_ring_finger",
+      "content": "Ngón Áp Út"
+    },
+    {
+      "id": "limtochess_synergy_set_ring_finger_fauvism",
+      "content": "Trường phái Dã thú Ngón Áp Út"
+    },
+    {
+      "id": "limtochess_synergy_set_index_finger",
+      "content": "Ngón Trỏ"
+    },
+    {
+      "id": "limtochess_synergy_set_thumb_finger",
+      "content": "Ngón Cái"
+    },
+    {
+      "id": "limtochess_synergy_set_middle_finger",
+      "content": "Ngón Giữa"
+    },
+    {
+      "id": "limtochess_synergy_set_middle_finger_spider_house",
+      "content": "Ngón Giữa & Nhà Nhện"
+    },
+    {
+      "id": "limtochess_synergy_set_le_rouge",
+      "content": "Le Rouge"
+    },
+    {
+      "id": "limtochess_synergy_set_le_noir",
+      "content": "Le Noir"
+    },
+    {
+      "id": "limtochess_synergy_set_la_mancha_land",
+      "content": "La Manchaland"
+    },
+    {
+      "id": "limtochess_synergy_set_la_mancha_land_mircalla",
+      "content": "La Manchaland + Khát Vọng-Mircalla"
+    },
+    {
+      "id": "limtochess_synergy_set_n_corp_ego",
+      "content": "E.G.O Công ty N"
+    },
+    {
+      "id": "limtochess_synergy_set_n_corp_fanatic",
+      "content": "Cuồng đồ Công ty N"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_solemn_lament",
+      "content": "Lời Chia Buồn Nghiêm Trang"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_hyungtan",
+      "content": "Hung Đạn"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_gyeongmyeol_gyeongoe",
+      "content": "Khinh Miệt và Kính Úy"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_hongyeomsal",
+      "content": "Hồng Viêm Sát"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_aedd",
+      "content": "AEDD"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_matan",
+      "content": "Ma Đạn"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_love_and_hate",
+      "content": "Nhân Danh Tình Yêu và Thù Hận"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_ohyeol_eupru",
+      "content": "Ô Huyết Khấp Lệ"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_samcheon_daesegye",
+      "content": "Tam Thiên Đại Thế Giới"
+    },
+    {
+      "id": "limtochess_synergy_set_wuthering_heights",
+      "content": "Wuthering Heights"
+    },
+    {
+      "id": "limtochess_synergy_set_t_corp",
+      "content": "Công ty T"
+    },
+    {
+      "id": "limtochess_synergy_set_dieci",
+      "content": "Hiệp hội Dieci"
+    },
+    {
+      "id": "limtochess_synergy_set_pequod",
+      "content": "Tàu Pequod"
+    },
+    {
+      "id": "limtochess_synergy_set_seven",
+      "content": "Hiệp hội Seven"
+    },
+    {
+      "id": "limtochess_synergy_set_cinq",
+      "content": "Hiệp hội Cinq"
+    },
+    {
+      "id": "limtochess_synergy_set_zwei",
+      "content": "Hiệp hội Zwei"
+    },
+    {
+      "id": "limtochess_synergy_set_liu",
+      "content": "Hiệp hội Liu"
+    },
+    {
+      "id": "limtochess_synergy_set_w_corp",
+      "content": "Công ty W"
+    },
+    {
+      "id": "limtochess_synergy_set_ego_equipment",
+      "content": "Trang bị E.G.O"
+    },
+    {
+      "id": "limtochess_synergy_set_fixer",
+      "content": "Fixer"
+    },
+    {
+      "id": "limtochess_synergy_set_backstreet_cook",
+      "content": "R.B."
+    },
+    {
+      "id": "limtochess_sync_change",
+      "content": "Đồng bộ {0} → Đồng bộ {1}"
+    },
+    {
+      "id": "limtochess_event_cost_up_sinner",
+      "content": "{0} · {1} · (Chi phí {2}) → {3}"
+    },
+    {
+      "id": "limtochess_event_swap_one_sinner",
+      "content": "{0} · {1} · (Chi phí {2})"
+    },
+    {
+      "id": "limtochess_sync_target",
+      "content": "- Nâng Bản sắc {1} của {0} từ Đồng bộ {2} lên Đồng bộ {3}"
+    },
+    {
+      "id": "limtochess_sync_level",
+      "content": "Đồng bộ hóa {0}"
+    },
+    {
+      "id": "limtochess_sync_of_cap",
+      "content": "Đồng bộ {0}/{1}"
+    },
+    {
+      "id": "limtochess_sync_keep",
+      "content": " · Giữ Đồng bộ {0}"
+    },
+    {
+      "id": "limtochess_sync_card_name",
+      "content": "{0} Đồng bộ {1}"
+    },
+    {
+      "id": "limtochess_sync_after_replace",
+      "content": "Đồng bộ {0} sau khi thay"
+    },
+    {
+      "id": "limtochess_sync_cap_unowned",
+      "content": " (Chưa sở hữu. Giới hạn Đồng bộ Bậc 3)"
+    },
+    {
+      "id": "limtochess_sync_cap_unowned_sub",
+      "content": " · Chưa sở hữu. Giới hạn Đồng bộ Bậc 3"
+    },
+    {
+      "id": "limtochess_sync_generic_cost",
+      "content": " · {0} Mảnh Dùng chung"
+    },
+    {
+      "id": "limtochess_pack_outcome_fill",
+      "content": "Chưa trong đội → Chiêu mộ ở Đồng bộ {0}"
+    },
+    {
+      "id": "limtochess_pack_outcome_replace",
+      "content": "Thay thế: Đồng bộ {0} → Đồng bộ {1}"
+    },
+    {
+      "id": "limtochess_pack_outcome_syncup",
+      "content": "Bản sắc trùng: Đồng bộ {0} → Đồng bộ {1}"
+    },
+    {
+      "id": "limtochess_pack_outcome_fragment_up",
+      "content": "Mảnh +{0} {1}/{2} → Đồng bộ {3} → Đồng bộ {4}"
+    },
+    {
+      "id": "limtochess_reward_fragment_up",
+      "content": "Mảnh +{0} → Đồng bộ {1} → Đồng bộ {2}"
+    },
+    {
+      "id": "limtochess_cost_label",
+      "content": "Chi phí {0}"
+    },
+    {
+      "id": "limtochess_affiliation_tail",
+      "content": " · Phe phái {0}"
+    },
+    {
+      "id": "limtochess_affiliation_name_L_CORP",
+      "content": "Công ty L"
+    },
+    {
+      "id": "limtochess_start_topcost_block_hint",
+      "content": " · Tối đa {1} Bản sắc Chi phí {0}"
+    },
+    {
+      "id": "limtochess_start_topcost_hint",
+      "content": " · Đội hình Tự chọn có tối đa {1} Bản sắc Chi phí {0} (Đội hình Ngẫu nhiên không giới hạn)"
+    },
+    {
+      "id": "limtochess_sync_cap_unowned_tail",
+      "content": " · Chưa sở hữu (giới hạn Đồng bộ {0})"
+    },
+    {
+      "id": "limtochess_pack_hover_replace",
+      "content": "Hiện tại {0} Đồng bộ {1}\n→ Thẻ này Đồng bộ {2}"
+    },
+    {
+      "id": "limtochess_pack_hover_syncup",
+      "content": "Bản sắc trùng hiện tại Đồng bộ {0}\n→ Đồng bộ {1}"
+    },
+    {
+      "id": "limtochess_reward_no_target_sync",
+      "content": "Không có đơn vị đủ điều kiện (※ Hoặc mọi đơn vị đã ở Đồng bộ {0}+, hoặc không có trong Đội hình hiện tại)"
+    },
+    {
+      "id": "limtochess_reward_face_sync_plus",
+      "content": "Đồng bộ hóa +{0}"
+    },
+    {
+      "id": "limtochess_reward_why_capped",
+      "content": "Đồng bộ hóa +{0} · Đã đạt giới hạn"
+    },
+    {
+      "id": "limtochess_reward_why_generic_cost",
+      "content": "Đồng bộ {0} · Cần {1} Mảnh Dùng chung"
+    },
+    {
+      "id": "limtochess_reward_why_generic_max",
+      "content": "Đồng bộ {0} · Mảnh Dùng chung có thể nâng lên Đồng bộ {1}"
+    },
+    {
+      "id": "limtochess_reward_why_not_target",
+      "content": "Đồng bộ {0} · Không đủ điều kiện"
+    },
+    {
+      "id": "limtochess_reward_title_sync_up_small",
+      "content": "Đồng bộ hóa 1 Bản sắc trong Đội hình (tối đa Đồng bộ {0})"
+    },
+    {
+      "id": "limtochess_reward_face_sync_personality",
+      "content": "Đồng bộ hóa Bản sắc {0}"
+    },
+    {
+      "id": "limtochess_reward_title_sync_under",
+      "content": "1 Bản sắc dưới Đồng bộ {0}"
+    },
+    {
+      "id": "limtochess_reward_label_sync_up_small",
+      "content": "Đồng bộ hóa +{0} cho 1 Bản sắc trong Đội hình (tối đa Đồng bộ {1})"
+    },
+    {
+      "id": "limtochess_sync_cap_unowned_short",
+      "content": "Chưa sở hữu (Giới hạn Đồng bộ Bậc {0})"
+    },
+    {
+      "id": "limtochess_generic_rule_tail",
+      "content": "+1 đến tối đa Đồng bộ {0}"
+    },
+    {
+      "id": "limtochess_completion_sync4",
+      "content": "Đồng bộ 4 {0}/{1} người (điều kiện giai đoạn 1: {2} người)"
+    },
+    {
+      "id": "limtochess_completion_stage2",
+      "content": "Giai đoạn 2: Mọi Bản sắc Đồng bộ 4 + {0} E.G.O Bậc 4 mỗi Bản sắc ({1}/{2})"
+    },
+    {
+      "id": "limtochess_completion_record",
+      "content": "Kỷ lục đạt được: {1} {0} Bản sắc Đồng bộ 4"
+    },
+    {
+      "id": "limtochess_roominfo_name_battle",
+      "content": "Cuộc gặp {0}"
+    },
+    {
+      "id": "limtochess_roominfo_name_room",
+      "content": "{0}"
+    },
+    {
+      "id": "limtochess_roominfo_name_hidden",
+      "content": "Phòng Chưa tiết lộ"
+    },
+    {
+      "id": "limtochess_roominfo_name_visited",
+      "content": "{0} · Đã ghé qua"
+    },
+    {
+      "id": "limtochess_roominfo_name_current",
+      "content": "{0} · Vị trí Hiện tại"
+    },
+    {
+      "id": "limtochess_roominfo_pack_count",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_packtip_cost_low",
+      "content": "CHI PHÍ 0~1"
+    },
+    {
+      "id": "limtochess_packtip_chance_line",
+      "content": "{0}  {1}"
+    },
+    {
+      "id": "limtochess_packtip_percent",
+      "content": "{0}%"
+    },
+    {
+      "id": "limtochess_packtip_percent_under_min",
+      "content": "<0.01%"
+    },
+    {
+      "id": "limtochess_part_focus_header",
+      "content": "CẢNH BÁO"
+    },
+    {
+      "id": "limtochess_part_focus_6011_pole",
+      "content": "Ưu tiên Cột Điện"
+    },
+    {
+      "id": "limtochess_entrance_pass_locked_title",
+      "content": "Bị khóa"
+    },
+    {
+      "id": "limtochess_final_title_cleared",
+      "content": "HOÀN THÀNH SƠ ĐỒ"
+    },
+    {
+      "id": "limtochess_final_title_defeated",
+      "content": "THẤT BẠI Ở SƠ ĐỒ"
+    },
+    {
+      "id": "limtochess_final_title_abandoned",
+      "content": "Đã từ bỏ Dựng Sơ đồ"
+    },
+    {
+      "id": "limtochess_final_mode_auto",
+      "content": "Đội hình Ngẫu nhiên"
+    },
+    {
+      "id": "limtochess_final_mode_manual",
+      "content": "Đội hình Tự chọn"
+    },
+    {
+      "id": "limtochess_final_summary_line",
+      "content": "{0} · Tiến độ Sơ đồ {1}/{2} · {3} Bản sắc trong Đội hình · Cấp Bản sắc {4}"
+    },
+    {
+      "id": "limtochess_final_auto_bonus",
+      "content": "※ Thưởng Đội hình Ngẫu nhiên: EXP Vé Dựng Sơ đồ +40%"
+    },
+    {
+      "id": "limtochess_final_measure_line",
+      "content": "Tổng thời gian: {0} · Tổng số lần gieo Xúc xắc: x{1}"
+    },
+    {
+      "id": "limtochess_duration_hours",
+      "content": "{0} giờ, {1} phút"
+    },
+    {
+      "id": "limtochess_duration_minutes",
+      "content": "{0} phút, {1} giây"
+    },
+    {
+      "id": "limtochess_final_defeat_where",
+      "content": "Ải thất bại - {0}"
+    },
+    {
+      "id": "limtochess_final_completion_none",
+      "content": "Đội hình Cuối"
+    },
+    {
+      "id": "limtochess_final_not_in_roster",
+      "content": "Đã loại khỏi Đội hình"
+    },
+    {
+      "id": "limtochess_final_damage_head",
+      "content": "Thống kê Sát thương: tổng của [ {0} Trận Thường, {1} Trận Tinh nhuệ, {2} Trận Boss ]"
+    },
+    {
+      "id": "limtochess_final_damage_row",
+      "content": "Gây {0} ({1}%) · Nhận {2} · Hạ {3} · Triển khai {4} lần"
+    },
+    {
+      "id": "limtochess_final_damage_row_deaths",
+      "content": " · Bị hạ {0}"
+    },
+    {
+      "id": "limtochess_final_damage_total",
+      "content": "Tổng - Gây {0} · Nhận {1} · Hạ {2}"
+    },
+    {
+      "id": "limtochess_final_battle_log_head",
+      "content": "Thống kê Trận đấu"
+    },
+    {
+      "id": "limtochess_final_battle_log_line",
+      "content": "{0} — {1} ({2} lượt) · Thời gian: {3} · Đồng minh bị hạ: {4}"
+    },
+    {
+      "id": "limtochess_battle_result_win",
+      "content": "Chiến thắng"
+    },
+    {
+      "id": "limtochess_room_title",
+      "content": "Sơ đồ {0} {1}"
+    },
+    {
+      "id": "limtochess_room_label_final_boss",
+      "content": "Cuộc gặp Boss Cuối"
+    },
+    {
+      "id": "limtochess_report_subline",
+      "content": "{0} · {1} lượt"
+    },
+    {
+      "id": "limtochess_report_round",
+      "content": "{0} lượt"
+    },
+    {
+      "id": "limtochess_report_retry_left",
+      "content": "Đấu lại (Còn: {0})"
+    },
+    {
+      "id": "limtochess_report_continue",
+      "content": "Tiếp tục"
+    },
+    {
+      "id": "limtochess_event_hardship_stacked",
+      "content": "Trở ngại nhận được {0} — {1}"
+    },
+    {
+      "id": "limtochess_event_boss_current",
+      "content": "Boss Cuối hiện tại: {0}"
+    },
+    {
+      "id": "limtochess_event_pick_guide",
+      "content": "Trở ngại thêm vào sẽ cộng dồn và áp dụng cho kẻ địch trong mọi trận sau."
+    },
+    {
+      "id": "limtochess_event_card_selected",
+      "content": "Đã chọn"
+    },
+    {
+      "id": "limtochess_event_card_select",
+      "content": "Chọn"
+    },
+    {
+      "id": "limtochess_event_choice_confirm",
+      "content": "Xác nhận"
+    },
+    {
+      "id": "limtochess_event_keyword_picked",
+      "content": "Từ khóa Đã chọn: {0}"
+    },
+    {
+      "id": "limtochess_event_roster_note",
+      "content": "Đội hình: {0}/{1} — Chiêu mộ sẽ thay thế 1 Bản sắc trong đội"
+    },
+    {
+      "id": "limtochess_event_none",
+      "content": "Không có Sự kiện nào."
+    },
+    {
+      "id": "limtochess_event_back_to_map",
+      "content": "Quay về Bản đồ Sơ đồ"
+    },
+    {
+      "id": "limtochess_event_empty_slot",
+      "content": "Ô Đội hình Trống"
+    },
+    {
+      "id": "limtochess_event_unknown_personality",
+      "content": "Bản sắc Chưa rõ"
+    },
+    {
+      "id": "limtochess_event_unknown_ego",
+      "content": "E.G.O Chưa rõ"
+    },
+    {
+      "id": "limtochess_notice_battle_quit",
+      "content": "Đã hủy trận đấu.\nQuay về trạng thái ngay trước trận."
+    },
+    {
+      "id": "limtochess_notice_server_wait",
+      "content": "Đang tải dữ liệu máy chủ.\nVui lòng thử lại sau."
+    },
+    {
+      "id": "limtochess_notice_deck_unavailable",
+      "content": "Đội hình này hiện không khả dụng."
+    },
+    {
+      "id": "limtochess_notice_rolls_used_up",
+      "content": "Đã hết lượt làm mới Đội hình."
+    },
+    {
+      "id": "limtochess_notice_auto_rolls_used_up",
+      "content": "Đã hết lượt làm mới Đội hình Ngẫu nhiên."
+    },
+    {
+      "id": "limtochess_notice_pick_one",
+      "content": "Chọn ít nhất 1 Bản sắc."
+    },
+    {
+      "id": "limtochess_notice_roll_first",
+      "content": "Vui lòng Làm mới trước."
+    },
+    {
+      "id": "limtochess_notice_cost_over",
+      "content": "Không đủ Chi phí."
+    },
+    {
+      "id": "limtochess_notice_max_picks",
+      "content": "Có thể thêm tối đa {0} Bản sắc vào đội."
+    },
+    {
+      "id": "limtochess_notice_run_in_progress",
+      "content": "Đã có một lượt chơi đang diễn ra. Chọn \"Tiếp tục\" để chơi tiếp."
+    },
+    {
+      "id": "limtochess_notice_already_picked",
+      "content": "Đã chọn rồi."
+    },
+    {
+      "id": "limtochess_notice_no_target",
+      "content": "Không có mục tiêu đủ điều kiện."
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_desc",
+      "content": "Thay thế E.G.O của {0}?"
+    },
+    {
+      "id": "limtochess_confirm_personality_replace_title",
+      "content": "Thay thế Bản sắc"
+    },
+    {
+      "id": "limtochess_confirm_personality_replace_desc",
+      "content": "Thay thế Bản sắc của {0}?"
+    },
+    {
+      "id": "limtochess_notice_reroll_charged",
+      "content": "Đã khôi phục {0} lượt làm mới."
+    },
+    {
+      "id": "limtochess_notice_reroll_short",
+      "content": "Đã hết lượt làm mới."
+    },
+    {
+      "id": "limtochess_notice_identity_joined",
+      "content": "Đã chiêu mộ Bản sắc."
+    },
+    {
+      "id": "limtochess_notice_identity_replaced",
+      "content": "Đã thay thế Bản sắc."
+    },
+    {
+      "id": "limtochess_notice_sync_up",
+      "content": "Đã Đồng bộ hóa Bản sắc {0}: Đồng bộ {1} → {2}"
+    },
+    {
+      "id": "limtochess_notice_level_catch_up",
+      "content": "Cấp Bản sắc tăng: {0} → {1}"
+    },
+    {
+      "id": "limtochess_formation_cost",
+      "content": "Chi phí {0}"
+    },
+    {
+      "id": "limtochess_notice_server_error",
+      "content": "Đã xảy ra lỗi máy chủ.\nVui lòng thử lại sau."
+    },
+    {
+      "id": "limtochess_notice_battle_enter_failed",
+      "content": "Không thể vào trận. Vui lòng thử lại sau."
+    },
+    {
+      "id": "limtochess_roster_replace_title",
+      "content": "Vượt giới hạn Đội hình - Chọn {0} Bản sắc để loại bỏ"
+    },
+    {
+      "id": "limtochess_roster_replace_desc",
+      "content": "Sơ đồ này cho phép tối đa {0} Bản sắc trong đội. Chiêu mộ sẽ nâng đội của bạn lên {1} Bản sắc.\nBản sắc bị loại sẽ mất E.G.O đã trang bị. Một phần Mảnh được lưu lại dựa trên bậc Đồng bộ. Mảnh đã lưu sẽ được áp dụng khi bạn chiêu mộ lại Bản sắc đó."
+    },
+    {
+      "id": "limtochess_roster_replace_confirm",
+      "content": "Loại bỏ và Nhận"
+    },
+    {
+      "id": "limtochess_roster_replace_count",
+      "content": "Đã chọn {0}/{1}"
+    },
+    {
+      "id": "limtochess_roster_replace_head",
+      "content": "Vượt giới hạn Đội hình"
+    },
+    {
+      "id": "limtochess_roster_replace_sub",
+      "content": "Chọn {0} Bản sắc để loại bỏ"
+    },
+    {
+      "id": "limtochess_roster_replace_card_power",
+      "content": "Sức mạnh Dựng Sơ đồ {0}"
+    },
+    {
+      "id": "limtochess_roster_replace_card_refund",
+      "content": "Mảnh được lưu khi loại: {0}"
+    },
+    {
+      "id": "limtochess_roster_replace_exclude",
+      "content": "Loại bỏ"
+    },
+    {
+      "id": "limtochess_roster_replace_cancel",
+      "content": "Hủy"
+    },
+    {
+      "id": "limtochess_roster_replace_limit",
+      "content": "Có thể thay thế tối đa {0} Bản sắc. Chạm vào Tù nhân đã chọn để bỏ chọn trước khi chọn người khác"
+    },
+    {
+      "id": "limtochess_formation_all_join",
+      "content": "Mọi Bản sắc đều phải tham chiến."
+    },
+    {
+      "id": "limtochess_weekly_reset_end_title",
+      "content": "Lượt chơi Đã kết thúc"
+    },
+    {
+      "id": "limtochess_weekly_reset_end_desc",
+      "content": "Đợt đặt lại hằng tuần đã kết thúc lượt Dựng Sơ đồ hiện tại của bạn."
+    },
+    {
+      "id": "limtochess_final_claim_reward",
+      "content": "Nhận Phần thưởng"
+    },
+    {
+      "id": "limtochess_final_exit",
+      "content": "Thoát"
+    },
+    {
+      "id": "limtochess_report_duel_win",
+      "content": "Phe ta Thắng Đối kháng"
+    },
+    {
+      "id": "limtochess_report_mp_avg",
+      "content": "SP Trung bình (phe ta)"
+    },
+    {
+      "id": "limtochess_report_table_title",
+      "content": "Thống kê Trận đấu"
+    },
+    {
+      "id": "limtochess_report_dealt",
+      "content": "ST Gây"
+    },
+    {
+      "id": "limtochess_report_taken",
+      "content": "ST Nhận"
+    },
+    {
+      "id": "limtochess_report_ego_damage",
+      "content": "ST E.G.O gây"
+    },
+    {
+      "id": "limtochess_report_kill",
+      "content": "Hạ"
+    },
+    {
+      "id": "limtochess_report_duel",
+      "content": "Đối kháng Thắng"
+    },
+    {
+      "id": "limtochess_report_dealt_count",
+      "content": "ST Gây (Số đòn)"
+    },
+    {
+      "id": "limtochess_report_taken_count",
+      "content": "ST Nhận (Số đòn)"
+    },
+    {
+      "id": "limtochess_report_damage_count",
+      "content": "{0} ({1})"
+    },
+    {
+      "id": "limtochess_report_duel_rate",
+      "content": "Đối kháng Thắng (%)"
+    },
+    {
+      "id": "limtochess_report_one_sided",
+      "content": "Tỉ lệ Tấn công\nmột chiều"
+    },
+    {
+      "id": "limtochess_report_weak_resist",
+      "content": "<color=#FF6B5E>Khắc chế</color>/<color=#6FB2FF>Kháng</color>\nĐã tận dụng"
+    },
+    {
+      "id": "limtochess_report_dot",
+      "content": "Sát thương theo thời gian"
+    },
+    {
+      "id": "limtochess_report_tab_attack",
+      "content": "Gây ra"
+    },
+    {
+      "id": "limtochess_report_tab_hit",
+      "content": "Nhận vào"
+    },
+    {
+      "id": "limtochess_report_total_ally",
+      "content": "Tổng Phe ta"
+    },
+    {
+      "id": "limtochess_report_total_enemy",
+      "content": "Tổng Phe địch"
+    },
+    {
+      "id": "limtochess_sweeper_banner_start_time",
+      "content": "3:13 SA"
+    },
+    {
+      "id": "limtochess_sweeper_banner_elapsed",
+      "content": "Đã trôi qua {0} phút"
+    },
+    {
+      "id": "limtochess_sweeper_banner_night_start",
+      "content": "Đêm Hẻm sau bắt đầu."
+    },
+    {
+      "id": "limtochess_sweeper_banner_rush",
+      "content": "Thêm Người Quét Dọn đang đến."
+    },
+    {
+      "id": "limtochess_sweeper_banner_night_end",
+      "content": "Đêm Hẻm sau sắp kết thúc."
+    },
+    {
+      "id": "limtochess_battle_hardship_label",
+      "content": "Trở ngại"
+    },
+    {
+      "id": "limtochess_final_result_title",
+      "content": "Kết quả Trận đấu Cuối"
+    },
+    {
+      "id": "limtochess_final_pass_exp",
+      "content": "EXP Vé Dựng Sơ đồ +{0}"
+    },
+    {
+      "id": "limtochess_final_segment_progress",
+      "content": "Tiến độ\nSơ đồ"
+    },
+    {
+      "id": "limtochess_final_battle_progress",
+      "content": "Cuộc gặp\nĐã trải qua"
+    },
+    {
+      "id": "limtochess_final_participants",
+      "content": "Bản sắc\nTham chiến"
+    },
+    {
+      "id": "limtochess_final_identity_level",
+      "content": "Cấp Bản sắc"
+    },
+    {
+      "id": "limtochess_final_level_value",
+      "content": "Cấp {0}"
+    },
+    {
+      "id": "limtochess_final_damage_title",
+      "content": "Thống kê Sát thương"
+    },
+    {
+      "id": "limtochess_final_battle_detail_bracket",
+      "content": "[ {0} Trận Thường, {1} Trận Tinh nhuệ, {2} Trận Boss ]"
+    },
+    {
+      "id": "limtochess_final_clash_value",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_final_reward_title",
+      "content": "Thống kê Phần thưởng"
+    },
+    {
+      "id": "limtochess_final_pack_picked",
+      "content": "Đã chọn"
+    },
+    {
+      "id": "limtochess_final_reroll_used",
+      "content": "Lượt làm mới Đã dùng"
+    },
+    {
+      "id": "limtochess_final_generic_shards",
+      "content": "Mảnh Dùng chung"
+    },
+    {
+      "id": "limtochess_final_acquired_identity",
+      "content": "Bản sắc Đã chiêu mộ"
+    },
+    {
+      "id": "limtochess_final_acquired_ego",
+      "content": "E.G.O Đã nhận"
+    },
+    {
+      "id": "limtochess_final_history_title",
+      "content": "Lịch sử"
+    },
+    {
+      "id": "limtochess_final_history_change",
+      "content": "{0} → {1}"
+    },
+    {
+      "id": "limtochess_final_history_ego",
+      "content": "[{0}] {1}"
+    },
+    {
+      "id": "limtochess_battle_buildpower_label",
+      "content": "Sức mạnh Dựng Sơ đồ"
+    },
+    {
+      "id": "limtochess_battle_distortion_row",
+      "content": "Biến dạng Sơ đồ"
+    },
+    {
+      "id": "limtochess_roominfo_line",
+      "content": "• {0}"
+    },
+    {
+      "id": "limtochess_roominfo_effect_hardship",
+      "content": "{0} HOẶC {1}"
+    },
+    {
+      "id": "limtochess_roominfo_section_packs",
+      "content": "Gói Có sẵn"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_reroll_segment",
+      "content": "Lượt làm mới"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_sync_pick",
+      "content": "Chọn Bản sắc để Đồng bộ hóa"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_sync_random",
+      "content": "Đồng bộ hóa Bản sắc Ngẫu nhiên"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_recruit_pick",
+      "content": "Chiêu mộ Bản sắc"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_pack_random",
+      "content": "Nhận một Gói ngẫu nhiên"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_pack_keyword",
+      "content": "Nhận Gói Từ khóa"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_ego_pick",
+      "content": "Trang bị E.G.O"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_ego_keyword",
+      "content": "Trang bị E.G.O Từ khóa"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_reroll_to_generic",
+      "content": "Chuyển thành Mảnh Dùng chung"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_swap_affiliation_random",
+      "content": "Đổi Ngẫu nhiên Cùng phe phái"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_swap_affiliation_pick",
+      "content": "Chọn Đổi Cùng phe phái"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_swap_pick",
+      "content": "Chiêu mộ và Thay thế Bản sắc"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_swap_all",
+      "content": "Thay đổi Toàn bộ Đội hình"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_swap_one",
+      "content": "Thay đổi 1 Bản sắc"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_pack_grade_open",
+      "content": "Mở Gói Bậc"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_swap_cost_up_pick",
+      "content": "Đổi sang Chi phí +1"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_swap_one_pick",
+      "content": "Thay đổi 1 Bản sắc Đã chọn"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_final_boss",
+      "content": "Thay đổi Boss Cuối"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_stage_unlock",
+      "content": "Mở khóa Tùy chọn Boss"
+    },
+    {
+      "id": "limtochess_packtip_deck_match",
+      "content": "{0} {1} Bản sắc trong Đội hình"
+    },
+    {
+      "id": "limtochess_packtip_guarantee_head",
+      "content": "{0} thẻ {1} đảm bảo"
+    },
+    {
+      "id": "limtochess_packtip_chance_head",
+      "content": "Tỉ lệ"
+    },
+    {
+      "id": "limtochess_packtip_identity",
+      "content": "Bản sắc"
+    },
+    {
+      "id": "limtochess_packtip_ego",
+      "content": "E.G.O"
+    },
+    {
+      "id": "limtochess_packtip_keep",
+      "content": "Có sẵn"
+    },
+    {
+      "id": "limtochess_gauge_cycle_state_extended",
+      "content": "Chu kỳ Chung được Kéo dài"
+    },
+    {
+      "id": "limtochess_option_retry_left",
+      "content": "Lượt thử lại còn lại: {0}"
+    },
+    {
+      "id": "limtochess_roominfo_list_merit",
+      "content": "Phần thưởng Chiến thắng"
+    },
+    {
+      "id": "limtochess_roominfo_merit_pack",
+      "content": "Mở 1 trong {0} Gói"
+    },
+    {
+      "id": "limtochess_roominfo_merit_reroll",
+      "content": "Lượt làm mới +{0}"
+    },
+    {
+      "id": "limtochess_roominfo_merit_elite",
+      "content": "Chọn 1 phần thưởng Tinh nhuệ (Thay Bản sắc/E.G.O, Đội hình hoặc Đồng bộ hóa)"
+    },
+    {
+      "id": "limtochess_roominfo_merit_level",
+      "content": "Cấp Bản sắc +{0}"
+    },
+    {
+      "id": "limtochess_ego_choice_title",
+      "content": "Chọn {1} E.G.O {0}"
+    },
+    {
+      "id": "limtochess_ego_choice_desc",
+      "content": "Chỉ có thể trang bị 1 E.G.O ở ô {1} của {0}. Chọn E.G.O để trang bị."
+    },
+    {
+      "id": "limtochess_ego_choice_warning",
+      "content": "E.G.O không được chọn sẽ bị mất."
+    },
+    {
+      "id": "limtochess_ego_choice_current",
+      "content": "E.G.O Hiện tại · Bậc {0}"
+    },
+    {
+      "id": "limtochess_ego_choice_new",
+      "content": "E.G.O Mới · Bậc {0}"
+    },
+    {
+      "id": "limtochess_ego_choice_confirm",
+      "content": "Trang bị"
+    },
+    {
+      "id": "limtochess_ego_choice_back",
+      "content": "Quay lại"
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_keep",
+      "content": "Cất E.G.O {0}"
+    },
+    {
+      "id": "limtochess_packselect_ego_same_grade",
+      "content": "Bạn đã chọn {2} E.G.O {1} cho {0}. Chỉ một bản được trang bị khi xác nhận."
+    },
+    {
+      "id": "limtochess_band_ready_buff_turn",
+      "content": "Từ LƯỢT {0}"
+    },
+    {
+      "id": "limtochess_roominfo_choice_1",
+      "content": "Tùy chọn 1"
+    },
+    {
+      "id": "limtochess_roominfo_choice_2",
+      "content": "Tùy chọn 2"
+    },
+    {
+      "id": "limtochess_roominfo_choice_3",
+      "content": "Tùy chọn 3"
+    },
+    {
+      "id": "limtochess_roominfo_choice_4",
+      "content": "Tùy chọn 4"
+    },
+    {
+      "id": "limtochess_roominfo_choice_5",
+      "content": "Tùy chọn 5"
+    },
+    {
+      "id": "limtochess_roominfo_choice_6",
+      "content": "Tùy chọn 6"
+    },
+    {
+      "id": "limtochess_roominfo_choice_7",
+      "content": "Tùy chọn 7"
+    },
+    {
+      "id": "limtochess_roominfo_choice_8",
+      "content": "Tùy chọn 8"
+    },
+    {
+      "id": "limtochess_roominfo_choice_option",
+      "content": "{0} · {1}"
+    },
+    {
+      "id": "limtochess_briefing_skill",
+      "content": "Kĩ năng"
+    },
+    {
+      "id": "limtochess_ink_lobby_run_title",
+      "content": "Đang Dựng Sơ đồ"
+    },
+    {
+      "id": "limtochess_ink_lobby_ticker",
+      "content": "※ Trong thời gian BETA—Hệ thống chơi và hình ảnh của chế độ Dựng Sơ đồ có thể thay đổi."
+    },
+    {
+      "id": "limtochess_ink_start_ego_resource",
+      "content": "Tài nguyên E.G.O Ban đầu"
+    },
+    {
+      "id": "limtochess_ink_start_primary",
+      "content": "Bắt đầu\nDựng Sơ đồ"
+    },
+    {
+      "id": "limtochess_ink_start_reroll_info",
+      "content": "· Có thể giữ tối đa {1} lượt làm mới Đội hình Ngẫu nhiên.\n· Mỗi ngày khôi phục {0} lượt làm mới Đội hình Ngẫu nhiên.\n· Khi lượt Dựng Sơ đồ kết thúc, có thể nhận tối đa {1} lượt làm mới Đội hình Ngẫu nhiên dựa trên tiến độ."
+    },
+    {
+      "id": "limtochess_ink_map_formation",
+      "content": "Đội hình"
+    },
+    {
+      "id": "limtochess_ink_start_deck_empty",
+      "content": "· Các đội hình tạo từ lượt làm mới Đội hình Ngẫu nhiên được lưu ở cuối màn hình. Chọn đội hình bạn muốn dùng để vào."
+    },
+    {
+      "id": "limtochess_ink_event_pick_skip",
+      "content": "Từ chối"
+    },
+    {
+      "id": "limtochess_ink_pass_tab_reward",
+      "content": "Phần thưởng"
+    },
+    {
+      "id": "limtochess_ink_pass_tab_mission_progress",
+      "content": "Thành tựu {0}%"
+    },
+    {
+      "id": "limtochess_ink_pass_max",
+      "content": "Cấp Tối đa"
+    },
+    {
+      "id": "limtochess_ink_pass_featured",
+      "content": "Phần thưởng Cấp {0}"
+    },
+    {
+      "id": "limtochess_ink_pass_featured_receivable",
+      "content": "Có thể nhận"
+    },
+    {
+      "id": "limtochess_ink_pass_featured_need",
+      "content": "Cần thêm {0} EXP Vé"
+    },
+    {
+      "id": "limtochess_ink_pass_featured_received",
+      "content": "Đã nhận phần thưởng"
+    },
+    {
+      "id": "limtochess_ink_pass_count",
+      "content": "x{0}"
+    },
+    {
+      "id": "limtochess_ink_pass_coming",
+      "content": "Sắp ra mắt"
+    },
+    {
+      "id": "limtochess_ink_result_mvp_tag",
+      "content": "MVP"
+    },
+    {
+      "id": "limtochess_ink_prep_ego_owned_demand",
+      "content": "Đang có / Cần"
+    },
+    {
+      "id": "limtochess_ink_pass_featured_item",
+      "content": "{0} x {1}"
+    },
+    {
+      "id": "limtochess_ink_pass_mission_empty",
+      "content": "Không có Thành tựu nào"
+    },
+    {
+      "id": "limtochess_ink_pass_mission_progress",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_ink_pass_mission_receivable",
+      "content": "Nhận"
+    },
+    {
+      "id": "limtochess_ink_pass_mission_received",
+      "content": "Đã nhận"
+    },
+    {
+      "id": "limtochess_battleprep_sortie_label",
+      "content": "Đơn vị Có thể triển khai"
+    },
+    {
+      "id": "limtochess_ink_pass_exp",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_ink_pass_beta_notice",
+      "content": "· Có thể nhận tối đa 1,000 EXP Vé mỗi tuần bằng cách chơi Dựng Sơ đồ.\n· Khi đạt giới hạn cấp hiện đang mở, bạn không thể nhận thêm EXP từ Dựng Sơ đồ.\n· EXP dư nhận từ các Thành tựu được thêm sau này sẽ tự động áp dụng khi giới hạn cấp Vé tăng."
+    },
+    {
+      "id": "limtochess_ink_start_drawer_open",
+      "content": "Chọn Bản sắc để triển khai"
+    },
+    {
+      "id": "limtochess_ink_gauge_cycle",
+      "content": "LƯỢT {0}"
+    },
+    {
+      "id": "limtochess_ink_band_ready_buff_turn",
+      "content": "Hiệu ứng áp dụng\ntừ LƯỢT {0}"
+    },
+    {
+      "id": "limtochess_ego_guide_aim_click",
+      "content": "Chọn kẻ địch làm mục tiêu"
+    },
+    {
+      "id": "limtochess_ego_guide_aim_cancel",
+      "content": "(Nhấp chuột phải để hủy)"
+    },
+    {
+      "id": "limtochess_ego_guide_drop_fire",
+      "content": "Thả vào kẻ địch để kích hoạt"
+    },
+    {
+      "id": "limtochess_ego_guide_drop_reserve",
+      "content": "Thả vào kẻ địch để xếp vào hàng chờ"
+    },
+    {
+      "id": "limtochess_ego_guide_drop_cancel",
+      "content": "(Thả vào chỗ trống để hủy)"
+    },
+    {
+      "id": "limtochess_ego_badge_duel",
+      "content": "Đối kháng"
+    },
+    {
+      "id": "limtochess_ego_badge_oneside",
+      "content": "Một chiều"
+    },
+    {
+      "id": "limtochess_ego_badge_impossible",
+      "content": "Không khả dụng"
+    },
+    {
+      "id": "limtochess_ego_badge_target",
+      "content": "Mục tiêu E.G.O"
+    },
+    {
+      "id": "limtochess_ego_badge_resonance",
+      "content": "{0} {1} C.hưởng"
+    },
+    {
+      "id": "limtochess_ego_badge_absolute",
+      "content": "Tuyệt đối {0}"
+    },
+    {
+      "id": "limtochess_egoaim_guide",
+      "content": "Kéo vào kẻ địch"
+    },
+    {
+      "id": "limtochess_egoaim_resonance",
+      "content": "{0} C.hưởng"
+    },
+    {
+      "id": "limtochess_egoaim_absolute",
+      "content": "{0} C.hưởng Tuyệt đối"
+    },
+    {
+      "id": "limtochess_egoaim_target",
+      "content": "{0} ({1})"
+    },
+    {
+      "id": "limtochess_packpreview_detail",
+      "content": "Chi tiết"
+    },
+    {
+      "id": "limtochess_ink_start_exp_up",
+      "content": "EXP Vé Dựng Sơ đồ +40%"
+    },
+    {
+      "id": "limtochess_cost_tag",
+      "content": "CHI PHÍ"
+    },
+    {
+      "id": "limtochess_elite_replace_target_label",
+      "content": "Bản sắc Mới"
+    },
+    {
+      "id": "limtochess_result_dmg_label",
+      "content": "ST"
+    },
+    {
+      "id": "limtochess_buildpower_help",
+      "content": "Sức mạnh Dựng Sơ đồ cho thấy mức độ phát triển của đội hình hiện tại.\n\nChi phí, bậc Đồng bộ và cấp Bản sắc càng cao thì Sức mạnh Dựng Sơ đồ càng tăng. Đưa vào các Bản sắc cùng từ khóa hoặc phe phái và trang bị E.G.O bậc cao hơn cũng làm chỉ số này tăng. Bản sắc trên sân đóng góp nhiều hơn Bản sắc Dự bị.\n\n※ Sức mạnh Dựng Sơ đồ chỉ là tham chiếu về sức mạnh đội hình và không ảnh hưởng trực tiếp đến chiến đấu."
+    },
+    {
+      "id": "limtochess_event_block_no_boss_set",
+      "content": "Không có Tổ hợp Kẻ địch Boss"
+    },
+    {
+      "id": "limtochess_event_block_same_boss",
+      "content": "Trùng Boss Cuối hiện tại"
+    },
+    {
+      "id": "limtochess_event_block_cleared_boss",
+      "content": "Boss Đã bị đánh bại"
+    },
+    {
+      "id": "limtochess_event_block_no_target",
+      "content": "Không có Mục tiêu"
+    },
+    {
+      "id": "limtochess_event_block_not_enough_reroll",
+      "content": "Không đủ lượt làm mới"
+    },
+    {
+      "id": "limtochess_event_block_skip_off",
+      "content": "Không thể bỏ qua"
+    },
+    {
+      "id": "limtochess_packselect_roster_cap_short",
+      "content": "Giới hạn Đội hình: {0}. Không đủ Tù nhân để thay thế. Chọn ít thẻ hơn."
+    },
+    {
+      "id": "limtochess_ink_start_auto_cost_info",
+      "content": "· Chọn Đội hình Ngẫu nhiên sẽ chọn Bản sắc ngẫu nhiên trong giới hạn Chi phí {0}."
+    },
+    {
+      "id": "limtochess_notice_roster_cap_up",
+      "content": "Số thành viên Đội hình tối đa tăng từ {0} lên {1}."
+    },
+    {
+      "id": "limtochess_level_bonus",
+      "content": "Cấp {0}+{1}"
+    },
+    {
+      "id": "limtochess_ink_gauge_cycle_extended",
+      "content": "LƯỢT {0} - Kéo dài"
+    },
+    {
+      "id": "limtochess_battle_effect_level",
+      "content": "Cấp Kẻ địch {0}"
+    },
+    {
+      "id": "limtochess_roster_replace_power_now",
+      "content": "Sức mạnh Dựng Sơ đồ"
+    },
+    {
+      "id": "limtochess_buildpower_recommended_label",
+      "content": "Sức mạnh Dựng Sơ đồ Đề xuất"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10910",
+      "content": "Dùng Kĩ năng Phòng thủ khi có 15+ Thùng Giao hàng - Rodion nếu có thể Rút lui"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11011",
+      "content": "Dùng Kĩ năng Phòng thủ khi có 15+ Thùng Giao hàng - Sinclair nếu có thể Rút lui"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10812",
+      "content": "Dùng Kĩ năng Phòng thủ khi có 3+ Bệ phóng [始] nếu có thể Rút lui"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10613",
+      "content": "Dùng Kĩ năng Phòng thủ nếu có đơn vị Dự bị hoặc có thể quay lại, và một Hắc Thú có thể Rút lui"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10710",
+      "content": "Dùng Kĩ năng Phòng thủ khi chuẩn bị Dullahan, hoặc khi bị tấn công nếu Dullahan đang kích hoạt và đơn vị này có 15+ SP để dùng Phản đòn cường hóa"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10415",
+      "content": "Dùng Kĩ năng Phòng thủ khi có thể chuẩn bị Sát Thiên - Thiên Sát nhắm vào đồng minh \"Nhà Nhện\" trên sân"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10416",
+      "content": "Dùng Kĩ năng Phòng thủ khi chuyển giữa Le Noir: Áo khoác Gabardine và Armure Éveillée, hoặc nếu có thể dùng đòn tấn công cường hóa khi bị tấn công"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10216",
+      "content": "Dùng Kĩ năng Phòng thủ khi bị tấn công nếu có 30+ Quan tài Bướm Lửa và không có Quan tài Quá nóng"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11216",
+      "content": "Dùng Kĩ năng Phòng thủ khi bị tấn công nếu có 30+ Ánh sáng Bình minh"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10110",
+      "content": "Dùng Kĩ năng Phòng thủ khi tổng Bướm sống (Đạn) và Bướm chết (Đạn) còn từ 25% tổng giá trị tối đa trở xuống và SP sau nạp lại trên -40"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10115",
+      "content": "Dùng Kĩ năng Phòng thủ khi có thể chuẩn bị Giải ấn - II"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10213",
+      "content": "Dùng Kĩ năng Phòng thủ khi có thể chuẩn bị Thế Xạ Kích hoặc có thể chuyển Kĩ năng của đơn vị này thành Thiểm Cung"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10309",
+      "content": "Dùng Kĩ năng Phòng thủ khi có thể kích hoạt Vay mượn Thời gian"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10314",
+      "content": "Dùng Kĩ năng Phòng thủ khi Giải ấn có thể tiến sang giai đoạn tiếp theo"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10315",
+      "content": "Dùng Kĩ năng Phòng thủ khi có 100+ Phước lành của Thần Obsidian nếu có thể dùng đòn tấn công cường hóa"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10412",
+      "content": "Dùng Kĩ năng Phòng thủ khi có thể kích hoạt Khinh miệt của Ánh nhìn"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10514",
+      "content": "Dùng Kĩ năng Phòng thủ khi tổng Đạn bào tử [Cơ bản] và Đạn bào tử [Đạn chùm] còn từ 25% tổng giá trị tối đa trở xuống và SP sau nạp lại trên -40"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10611",
+      "content": "Dùng Kĩ năng Phòng thủ khi hết Đạn nếu có thể nạp lại"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10713",
+      "content": "Dùng Kĩ năng Phòng thủ khi Số lượng Sạc dưới 15 nếu có thể chuẩn bị Quá tải"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10813",
+      "content": "Dùng Kĩ năng Phòng thủ để đổi Trang phục khi hàng chờ có ít nhất 2 bản Kĩ năng 1"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10816",
+      "content": "Dùng Kĩ năng Phòng thủ để vào Phòng thay đồ khi HP từ 10% trở xuống, hoặc để hồi HP khi đang ở Phòng thay đồ nếu chưa đầy HP"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10902",
+      "content": "Dùng Kĩ năng Phòng thủ khi bị tấn công nếu 5+ Hơi thở cho phép dùng Phản đòn cường hóa từ Nội tại Hắc Vân Đao"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10909",
+      "content": "Dùng Kĩ năng Phòng thủ khi có thể kích hoạt Vay mượn Thời gian"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10913",
+      "content": "Dùng Kĩ năng Phòng thủ khi có dưới 3 Mài Sắc Bằng Nước Mắt nếu SP sau khi trả chi phí SP vẫn trên -40"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10915",
+      "content": "Dùng Kĩ năng Phòng thủ nếu đơn vị này không có Réflexion và kẻ địch tấn công có 3+ loại hiệu ứng bất lợi, cho phép kích hoạt Critique"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10916",
+      "content": "Dùng Kĩ năng Phòng thủ khi có dưới 5 Đạn Gia tốc nếu có thể nhận thêm"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11113",
+      "content": "Dùng Kĩ năng Phòng thủ khi có thể kích hoạt Vay mượn Thời gian"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11213",
+      "content": "Dùng Kĩ năng Phòng thủ nếu kẻ địch có HP từ 40% trở xuống và có thể chuẩn bị đòn tấn công Mercé bổ sung"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10111",
+      "content": "Dùng Kĩ năng Phòng thủ thay Kĩ năng 1 khi có dưới 3 Yêu Tinh Mồi Nhử"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10113",
+      "content": "Dùng Kĩ năng Phòng thủ khi có kẻ địch để Phản đòn và đơn vị này có dưới 2 Hồi ức bị Xé toạc"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10114",
+      "content": "Dùng Kĩ năng Phòng thủ thay Kĩ năng 1 nếu đơn vị này không có Cước lực [Ngọ] và cũng không sắp nhận nó vào lượt sau"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10207",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu Số lượng Chấn động dưới 6"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10210",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu Số lượng Sạc dưới 5"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10211",
+      "content": "Dùng Kĩ năng Phòng thủ khi bị tấn công và bản thân có 10+ Bỏng"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10212",
+      "content": "Dùng Kĩ năng Phòng thủ khi có mục tiêu để Phản đòn và đơn vị này không có Cước lực [Mão]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10312",
+      "content": "Dùng Kĩ năng Phòng thủ khi bị tấn công và Số lượng Tình yêu/Thù hận dưới 4"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10313",
+      "content": "Dùng Kĩ năng Phòng thủ khi có mục tiêu để Phản đòn và đơn vị này không có Phát Giác [發角]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10411",
+      "content": "Dùng Kĩ năng Phòng thủ khi có mục tiêu để Phản đòn và đơn vị này không có Cước lực [Mão]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10413",
+      "content": "Dùng Kĩ năng Phòng thủ thay Kĩ năng 1 nếu đơn vị này không có Tư thế Hộ vệ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10503",
+      "content": "Dùng Kĩ năng Phòng thủ thay Kĩ năng 1 nếu Số lượng Sạc dưới 5"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10506",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu Số lượng Sạc dưới 5"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10612",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu Số lượng Sạc dưới 10"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10709",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu Số lượng Sạc dưới 5"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10714",
+      "content": "Dùng Kĩ năng Phòng thủ khi có mục tiêu để Phản đòn và đơn vị này không có Huyết Viêm [血炎]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10810",
+      "content": "Dùng Kĩ năng Phòng thủ thay Kĩ năng 1 nếu đơn vị này không có Tư thế Phòng ngự"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10905",
+      "content": "Dùng Kĩ năng Phòng thủ thay Kĩ năng 1 nếu Số lượng Sạc dưới 5"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10912",
+      "content": "Dùng Kĩ năng Phòng thủ thay Kĩ năng 1 nếu đơn vị này không có Tị Uyển và cũng không sắp nhận nó vào lượt sau"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10914",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu Số lượng Sạc dưới 5"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11010",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu Số lượng Chấn động dưới 3"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11014",
+      "content": "Dùng Kĩ năng Phòng thủ khi có mục tiêu để Phản đòn và đơn vị này không có Huyết Viêm [血炎]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11015",
+      "content": "Dùng Kĩ năng Phòng thủ thay Kĩ năng 1 nếu Hơi thở dưới 25. Khi có 25+ Hơi thở, dùng Kĩ năng Phòng thủ khi bị tấn công"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11110",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu Số lượng Sạc dưới 15"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11112",
+      "content": "Dùng Kĩ năng Phòng thủ khi có mục tiêu để Phản đòn và đơn vị này không có Cước lực [Mão]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11211",
+      "content": "Dùng Kĩ năng Phòng thủ thay Kĩ năng 1 nếu Nhiên liệu Quận 12 dưới 50"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11212",
+      "content": "Dùng Kĩ năng Phòng thủ thay Kĩ năng 1 nếu đơn vị này không có Tị Uyển và cũng không sắp nhận nó vào lượt sau"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11215",
+      "content": "Dùng Kĩ năng Phòng thủ thay Kĩ năng 1 nếu đơn vị này không có Lớp Vỏ Cao Áp"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10105",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu hàng chờ chỉ còn từ 2 Kĩ năng 1 trở lên"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11105",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu hàng chờ chỉ còn từ 2 Kĩ năng 1 trở lên"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10108",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu không có Kĩ năng 3 trong hàng chờ và đơn vị này có thể Vứt bỏ để duy trì hoặc nhận Kiến thức đã Tìm tòi"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10608",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu không có Kĩ năng 3 trong hàng chờ và đơn vị này có thể Vứt bỏ để duy trì hoặc nhận Kiến thức đã Tìm tòi"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10510",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu đơn vị này có thể duy trì hoặc nhận Kiến thức đã Tìm tòi mà không dùng hết Kĩ năng 3 trong hàng chờ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10907",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu đơn vị này có thể duy trì hoặc nhận Kiến thức đã Tìm tòi mà không dùng hết Kĩ năng 3 trong hàng chờ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10116",
+      "content": "Dùng Kĩ năng Phòng thủ thay Kĩ năng 1 nếu Số lượng Sạc dưới 7 và HP sau khi trả chi phí HP từ 60% trở lên. Cũng dùng Kĩ năng Phòng thủ nếu Số lượng Sạc từ 15 trở lên và HP dưới 85%"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10310",
+      "content": "Dùng Kĩ năng Phòng thủ thay Kĩ năng 1 nếu đơn vị này có 10+ Huyết yến, dưới 10 Huyết Cứng và HP từ 60% trở lên"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10414",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu đơn vị này có HP từ 80% trở lên, dưới 10 Cánh hoa và không có Mong manh"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10513",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu đơn vị này có dưới 3 Giáp Huyết Cứng và đồng minh mục tiêu có HP từ 60% trở lên sau khi trả chi phí Xuất huyết"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10605",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu HP từ 50% trở xuống và đơn vị này có dưới 2 Ống tiêm Công ty K"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10702",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu Số lượng Hơi thở từ 3 trở lên và HP đơn vị này từ 60% trở lên sau khi tiêu hao 5 HP"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10705",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu HP từ 60% trở xuống, SP trong khoảng -20 đến 0, và bản thân có dưới 5 Trầm luân"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11005",
+      "content": "Dùng Kĩ năng Phòng thủ nếu SP từ -30 trở xuống"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11006",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu đơn vị này có 4 Lá Bùa và sau đó có Kĩ năng 3 khả dụng để chuyển chúng"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11016",
+      "content": "Dùng Kĩ năng Phòng thủ thay Kĩ năng 1 nếu đơn vị này không ở trạng thái Cuồng nộ mất kiểm soát, Số lượng Nhịp đập dưới 15, và HP sau khi trả chi phí HP từ 60% trở lên"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11107",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu Ma Đạn dưới 6 và SP sau khi trả chi phí SP từ -20 trở lên"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11210",
+      "content": "Dùng Kĩ năng Phòng thủ nếu HP từ 40% trở xuống và có Huyết yến khả dụng. Nếu không, dùng Kĩ năng Phòng thủ thay Kĩ năng 1 nếu Trái tim hao mòn dưới 3 và HP sau khi trả chi phí Xuất huyết từ 60% trở lên"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11214",
+      "content": "Dùng Kĩ năng Phòng thủ thay Kĩ năng 1 nếu Đèn dưới 8 và HP sau khi trả chi phí HP từ 60% trở lên"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10215",
+      "content": "Dùng Kĩ năng Phòng thủ khi đang ở Giải Phóng Xiềng Xích - Đắm Chìm Sáng Tạo nếu đồng minh có HP từ 70% trở xuống và không có Phòng thủ chi viện"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10614",
+      "content": "Dùng Kĩ năng Phòng thủ nếu đồng minh có HP từ 70% trở xuống và không có Phòng thủ chi viện"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10615",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu có dưới 5 Hơi thở và không kẻ địch nào có Khống chế [Hong Lu]"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10711",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu Hong Lu Văn phòng Full-Stop có thể Hỗ trợ và đơn vị này không có Tập trung【Bắn tỉa】"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10808",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu một trong hai đồng minh kế cận có SP từ 35 trở xuống"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10811",
+      "content": "Dùng Kĩ năng Phòng thủ nếu một trong 2 đồng minh Hội Hắc Vân có Tốc độ cao nhất có HP từ 70% trở xuống và không đồng minh nào có Tăng Uy lực Phòng thủ"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10815",
+      "content": "Dùng Kĩ năng Phòng thủ nếu đồng minh có HP từ 70% trở xuống và không có Phòng thủ chi viện"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10911",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu một đồng minh khác có 3+ Xuất huyết"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10917",
+      "content": "Dùng Kĩ năng Phòng thủ nếu đơn vị này hoặc một trong 2 đồng minh có tỉ lệ HP thấp nhất có HP từ 70% trở xuống và không có Khiên"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10410",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu Phản đòn của đơn vị này sẽ cho dưới 7 Hồng Nhãn hoặc Sám hối"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11116",
+      "content": "Dùng Kĩ năng Phòng thủ nếu đồng minh có HP từ 70% trở xuống và không có Phòng thủ chi viện"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10316",
+      "content": "Dùng Kĩ năng Phòng thủ nếu kẻ địch tấn công có 4+ Nêm - Sinclair"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11017",
+      "content": "Dùng Kĩ năng Phòng thủ nếu kẻ địch tấn công có 4+ Nêm - Don Quixote"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10617",
+      "content": "Nếu đơn vị này có Thời gian Lắng nghe, dùng Kĩ năng Phòng thủ khi bị tấn công. Nếu không, dùng Kĩ năng Phòng thủ nếu đồng minh có HP từ 70% trở xuống và không có Phòng thủ chi viện"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10717",
+      "content": "Khi bị tấn công, dùng Kĩ năng Phòng thủ nếu HP của đơn vị này từ 50% trở lên"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10117",
+      "content": "Dùng Kĩ năng Phòng thủ nếu kẻ địch tấn công có \"Quy tắc: Cấm Nhắm vào Kĩ năng Phòng thủ\""
+    },
+    {
+      "id": "limtochess_defense_identity_condition_11217",
+      "content": "Dùng Kĩ năng Phòng thủ nếu không đồng minh nào có Tơ Ràng buộc"
+    },
+    {
+      "id": "limtochess_defense_identity_retreat_support",
+      "content": "Khi có thể Rút lui nhờ hiệu ứng Hỗ trợ của Ishmael"
+    },
+    {
+      "id": "limtochess_defense_identity_fallback",
+      "content": "Khi đáp ứng điều kiện riêng của Bản sắc"
+    },
+    {
+      "id": "limtochess_event_choice_tag_gain",
+      "content": "Nhận"
+    },
+    {
+      "id": "limtochess_event_choice_tag_cost",
+      "content": "Hậu quả"
+    },
+    {
+      "id": "limtochess_buildpower_band_low",
+      "content": "Rủi ro"
+    },
+    {
+      "id": "limtochess_buildpower_band_fit",
+      "content": "Vừa sức"
+    },
+    {
+      "id": "limtochess_buildpower_band_high",
+      "content": "Dễ"
+    },
+    {
+      "id": "limtochess_buildpower_penalty_hint",
+      "content": "Xem Chi tiết Hình phạt"
+    },
+    {
+      "id": "limtochess_buildpower_range",
+      "content": "{0}~{1}"
+    },
+    {
+      "id": "limtochess_packselect_cap_title",
+      "content": "Đội hình Đầy"
+    },
+    {
+      "id": "limtochess_packselect_cap_desc",
+      "content": "Phải loại 1 Bản sắc khỏi Đội hình để chiêu mộ"
+    },
+    {
+      "id": "limtochess_egoreplace_sync_label",
+      "content": "Dệt Tơ"
+    },
+    {
+      "id": "limtochess_report_to_formation_retry",
+      "content": "Đổi Đội hình và Thử lại"
+    },
+    {
+      "id": "limtochess_rest_generic_short",
+      "content": "Không đủ Mảnh Dùng chung."
+    },
+    {
+      "id": "limtochess_lobby_run_level",
+      "content": "Cấp Bản sắc {0}"
+    },
+    {
+      "id": "limtochess_packselect_boss_reward",
+      "content": "Phần thưởng Đánh bại Boss"
+    },
+    {
+      "id": "limtochess_packselect_slot_reroll_identity",
+      "content": "Làm mới"
+    },
+    {
+      "id": "limtochess_packselect_slot_reroll_ego",
+      "content": "Làm mới"
+    },
+    {
+      "id": "limtochess_packselect_slot_reroll_used",
+      "content": "Đã làm mới"
+    },
+    {
+      "id": "limtochess_packselect_sync_keep",
+      "content": "Giữ bậc Đồng bộ {0}"
+    },
+    {
+      "id": "limtochess_roominfo_list_event_skip_head",
+      "content": "Nếu không chọn"
+    },
+    {
+      "id": "limtochess_packselect_title_event_reward",
+      "content": "Phần thưởng Sự kiện"
+    },
+    {
+      "id": "limtochess_ink_start_reroll_caption",
+      "content": "Lượt làm mới Còn lại"
+    },
+    {
+      "id": "limtochess_packselect_title_normal_reward",
+      "content": "Phần thưởng Hoàn thành Trận Thường"
+    },
+    {
+      "id": "limtochess_packselect_title_elite_reward",
+      "content": "Phần thưởng Hoàn thành Trận Tinh nhuệ"
+    },
+    {
+      "id": "limtochess_part_focus_6011_pole_broken",
+      "content": "Cột Điện Đã bị phá hủy"
+    },
+    {
+      "id": "limtochess_part_focus_6011_pole_failed",
+      "content": "Phá hủy Cột Điện thất bại"
+    },
+    {
+      "id": "limtochess_part_focus_6011_pole_imminent",
+      "content": "Tia Sét Đỏ Sắp tới"
+    },
+    {
+      "id": "limtochess_report_axis_round",
+      "content": "L{0}"
+    },
+    {
+      "id": "limtochess_packselect_toggle_replace_identity",
+      "content": "Thay Bản sắc"
+    },
+    {
+      "id": "limtochess_packselect_toggle_replace_ego",
+      "content": "Thay thế E.G.O"
+    },
+    {
+      "id": "limtochess_ink_start_ego_resource_help",
+      "content": "Tài nguyên E.G.O không được chuyển giữa các trận. Đầu mỗi trận, bạn nhận Tài nguyên E.G.O dựa trên đội hình hiện tại.\n\nVới mỗi Thuộc tính, bạn nhận một nửa tổng số Kĩ năng thuộc tính đó của toàn bộ Bản sắc trong đội hình, kể cả Bản sắc Dự bị (làm tròn xuống).\n · Kĩ năng 1, Kĩ năng 2 và Kĩ năng 3 lần lượt được tính là 3, 2 và 1.\n · Kĩ năng Phòng thủ không được tính."
+    },
+    {
+      "id": "limtochess_pass_weekly_max_limit",
+      "content": "Giới hạn EXP Vé Hằng tuần"
+    },
+    {
+      "id": "limtochess_beta_desc_at_all",
+      "content": "※ Trong thời gian BETA—Hệ thống chơi và hình ảnh của chế độ Dựng Sơ đồ có thể thay đổi."
+    },
+    {
+      "id": "limtochess_buildpower_line_change",
+      "content": "Sức mạnh Dựng Sơ đồ {0} → {1} ({2})"
+    },
+    {
+      "id": "limtochess_buildpower_line_range",
+      "content": "Sức mạnh Dựng Sơ đồ {0} → {1} ~ {2}"
+    },
+    {
+      "id": "limtochess_buildpower_roster_drop",
+      "content": "Sức mạnh Dựng Sơ đồ nếu loại: {0}"
+    },
+    {
+      "id": "limtochess_buildpower_roster_result_pending",
+      "content": "Sức mạnh Dựng Sơ đồ: {0} sau chiêu mộ → ? sau khi loại"
+    },
+    {
+      "id": "limtochess_buildpower_roster_result",
+      "content": "Sức mạnh Dựng Sơ đồ: {0} sau chiêu mộ → {1} sau khi loại ({2})"
+    },
+    {
+      "id": "limtochess_buildpower_roster_now",
+      "content": "Hiện tại: {0}"
+    },
+    {
+      "id": "limtochess_event_effect_final_boss_weakness",
+      "content": "Boss Cuối → {0} {1}"
+    },
+    {
+      "id": "limtochess_event_boss_hidden_name",
+      "content": "???"
+    },
+    {
+      "id": "limtochess_event_boss_weakness_jun",
+      "content": "[Đề xuất: Trảm kích · Phàm ăn · Ngạo mạn]"
+    },
+    {
+      "id": "limtochess_event_boss_weakness_ricardo",
+      "content": "[Đề xuất: Đập · Lười biếng · Đố kỵ]"
+    },
+    {
+      "id": "limtochess_event_boss_weakness_cleaners",
+      "content": "[Đề xuất: Đâm · Sắc dục · Ngạo mạn]"
+    },
+    {
+      "id": "limtochess_event_boss_weakness_alley",
+      "content": "[Đề xuất: Đập · Lười biếng · Ngạo mạn]"
+    },
+    {
+      "id": "limtochess_event_boss_weakness_blackcloud",
+      "content": "[Đề xuất: Trảm kích · Ngạo mạn]"
+    },
+    {
+      "id": "limtochess_event_boss_weakness_leruse",
+      "content": "[Đề xuất: Trảm kích · Phàm ăn]"
+    },
+    {
+      "id": "limtochess_egoaim_part_hold",
+      "content": "Rê chuột để mở Chọn Bộ phận"
+    },
+    {
+      "id": "limtochess_egoaim_part_picking",
+      "content": "Đang chọn Bộ phận"
+    },
+    {
+      "id": "limtochess_egoaim_part_closing",
+      "content": "Đang đóng Chọn Bộ phận"
+    },
+    {
+      "id": "limtochess_egoaim_part_cancel",
+      "content": "Đóng"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_CLEAR",
+      "content": "Hoàn thành"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_BOSS",
+      "content": "Boss"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_DECK",
+      "content": "Đội hình"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_COMPLETION",
+      "content": "Hoàn thiện"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_DECK_BUILDING",
+      "content": "Dựng Sơ đồ"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_HARDSHIP",
+      "content": "Trở ngại"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001001",
+      "content": "Hoàn thành Trận Boss Sơ đồ 1"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001002",
+      "content": "Hoàn thành Trận Boss Sơ đồ 2"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001003",
+      "content": "Hoàn thành Trận Boss Sơ đồ 3 {0} lần (lũy kế)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001005",
+      "content": "Hoàn thành Trận Boss Sơ đồ 4 {0} lần (lũy kế)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001008",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 {0} lần (lũy kế)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001012",
+      "content": "Hoàn thành Trận Tinh nhuệ {0} lần (lũy kế)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001013",
+      "content": "Hoàn thành Trận Boss Sơ đồ {0} lần (lũy kế)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002001",
+      "content": "Đánh bại Boss Cuối Jun"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002002",
+      "content": "Đánh bại Boss Cuối xuất hiện khi chọn \"Tiếng nhạc vọng lại từ đâu đó. Giai điệu bắt tai đấy.\" trong sự kiện lựa chọn"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002003",
+      "content": "Đánh bại Boss Cuối xuất hiện khi chọn \"Bóng tối đang bao quanh tôi. Tốt nhất nên lấy PDA ra xem giờ.\" trong sự kiện lựa chọn"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002004",
+      "content": "Đánh bại Boss Cuối xuất hiện khi chọn \"Tiếng thứ gì đó đang sủa...\" trong sự kiện lựa chọn"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002005",
+      "content": "Đánh bại Boss Cuối xuất hiện khi chọn \"Chém xuyên đám mây tích.\" trong sự kiện lựa chọn"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002006",
+      "content": "Đánh bại Boss Cuối xuất hiện khi chọn \"Đi theo tiếng hát ru.\" trong sự kiện lựa chọn"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003001",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với 8+ Bản sắc có từ khóa Bỏng trong Đội hình"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003002",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với 8+ Bản sắc có từ khóa Xuất huyết trong Đội hình"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003003",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với 8+ Bản sắc có từ khóa Chấn động trong Đội hình"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003004",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với 8+ Bản sắc có từ khóa Vết rách trong Đội hình"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003005",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với 8+ Bản sắc có từ khóa Trầm luân trong Đội hình"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003006",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với 8+ Bản sắc có từ khóa Hơi thở trong Đội hình"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003007",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với 8+ Bản sắc có từ khóa Sạc trong Đội hình"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003008",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với 8+ Bản sắc có 2+ Kĩ năng Trảm kích"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003009",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với 8+ Bản sắc có 2+ Kĩ năng Đâm"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003010",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với 8+ Bản sắc có 2+ Kĩ năng Đập"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003011",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với 6+ Bản sắc \"Công ty H\" trong Đội hình"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003012",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với 6+ Bản sắc \"Nhà Nhện\" trong Đội hình"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003013",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với 6+ Bản sắc \"Kiếm Khế\" trong Đội hình"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003014",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với 6+ Bản sắc \"Sisyphe\" trong Đội hình"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003015",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với 4+ Bản sắc \"La Mancha Land\" trong Đội hình"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003016",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với 4+ Bản sắc \"Ngón Cái\" trong Đội hình"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003017",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với 3+ Bản sắc \"Ngón Trỏ\" trong Đội hình"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003018",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với 6+ Bản sắc \"Ngón Giữa\" trong Đội hình"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003019",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với 4+ Bản sắc \"Ngón Áp Út\" trong Đội hình"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003020",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với 3+ Bản sắc \"Văn phòng Bình minh\" trong Đội hình"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003021",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với 3+ Bản sắc \"Văn phòng Nêm\" trong Đội hình"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003022",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 {0} lần trong các lượt bắt đầu bằng Đội hình Ngẫu nhiên"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003025",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với Đội hình Tự chọn mà mọi Bản sắc khởi đầu đều có Chi phí từ 3 trở xuống"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003026",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với Sức mạnh Dựng Sơ đồ thấp hơn mức Đề xuất"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003027",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với Sức mạnh Dựng Sơ đồ 800+"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003028",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với Sức mạnh Dựng Sơ đồ 1,200+"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003029",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với Sức mạnh Dựng Sơ đồ 1,500+"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004001",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với 4+ Bản sắc Đồng bộ 4 trong Đội hình"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004002",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với 6+ Bản sắc Đồng bộ 4 trong Đội hình"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004003",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với 7+ Bản sắc Đồng bộ 4 trong Đội hình"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004004",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với 8+ Bản sắc Đồng bộ 4 trong Đội hình"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005001",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với một Bản sắc Yi Sang Đồng bộ 4 đã trang bị E.G.O ở mọi ô ZAYIN ~ WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005002",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với một Bản sắc Faust Đồng bộ 4 đã trang bị E.G.O ở mọi ô ZAYIN ~ WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005003",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với một Bản sắc Don Quixote Đồng bộ 4 đã trang bị E.G.O ở mọi ô ZAYIN ~ WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005004",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với một Bản sắc Ryōshū Đồng bộ 4 đã trang bị E.G.O ở mọi ô ZAYIN ~ WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005005",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với một Bản sắc Meursault Đồng bộ 4 đã trang bị E.G.O ở mọi ô ZAYIN ~ WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005006",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với một Bản sắc Hong Lu Đồng bộ 4 đã trang bị E.G.O ở mọi ô ZAYIN ~ WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005007",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với một Bản sắc Heathcliff Đồng bộ 4 đã trang bị E.G.O ở mọi ô ZAYIN ~ WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005008",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với một Bản sắc Ishmael Đồng bộ 4 đã trang bị E.G.O ở mọi ô ZAYIN ~ WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005009",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với một Bản sắc Rodion Đồng bộ 4 đã trang bị E.G.O ở mọi ô ZAYIN ~ WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005010",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với một Bản sắc Sinclair Đồng bộ 4 đã trang bị E.G.O ở mọi ô ZAYIN ~ WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005011",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với một Bản sắc Outis Đồng bộ 4 đã trang bị E.G.O ở mọi ô ZAYIN ~ WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005012",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 với một Bản sắc Gregor Đồng bộ 4 đã trang bị E.G.O ở mọi ô ZAYIN ~ WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006001",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 khi có Trở ngại"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006002",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 khi có Biến dạng Sơ đồ của Sơ đồ 5"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006003",
+      "content": "Hoàn thành Trận Boss Sơ đồ 5 khi có Trở ngại và Biến dạng Sơ đồ của Sơ đồ 5"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006004",
+      "content": "Hoàn thành đến Trận Boss Sơ đồ 5 mà không thử lại"
+    },
+    {
+      "id": "limtochess_pass_level_up_popup_title",
+      "content": "Tăng cấp Vé"
+    },
+    {
+      "id": "limtochess_pass_level_up_popup_name",
+      "content": "Vé Dựng Sơ đồ"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel",
+      "content": "Đối kháng"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel_rate",
+      "content": "Đối kháng {0}%"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel_predicted",
+      "content": "Có thể Đối kháng"
+    },
+    {
+      "id": "limtochess_egobar_hint_onesided",
+      "content": "Một chiều"
+    },
+    {
+      "id": "limtochess_egobar_hint_auto_target",
+      "content": "Tự động"
+    },
+    {
+      "id": "limtochess_ink_pass_tab_mission",
+      "content": "Thành tựu"
+    },
+    {
+      "id": "limtochess_egobar_notice_lack_item",
+      "content": "+{1} {0}"
+    },
+    {
+      "id": "limtochess_roominfo_retry_label",
+      "content": "Lượt thử lại"
+    },
+    {
+      "id": "limtochess_roominfo_retry_count",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_bossreward_pack_grade_badge",
+      "content": "{0}-{1}"
+    },
+    {
+      "id": "limtochess_bossreward_pack_sinner_joined",
+      "content": "Trong Đội hình"
+    },
+    {
+      "id": "limtochess_ending_skip",
+      "content": "BỎ QUA"
+    },
+    {
+      "id": "limtochess_rerollrate_title",
+      "content": "Tỉ lệ Làm mới"
+    },
+    {
+      "id": "limtochess_rerollrate_desc",
+      "content": "Dưới đây là tỉ lệ xuất hiện khi Làm mới Bản sắc & E.G.O.\nTỉ lệ đã được làm tròn xuống đến chữ số thập phân thứ 2; tổng tỉ lệ thực tế là 100%."
+    },
+    {
+      "id": "limtochess_rerollrate_head_rate",
+      "content": "Tỉ lệ"
+    },
+    {
+      "id": "limtochess_map_hardship_run_notice",
+      "content": "※ Trở ngại sẽ áp dụng cho mọi Cuộc gặp trong lượt Dựng Sơ đồ này."
+    },
+    {
+      "id": "limtochess_map_levelup_title",
+      "content": "TĂNG CẤP"
+    },
+    {
+      "id": "limtochess_map_levelup_card_gain",
+      "content": "Cấp +{0}"
+    },
+    {
+      "id": "limtochess_rerollrate_head_ego",
+      "content": "Bậc E.G.O"
+    },
+    {
+      "id": "limtochess_rerollrate_head_cost",
+      "content": "Chi phí Bản sắc"
+    },
+    {
+      "id": "limtochess_report_attempt_no",
+      "content": "#{0}"
+    },
+    {
+      "id": "limtochess_report_attempt_title",
+      "content": "Thử lại"
+    },
+    {
+      "id": "limtochess_battle_dealmeter_title",
+      "content": "Hiển thị thanh Sát thương Gây ra"
+    },
+    {
+      "id": "limtochess_battleprep_exit",
+      "content": "Thoát"
+    },
+    {
+      "id": "limtochess_confirm_replace_accept",
+      "content": "Thay thế"
+    },
+    {
+      "id": "limtochess_confirm_replace_decline",
+      "content": "Không thay thế"
+    },
+    {
+      "id": "limtochess_tempt_roll_count",
+      "content": "Lượt gieo Xúc xắc"
+    }
+  ]
+}

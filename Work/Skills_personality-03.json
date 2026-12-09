@@ -3693,6 +3693,371 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1031601,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Va Chạm",
+          "desc": "[WhenUse] Nhận 3 [Breath]\n[ComboSkill]: Khi Cộng hưởng với Kĩ năng của Fixer Sinclair thuộc <noparse>Wedge Office</noparse>, nhận các hiệu ứng sau (1 lần mỗi lượt):\n- [WhenUse] Sức mạnh Đối kháng +1\n- [WhenUse] Nhận 1 [BattleFieldKnow]\n- [WhenUse] Tái sử dụng đồng xu cuối cùng 1 lần\n[WinDuel] Nhận 1 [PenetrateDamageUp] vào lượt tiếp theo (1 lần mỗi lượt)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Vibration]"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Gây 1 [WedgeMarkGreen]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Va Chạm",
+          "desc": "<style=\"highlight\">[WhenUse] Với mỗi 4 tổng (Sức mạnh [Breath] của bản thân + Sức mạnh [Vibration] của mục tiêu), Sức mạnh Cuối cùng +1 (Tối đa 2)</style>\n[WhenUse] Nhận <style=\"highlight\">4</style> [Breath]\n[ComboSkill]: Khi Cộng hưởng với Kĩ năng của Fixer Sinclair thuộc <noparse>Wedge Office</noparse>, nhận các hiệu ứng sau (1 lần mỗi lượt):\n- [WhenUse] Sức mạnh Đối kháng +<style=\"highlight\">2</style>\n- [WhenUse] Nhận 1 [BattleFieldKnow]\n- [WhenUse] Tái sử dụng đồng xu cuối cùng 1 lần\n[WinDuel] Nhận 1 [PenetrateDamageUp] vào lượt tiếp theo (1 lần mỗi lượt)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây <style=\"highlight\">2</style> [Vibration]"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Gây 1 [WedgeMarkGreen]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Va Chạm",
+          "desc": "[WhenUse] Với mỗi 4 tổng (Sức mạnh [Breath] của bản thân + Sức mạnh [Vibration] của mục tiêu), Sức mạnh Cuối cùng +1 (Tối đa <style=\"highlight\">3</style>)\n[WhenUse] Nhận 4 [Breath]\n[ComboSkill]: Khi Cộng hưởng với Kĩ năng của Fixer Sinclair thuộc <noparse>Wedge Office</noparse>, nhận các hiệu ứng sau (1 lần mỗi lượt):\n- [WhenUse] Sức mạnh Đối kháng +2\n- [WhenUse] Nhận 1 [BattleFieldKnow]\n- [WhenUse] Tái sử dụng đồng xu cuối cùng 1 lần\n[WinDuel] Nhận 1 [PenetrateDamageUp] vào lượt tiếp theo (1 lần mỗi lượt)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [Vibration]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Gây 1 [WedgeMarkGreen]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1031602,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Đánh Vào Sơ Hở",
+          "desc": "[WhenUse] Nhận 2 [Breath]\n[WinDuel] Gây 1 [Vibration], sau đó kích hoạt [VibrationExplosion]; Số lượng [Vibration] của mục tiêu giảm 1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận 1 [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [Vibration] tăng thêm 2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Đánh Vào Sơ Hở",
+          "desc": "<style=\"highlight\">[WhenUse] Với mỗi 4 tổng (Sức mạnh [Breath] của bản thân + Sức mạnh [Vibration] của mục tiêu), Sức mạnh Cuối cùng +1 (Tối đa 2)</style>\n[WhenUse] Nhận <style=\"highlight\">3</style> [Breath]\n[WinDuel] Gây 1 [Vibration], sau đó kích hoạt [VibrationExplosion]; Số lượng [Vibration] của mục tiêu giảm 1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận <style=\"highlight\">2</style> [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">[OnStartCoin] Với mỗi [BattleFieldKnow] trên bản thân, đồng xu này nhận Sức mạnh Cuối cùng +1 (Tối đa 4)</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [Vibration] tăng thêm 2<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Đánh Vào Sơ Hở",
+          "desc": "[WhenUse] Với mỗi 4 tổng (Sức mạnh [Breath] của bản thân + Sức mạnh [Vibration] của mục tiêu), Sức mạnh Cuối cùng +1 (Tối đa <style=\"highlight\">3</style>)\n[WhenUse] Nhận 3 [Breath]\n[WinDuel] Gây 1 [Vibration], sau đó kích hoạt [VibrationExplosion]; Số lượng [Vibration] của mục tiêu giảm 1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận 2 [Breath]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnStartCoin] Với mỗi [BattleFieldKnow] trên bản thân, đồng xu này nhận Sức mạnh Cuối cùng +1 (Tối đa 4)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [Vibration] tăng thêm 2<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1031603,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Quét Thương",
+          "desc": "[WhenUse] Nếu tổng (Sức mạnh [Breath] của bản thân + Sức mạnh [Vibration] của mục tiêu) từ 6 trở lên, Sức mạnh Đồng xu +1\n[WhenUse] Nhận 2 [Breath]\n[ComboSkill]: Khi Cộng hưởng với Kĩ năng của Fixer Sinclair thuộc <noparse>Wedge Office</noparse>, nhận các hiệu ứng sau (1 lần mỗi lượt):\n- [WhenUse] Sức mạnh Đối kháng +1\n- [WhenUse] Nhận 1 [BattleFieldKnow]\n- [WhenUse] Sát thương +20%\n[WinDuel] Gây 2 [Vibration], sau đó kích hoạt [VibrationExplosion]; Số lượng [Vibration] của mục tiêu giảm 1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận 4 [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [Vibration] tăng thêm 3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Nếu mục tiêu đang ở trạng thái [Switch_Vibration] hoặc [FusionVibration], Sát thương +20%"
+                },
+                {
+                  "desc": "[OnStartCoin] Với mỗi [BattleFieldKnow] trên bản thân, đồng xu này nhận Sức mạnh Cuối cùng +1 (Tối đa 4)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nếu mục tiêu không ở trạng thái [Switch_Vibration], kích hoạt [Switch_Vibration] sang [VibrationCollapse]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion]; sau đó, Số lượng [Vibration] của mục tiêu giảm 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Quét Thương",
+          "desc": "[WhenUse] Nếu tổng (Sức mạnh [Breath] của bản thân + Sức mạnh [Vibration] của mục tiêu) từ 6 trở lên, Sức mạnh Đồng xu +1\n[WhenUse] Nhận 2 [Breath]\n[ComboSkill]: Khi Cộng hưởng với Kĩ năng của Fixer Sinclair thuộc <noparse>Wedge Office</noparse>, nhận các hiệu ứng sau (1 lần mỗi lượt):\n- [WhenUse] Sức mạnh Đối kháng +<style=\"highlight\">3</style>\n- [WhenUse] Nhận 1 [BattleFieldKnow]\n- [WhenUse] Sát thương +<style=\"highlight\">40</style>%\n[WinDuel] Gây 2 [Vibration], sau đó kích hoạt [VibrationExplosion]; Số lượng [Vibration] của mục tiêu giảm 1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận 4 [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [Vibration] tăng thêm 3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Nếu mục tiêu đang ở trạng thái [Switch_Vibration] hoặc [FusionVibration], Sát thương +<style=\"highlight\">30</style>%"
+                },
+                {
+                  "desc": "[OnStartCoin] Với mỗi [BattleFieldKnow] trên bản thân, đồng xu này nhận Sức mạnh Cuối cùng +1 (Tối đa 4)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nếu mục tiêu không ở trạng thái [Switch_Vibration], kích hoạt [Switch_Vibration] sang [VibrationCollapse]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion]; sau đó, Số lượng [Vibration] của mục tiêu giảm 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1031604,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Điều Hòa Hơi Thở",
+          "desc": "[WhenUse] Nếu Sức mạnh [Breath] từ 6 trở lên, Sức mạnh Đồng xu +1\n[OnSucceedEvade] Nhận 1 [Breath] (3 lần mỗi lượt)\n[OnBattleEnd] Nếu đơn vị này không nhận được [BattleFieldKnow] từ hiệu ứng Kĩ năng trong lượt này, nhận 1 [BattleFieldKnow] (1 lần mỗi lượt)",
+          "coinlist": [
+            {}
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Điều Hòa Hơi Thở",
+          "desc": "<style=\"highlight\">[StartBattle] Nếu mục tiêu có từ 4 [WedgeMarkGreen] trở lên, thay vào đó kích hoạt \"Thương Của Ta Sẽ Xuyên Thấu Ngươi, Không Chệch Đi!\" (1 lần mỗi lượt; có thể kích hoạt cho tấn công một chiều)</style>\n[WhenUse] Nếu Sức mạnh [Breath] từ 6 trở lên, Sức mạnh Đồng xu +1\n[OnSucceedEvade] Nhận <style=\"highlight\">2</style> [Breath] (3 lần mỗi lượt)\n[OnBattleEnd] Nếu đơn vị này không nhận được [BattleFieldKnow] từ hiệu ứng Kĩ năng trong lượt này, nhận 1 [BattleFieldKnow] (1 lần mỗi lượt)",
+          "coinlist": [
+            {}
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Điều Hòa Hơi Thở",
+          "desc": "[StartBattle] Nếu mục tiêu có từ 4 [WedgeMarkGreen] trở lên, thay vào đó kích hoạt \"Thương Của Ta Sẽ Xuyên Thấu Ngươi, Không Chệch Đi!\" (1 lần mỗi lượt; có thể kích hoạt cho tấn công một chiều)\n[WhenUse] Nếu Sức mạnh [Breath] từ 6 trở lên, Sức mạnh Đồng xu +1\n[OnSucceedEvade] Nhận 2 [Breath] (3 lần mỗi lượt)\n<style=\"highlight\">[OnSucceedEvade] Nhận 1 [Agility] vào lượt tiếp theo (1 lần mỗi lượt)</style>\n[OnBattleEnd] Nếu đơn vị này không nhận được [BattleFieldKnow] từ hiệu ứng Kĩ năng trong lượt này, nhận 1 [BattleFieldKnow] (1 lần mỗi lượt)",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1031605,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Thương Của Ta Sẽ Xuyên Thấu Ngươi, Không Chệch Đi!",
+          "desc": "Kĩ năng này được tính là Kĩ năng Tấn công ngay cả khi kích hoạt thay cho Kĩ năng Phòng thủ; kĩ năng này không bị ảnh hưởng bởi các hiệu ứng thay đổi Uy lực Phòng thủ, mà thay vào đó chịu ảnh hưởng của các hiệu ứng thay đổi Uy lực Tấn công\nVới mỗi 2 [WedgeMarkGreen] trên mục tiêu, Sức mạnh Đối kháng +1 (Tối đa 4)\n[WhenUse] Nếu tổng (Sức mạnh [Breath] của bản thân + Sức mạnh [Vibration] của mục tiêu) từ 6 trở lên, Sức mạnh Đồng xu +1\n[WhenUse] Nhận 2 [Breath]\n[ComboSkill]: Khi Cộng hưởng với Kĩ năng của Fixer Sinclair thuộc <noparse>Wedge Office</noparse>, nhận các hiệu ứng sau (1 lần mỗi lượt):\n- [WhenUse] Sức mạnh Đối kháng +1\n- [WhenUse] Nhận 1 [BattleFieldKnow]\n- [WhenUse] Sát thương +30%\n[WinDuel] Gây 4 [Vibration], sau đó kích hoạt [VibrationExplosion]\n[EndSkill] Xóa toàn bộ [WedgeMarkGreen] trên mục tiêu\n[EndSkill] Bản sắc Outis Đại diện <noparse>Wedge Office</noparse> đồng minh nhận 3 [ComboWedge]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nhận 4 [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [Vibration] tăng thêm 3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Sát thương chí mạng +20%",
+                  "summary": "Sát thương khi chí mạng tăng thêm"
+                },
+                {
+                  "desc": "Sát thương +(40 / Kháng Đâm của mục tiêu)% (Tối đa 80%; làm tròn xuống)",
+                  "summary": "Kháng Đâm của mục tiêu càng thấp, sát thương gây ra càng cao"
+                },
+                {
+                  "desc": "Nếu mục tiêu đang ở trạng thái [Switch_Vibration] hoặc [FusionVibration], Sát thương +30%",
+                  "summary": "Sát thương +30%"
+                },
+                {
+                  "desc": "[OnStartCoin] Với mỗi [BattleFieldKnow] trên bản thân, đồng xu này nhận Sức mạnh Cuối cùng +2 (Tối đa 8)",
+                  "summary": "[OnStartCoin] Nhận Sức mạnh Cuối cùng dựa trên [BattleFieldKnow]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nếu mục tiêu không ở trạng thái [Switch_Vibration], kích hoạt [Switch_Vibration] sang [VibrationCollapse]",
+                  "summary": "[OnSucceedAttack] Kích hoạt [Switch_Vibration] sang [VibrationCollapse]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây sát thương Đâm bằng ([WedgeMarkGreen] trên mục tiêu x 7)% sát thương cuối cùng của đồng xu này (Tối đa 56%)",
+                  "summary": "[OnSucceedAttack] Gây sát thương Đâm dựa trên [WedgeMarkGreen] trên mục tiêu"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion] 2 lần; sau đó, Số lượng [Vibration] của mục tiêu giảm 2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Thương Của Ta Sẽ Xuyên Thấu Ngươi, Không Chệch Đi!",
+          "desc": "Kĩ năng này được tính là Kĩ năng Tấn công ngay cả khi kích hoạt thay cho Kĩ năng Phòng thủ; kĩ năng này không bị ảnh hưởng bởi các hiệu ứng thay đổi Uy lực Phòng thủ, mà thay vào đó chịu ảnh hưởng của các hiệu ứng thay đổi Uy lực Tấn công\nVới mỗi 2 [WedgeMarkGreen] trên mục tiêu, Sức mạnh Đối kháng +1 (Tối đa 4)\n[WhenUse] Nếu tổng (Sức mạnh [Breath] của bản thân + Sức mạnh [Vibration] của mục tiêu) từ 6 trở lên, Sức mạnh Đồng xu +1\n[WhenUse] Nhận 2 [Breath]\n[ComboSkill]: Khi Cộng hưởng với Kĩ năng của Fixer Sinclair thuộc <noparse>Wedge Office</noparse>, nhận các hiệu ứng sau (1 lần mỗi lượt):\n- [WhenUse] Sức mạnh Đối kháng +<style=\"highlight\">3</style>\n- [WhenUse] Nhận 1 [BattleFieldKnow]\n- [WhenUse] Sát thương +<style=\"highlight\">50</style>%\n[WinDuel] Gây 4 [Vibration], sau đó kích hoạt [VibrationExplosion]\n[EndSkill] Xóa toàn bộ [WedgeMarkGreen] trên mục tiêu\n[EndSkill] Bản sắc Outis Đại diện <noparse>Wedge Office</noparse> đồng minh nhận 3 [ComboWedge]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nhận 4 [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [Vibration] tăng thêm 3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Sát thương chí mạng +<style=\"highlight\">40</style>%",
+                  "summary": "Sát thương khi chí mạng tăng thêm"
+                },
+                {
+                  "desc": "Sát thương +(40 / Kháng Đâm của mục tiêu)% (Tối đa 80%; làm tròn xuống)",
+                  "summary": "Kháng Đâm của mục tiêu càng thấp, sát thương gây ra càng cao"
+                },
+                {
+                  "desc": "Nếu mục tiêu đang ở trạng thái [Switch_Vibration] hoặc [FusionVibration], Sát thương +30%",
+                  "summary": "Sát thương +30%"
+                },
+                {
+                  "desc": "[OnStartCoin] Với mỗi [BattleFieldKnow] trên bản thân, đồng xu này nhận Sức mạnh Cuối cùng +2 (Tối đa 8)",
+                  "summary": "[OnStartCoin] Nhận Sức mạnh Cuối cùng dựa trên [BattleFieldKnow]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nếu mục tiêu không ở trạng thái [Switch_Vibration], kích hoạt [Switch_Vibration] sang [VibrationCollapse]",
+                  "summary": "[OnSucceedAttack] Kích hoạt [Switch_Vibration] sang [VibrationCollapse]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây sát thương Đâm bằng ([WedgeMarkGreen] trên mục tiêu x 7)% sát thương cuối cùng của đồng xu này (Tối đa 56%)",
+                  "summary": "[OnSucceedAttack] Gây sát thương Đâm dựa trên [WedgeMarkGreen] trên mục tiêu"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion] 2 lần; sau đó, Số lượng [Vibration] của mục tiêu giảm 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

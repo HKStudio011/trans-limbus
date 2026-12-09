@@ -2,8 +2,8 @@
   "dataList": [
     {
       "id": 9292,
-      "name": "Role Model",
-      "desc": "If there are 2 or more \"Fixer\" Identities in the Team Loadout, activate the following effect for 1 \"Fixer\" ally with the lattermost Deployment Order (excluding Backup units):\n- Upon entering the Encounter for the first time, gain [Emulation]\n\nTurn Start: Allied \"Fixer\" Identities heal 2 SP for every 2 allied \"Fixer\" Identities on the field\n\nIf there are 3 or more \"Fixer\" Identities of the same faction on the field, activate the following effect:\n- Base Attack Skills of allies that have [Emulation] deal +(# of \"Fixer\" allies on the field x 3)% damage (max 15%)\n\nIf there are 3 or more \"Fixer\" Identities of different factions on the field, activate the following effect:\n- On Base Attack Skill Use by an ally that has [Emulation], the said ally gains 1 [Enhancement] (2 times per turn)\n- On Hit using a Base Attack Skill by an ally that has [Emulation], inflict 1 [Vulnerable] (2 times per turn; in Focused Encounters, the Part)",
+      "name": "Hình mẫu",
+      "desc": "Nếu có từ 2 Bản sắc \"Fixer\" trở lên trong đội hình, kích hoạt hiệu ứng sau cho 1 đồng minh \"Fixer\" có thứ tự triển khai muộn nhất (không bao gồm nhân viên dự bị):\n- Khi lần đầu xuất hiện trong màn chơi, nhận [Emulation]\n\nKhi bắt đầu lượt: Bản sắc \"Fixer\" của đồng minh hồi 2 Tinh thần cho mỗi 2 Bản sắc \"Fixer\" của đồng minh trên chiến trường\n\nNếu trên chiến trường có từ 3 Bản sắc \"Fixer\" cùng phe trở lên, kích hoạt hiệu ứng sau:\n- Kĩ năng Tấn công cơ bản của đồng minh sở hữu [Emulation] gây sát thương +(số đồng minh \"Fixer\" trên chiến trường × 3)% (Tối đa 15%)\n\nNếu trên chiến trường có từ 3 Bản sắc \"Fixer\" thuộc các phe khác nhau trở lên, kích hoạt hiệu ứng sau:\n- Khi đồng minh sở hữu [Emulation] sử dụng Kĩ năng Tấn công cơ bản, đồng minh đó nhận 1 [Enhancement] (2 lần mỗi lượt)\n- Khi đồng minh sở hữu [Emulation] tấn công trúng đích bằng Kĩ năng Tấn công cơ bản, gây 1 [Vulnerable] (2 lần mỗi lượt; Trong Trận chiến tập trung thì tính theo bộ phận)",
       "simpleDesc": [
         {
           "abilityID": 9292,
@@ -13,89 +13,89 @@
     },
     {
       "id": 9293,
-      "name": "Carefully-selected Medicinal Herbs",
-      "desc": "Attack Skills additionally triggered by Skills that have the [ComboSkill] effect or triggered by allies' Skill / Passive effects deal +10% damage\n- Deal an additional +2% damage every time the above effect activates (max 10%)\n- For Skills that have the [ComboSkill] effect, gain 1 [AttackDmgUp] every time the said Skills are used (max 2 per Identity)\n- If the ally is a \"<noparse>Dawn Office</noparse>\" or \"<noparse>Wedge Office</noparse>\" Identity, the said ally gains 1 [Enhancement] (max 2 per Identity)",
+      "name": "Dược liệu tuyển chọn kĩ càng",
+      "desc": "Sát thương của Kĩ năng Tấn công được kích hoạt thêm bởi Kĩ năng có hiệu ứng [ComboSkill] hoặc bởi hiệu ứng Kĩ năng / Nội tại của đồng minh +10%\n- Mỗi lần hiệu ứng trên kích hoạt, gây thêm +2% sát thương (Tối đa 10%)\n- Với Kĩ năng có hiệu ứng [ComboSkill], mỗi lần sử dụng Kĩ năng đó nhận 1 [AttackDmgUp] (Tối đa 2 mỗi Bản sắc)\n- Nếu đồng minh là Bản sắc \"<noparse>Văn phòng Bình minh</noparse>\" hoặc \"<noparse>Văn phòng Nêm</noparse>\", đồng minh đó nhận 1 [Enhancement] (Tối đa 2 mỗi Bản sắc)",
       "simpleDesc": [
         {
           "abilityID": 9293,
-          "simpleDesc": "<noparse>Deal more damage</noparse>, gain [AttackDmgUp]. Gain [Enhancement] upon fulfilling conditions"
+          "simpleDesc": "<noparse>Gây nhiều sát thương hơn</noparse>, nhận [AttackDmgUp]. Khi thỏa mãn điều kiện thì nhận [Enhancement]"
         }
       ]
     },
     {
       "id": 9294,
-      "name": "Hollow Pride",
-      "desc": "Encounter Start: Apply [CursedBlessing] to 1 random ally\nThis E.G.O Gift changes into \"Pride of the Knight\" after 6 Encounter wins in which the Identity that has [CursedBlessing] survives\n{0}",
+      "name": "Niềm kiêu hãnh rỗng tuếch",
+      "desc": "Khi bắt đầu màn chơi: Gây [CursedBlessing] cho 1 đồng minh ngẫu nhiên\nSau khi thắng 6 trận mà Bản sắc sở hữu [CursedBlessing] còn sống sót, Quà tặng E.G.O này chuyển thành \"Niềm kiêu hãnh của Hiệp sĩ\"\n{0}",
       "simpleDesc": [
         {
           "abilityID": 9294,
-          "simpleDesc": "Apply [CursedBlessing]"
+          "simpleDesc": "Gây [CursedBlessing]"
         }
       ]
     },
     {
       "id": 9295,
-      "name": "Pride of the Knight",
-      "desc": "[Effects apply only to #1 Deployed Identity]\nRemove all Stagger thresholds\nEncounter Start: Apply [BeyondDespair]",
+      "name": "Niềm kiêu hãnh của Hiệp sĩ",
+      "desc": "[Hiệu ứng dành riêng cho Bản sắc ở vị trí số 1 trong đội hình]\nXóa toàn bộ Ngưỡng choáng\nKhi bắt đầu màn chơi: Gây [BeyondDespair]",
       "simpleDesc": [
         {
           "abilityID": 9295,
-          "simpleDesc": "Apply [BeyondDespair]"
+          "simpleDesc": "Gây [BeyondDespair]"
         }
       ]
     },
     {
       "id": 9296,
-      "name": "Sword Laced with Grief",
-      "desc": "Pierce Base Skills that inflict [Sinking] Potency, Count, or Unique [Sinking] gain Final Power +1\n\nOn Hit by an ally using a Skill, if target has -20 or lower SP, deal Gloom damage equal to [Sinking] Potency to target (once per Skill)\n- If the said Skill was a Pierce Skill, deal additional fixed damage equal to ([Sinking] Count on target / 2) (once per Skill)\n\n[Lobotomy E.G.O::<noparse>The Sword Sharpened with Tears</noparse> Rodion Exclusive Effect]\nOn Hit against an enemy using the final Coin of a Base Skill that consumes [Charge] and has 1 Atk Weight, deal Pride damage to all enemies equal to ([Charge] Potency consumed)% of final damage (including Unique [Charge])\n\n[<noparse>The Sword Sharpened with Tears</noparse> Hong Lu E.G.O Skill Exclusive Effect]\nE.G.O Skill Final Power +1",
+      "name": "Thanh kiếm thấm đẫm bi thương",
+      "desc": "Kĩ năng cơ bản hệ Đâm gây Cường độ, Số lượng [Sinking] hoặc [Sinking] đặc biệt nhận Sức mạnh Cuối cùng +1\n\nKhi đồng minh tấn công trúng đích bằng Kĩ năng, nếu mục tiêu có Tinh thần từ -20 trở xuống, gây sát thương U sầu lên mục tiêu bằng Cường độ [Sinking] (1 lần mỗi Kĩ năng)\n- Nếu Kĩ năng đó là Kĩ năng Đâm, gây thêm sát thương cố định bằng (Số lượng [Sinking] trên mục tiêu ÷ 2) (1 lần mỗi Kĩ năng)\n\n[Hiệu ứng dành riêng cho Lobotomy E.G.O::<noparse>Thanh Kiếm Mài Bằng Nước Mắt</noparse> Rodion]\nKhi trúng đích kẻ địch bằng Đồng xu cuối của Kĩ năng cơ bản tiêu hao [Charge] và có 1 Trọng lượng Tấn công, gây sát thương Ngạo mạn lên toàn bộ kẻ địch bằng (Cường độ [Charge] đã tiêu hao)% sát thương cuối cùng (bao gồm [Charge] đặc biệt)\n\n[Hiệu ứng dành riêng cho Kĩ năng E.G.O <noparse>Thanh Kiếm Mài Bằng Nước Mắt</noparse> của Hong Lu]\nSức mạnh Cuối cùng của Kĩ năng E.G.O +1",
       "simpleDesc": [
         {
           "abilityID": 9296,
-          "simpleDesc": "Skills gain Final Power, deal Gloom damage; if target has low SP, deal fixed damage"
+          "simpleDesc": "Kĩ năng nhận Sức mạnh Cuối cùng, gây sát thương U sầu; nếu mục tiêu có Tinh thần thấp thì gây sát thương cố định"
         }
       ]
     },
     {
       "id": 9297,
-      "name": "White Cravat",
-      "desc": "Turn Start: Activates when there are 3 or more \"<noparse>Wedge Office</noparse>\" Identities (counts Backup Identities)\n\n[<noparse>Wedge Office</noparse> Rep Outis Exclusive Effect]\n- Turn Start: If the condition above was met for the first time, gain 20 [ComboWedge]\n- Upon using \"Assume Wedge Formation\", \"... All units, engage for collision.\", \"The Wedge in the Wake of Dawnbreak\", gain 1 [ComboWedgeDawn] next turn (2 times per turn)\n- If \"Assume Wedge Formation\" was used, regain half of the consumed [ComboWedge] at the next Turn Start (once per turn, rounded down)",
+      "name": "Cà vạt trắng",
+      "desc": "Khi bắt đầu lượt: Kích hoạt khi có từ 3 Bản sắc \"<noparse>Văn phòng Nêm</noparse>\" trở lên (tính cả Bản sắc Dự bị)\n\n[Hiệu ứng dành riêng cho Đại diện <noparse>Văn phòng Nêm</noparse> Outis]\n- Khi bắt đầu lượt: Nếu lần đầu thỏa mãn điều kiện trên, nhận 20 [ComboWedge]\n- Khi sử dụng \"Triển khai Đội hình Nêm\", \"... Toàn quân, chuẩn bị va chạm.\", \"Nêm Xuyên Phá Sau Rạng Đông\", nhận 1 [ComboWedgeDawn] vào lượt tiếp theo (2 lần mỗi lượt)\n- Nếu đã sử dụng \"Triển khai Đội hình Nêm\", nhận lại một nửa [ComboWedge] đã tiêu hao vào lúc bắt đầu lượt tiếp theo (1 lần mỗi lượt, làm tròn xuống)",
       "simpleDesc": [
         {
           "abilityID": 9297,
-          "simpleDesc": "Gain [ComboWedge] or [ComboWedgeDawn]"
+          "simpleDesc": "Nhận [ComboWedge] hoặc [ComboWedgeDawn]"
         }
       ]
     },
     {
       "id": 9298,
-      "name": "Black Tricorne",
-      "desc": "In a Clash, inflict 2 [Vibration] on the enemy for every Clash (3 times per Skill)\n\nOn Crit by an ally using a Basic Attack Skill against enemies, if the main target has [Vibration], trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1 (once per Skill)\n- If the enemy is in [Switch_Vibration] state, deal +10% damage on Critical Hit\n- If the enemy is in [VibrationNesting] state, deal an additional +5% damage on Critical Hit for each type of <noparse>superposed</noparse> Unique [Vibration] (max 25%)",
+      "name": "Mũ ba sừng đen",
+      "desc": "Khi Đối kháng, gây 2 [Vibration] lên kẻ địch mỗi lần Đối kháng (3 lần mỗi Kĩ năng)\n\nKhi đồng minh gây Chí mạng bằng Kĩ năng Tấn công cơ bản lên kẻ địch, nếu mục tiêu chính có [Vibration], kích hoạt [VibrationExplosion]; sau đó giảm 1 Số lượng [Vibration] của mục tiêu (1 lần mỗi Kĩ năng)\n- Nếu kẻ địch đang ở trạng thái [Switch_Vibration], Sát thương Chí mạng +10%\n- Nếu kẻ địch đang ở trạng thái [VibrationNesting], Sát thương Chí mạng +5% thêm cho mỗi loại [Vibration] đặc biệt <noparse>chồng lên nhau</noparse> (Tối đa 25%)",
       "simpleDesc": [
         {
           "abilityID": 9298,
-          "simpleDesc": "In a Clash, inflict Tremor\nTrigger Tremor Burst when conditions are met, Skills deal more damage on Critical Hit"
+          "simpleDesc": "Khi Đối kháng, gây Chấn động\nKích hoạt Bộc phát Chấn động khi thỏa mãn điều kiện, Kĩ năng gây nhiều sát thương hơn khi Chí mạng"
         }
       ]
     },
     {
       "id": 9299,
-      "name": "Backup Body Adaptation Device",
-      "desc": "When triggering [VibrationExplosion] on enemies that have [VibrationCollapse], deal Sloth damage to each target equal to (each target's Defense Level reduction)% of the damage dealt (max 15%)",
+      "name": "Thiết bị thích ứng cơ thể dự phòng",
+      "desc": "Khi kích hoạt [VibrationExplosion] trên kẻ địch đang có [VibrationCollapse], gây sát thương Lười biếng lên mỗi mục tiêu bằng (mức giảm Cấp độ Phòng thủ của từng mục tiêu)% sát thương đã gây (Tối đa 15%)",
       "simpleDesc": [
         {
           "abilityID": 9299,
-          "simpleDesc": "Sloth damage"
+          "simpleDesc": "Sát thương Lười biếng"
         }
       ]
     },
     {
       "id": 9300,
-      "name": "Broken Spearhead",
-      "desc": "On Crit using a Pierce Base Attack Skill, inflict [EmbeddedSpearhead] on target at Attack End (once per turn per Identity; in Focused Encounters, the Parts)",
+      "name": "Mũi giáo gãy",
+      "desc": "Khi gây Chí mạng bằng Kĩ năng Tấn công cơ bản hệ Đâm, gây [EmbeddedSpearhead] lên mục tiêu khi kết thúc đòn tấn công (1 lần mỗi lượt cho mỗi Bản sắc; Trong Trận chiến tập trung thì tính theo bộ phận)",
       "simpleDesc": [
         {
           "abilityID": 9300,
-          "simpleDesc": "Inflict [EmbeddedSpearhead]"
+          "simpleDesc": "Gây [EmbeddedSpearhead]"
         }
       ]
     }

@@ -3142,6 +3142,433 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1071701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Sợi Dọc Nọ, Sợi Ngang Kia",
+          "desc": "[WhenUse] Nếu Số lượng [ChargeRougeAlly] của bản thân ít hơn 5, tiêu hao (2 x (5 - Số lượng [ChargeRougeAlly]))% HP để tăng Số lượng [ChargeRougeAlly] lên 5",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 4"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [Laceration] tăng thêm 3"
+                }
+              ]
+            },
+            {
+              "coindescs": []
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Sợi Dọc Nọ, Sợi Ngang Kia",
+          "desc": "<style=\"highlight\">Với mỗi 2 Cường độ [ChargeRougeAlly] trên bản thân, Sức mạnh Cuối cùng +1 (Tối đa 2)</style>\n[WhenUse] Nếu Số lượng [ChargeRougeAlly] của bản thân ít hơn 5, tiêu hao (2 x (5 - Số lượng [ChargeRougeAlly]))% HP để tăng Số lượng [ChargeRougeAlly] lên 5",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 4<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [Laceration] tăng thêm 3<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây [NiddlePinAlly] cho mục tiêu bằng số Tầng [NeedlekinAlly] trên bản thân<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)</style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Sợi Dọc Nọ, Sợi Ngang Kia",
+          "desc": "Với mỗi 2 Cường độ [ChargeRougeAlly] trên bản thân, Sức mạnh Cuối cùng +1 (Tối đa 2)\n[WhenUse] Nếu Số lượng [ChargeRougeAlly] của bản thân ít hơn 5, tiêu hao (2 x (5 - Số lượng [ChargeRougeAlly]))% HP để tăng Số lượng [ChargeRougeAlly] lên 5\n<style=\"highlight\">[WhenUse] Nếu mục tiêu có từ 6 [Laceration] trở lên, Sức mạnh Đồng xu +1</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 4<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [Laceration] tăng thêm 3<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây [NiddlePinAlly] cho mục tiêu bằng số Tầng [NeedlekinAlly] trên bản thân<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1071702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Mũi Chỉ! Mũi Chỉ! Mũi Chỉ!",
+          "desc": "[WhenUse] Nếu Số lượng [ChargeRougeAlly] của bản thân ít hơn 10, tiêu hao (2 x (10 - Số lượng [ChargeRougeAlly]))% HP để tăng Số lượng [ChargeRougeAlly] lên 10\n[WhenUse] Tiêu hao 7 Số lượng [ChargeRougeAlly] của bản thân để nhận Sức mạnh Cuối cùng +2",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 2"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 2"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 2"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Mũi Chỉ! Mũi Chỉ! Mũi Chỉ!",
+          "desc": "<style=\"highlight\">Với mỗi 2 Cường độ [ChargeRougeAlly] trên bản thân, Sức mạnh Cuối cùng +1 (Tối đa 2)</style>\n[WhenUse] Nếu Số lượng [ChargeRougeAlly] của bản thân ít hơn 10, tiêu hao (2 x (10 - Số lượng [ChargeRougeAlly]))% HP để tăng Số lượng [ChargeRougeAlly] lên 10\n[WhenUse] Tiêu hao 7 Số lượng [ChargeRougeAlly] của bản thân để nhận Sức mạnh Cuối cùng +2",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 2<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 2<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 2<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây [NiddlePinAlly] cho mục tiêu bằng số Tầng [NeedlekinAlly] trên bản thân<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)</style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Mũi Chỉ! Mũi Chỉ! Mũi Chỉ!",
+          "desc": "Với mỗi 2 Cường độ [ChargeRougeAlly] trên bản thân, Sức mạnh Cuối cùng +1 (Tối đa 2)\n[WhenUse] Nếu Số lượng [ChargeRougeAlly] của bản thân ít hơn 10, tiêu hao (2 x (10 - Số lượng [ChargeRougeAlly]))% HP để tăng Số lượng [ChargeRougeAlly] lên 10\n[WhenUse] Tiêu hao 7 Số lượng [ChargeRougeAlly] của bản thân để nhận Sức mạnh Cuối cùng +2\n<style=\"highlight\">[WhenUse] Nếu mục tiêu có từ 6 [Laceration] trở lên, Sức mạnh Đồng xu +1</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 2<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 2<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 2<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây [NiddlePinAlly] cho mục tiêu bằng số Tầng [NeedlekinAlly] trên bản thân<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Với mỗi Tầng [NeedlekinAlly] trên bản thân, gây sát thương Đâm bằng 1% sát thương cuối cùng của đồng xu này (Tối thiểu 1)<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1071703,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Bảo mũi khâu lộ quá hả?! Ta sẽ khâu vào mông ngươi!",
+          "desc": "[WhenUse] Với mỗi 15 [NiddlePinGather] trên bản thân, nhận Trọng lượng Tấn công +1 (Tối đa 2)\n[WhenUse] Với mỗi Trọng lượng Tấn công vượt quá số mục tiêu thực tế, Sát thương +30% (trong Trận chiến Tập trung, tính theo bộ phận)\n[WhenUse] Tiêu hao tối đa 20 Số lượng [ChargeRougeAlly] của bản thân để áp dụng các hiệu ứng sau:\n- Với mỗi 7 Số lượng [ChargeRougeAlly] đã tiêu hao, Sức mạnh Đồng xu +1 (Tối đa 2)\n- Với mỗi Số lượng [ChargeRougeAlly] đã tiêu hao, Sát thương của Kĩ năng này +2%\n[EndSkill] Tiêu hao [NiddlePinGather] của bản thân bằng (Trọng lượng Tấn công nhận được từ [NiddlePinGather] x 15)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 3 (1 lần mỗi kĩ năng)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 3 (1 lần mỗi kĩ năng)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 3 [NiddlePinAlly]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nếu mục tiêu có từ 5 [NiddlePinAlly] trở lên, tiêu hao 5 [NiddlePinAlly] của mục tiêu để gây [NiddlePinnedAlly] cho mục tiêu đó vào lượt tiếp theo (tính theo từng mục tiêu)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Bảo mũi khâu lộ quá hả?! Ta sẽ khâu vào mông ngươi!",
+          "desc": "<style=\"highlight\">Với mỗi 2 Cường độ [ChargeRougeAlly] trên bản thân, Sức mạnh Cuối cùng +1 (Tối đa 2)</style>\n[WhenUse] Với mỗi 15 [NiddlePinGather] trên bản thân, nhận Trọng lượng Tấn công +1 (Tối đa 2)\n[WhenUse] Với mỗi Trọng lượng Tấn công vượt quá số mục tiêu thực tế, Sát thương +30% (trong Trận chiến Tập trung, tính theo bộ phận)\n[WhenUse] Tiêu hao tối đa 20 Số lượng [ChargeRougeAlly] của bản thân để áp dụng các hiệu ứng sau:\n- Với mỗi 7 Số lượng [ChargeRougeAlly] đã tiêu hao, Sức mạnh Đồng xu +1 (Tối đa 2)\n- Với mỗi Số lượng [ChargeRougeAlly] đã tiêu hao, Sát thương của Kĩ năng này +2%\n[EndSkill] Tiêu hao [NiddlePinGather] của bản thân bằng (Trọng lượng Tấn công nhận được từ [NiddlePinGather] x 15)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 3 (1 lần mỗi kĩ năng)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 3 (1 lần mỗi kĩ năng)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Laceration]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 3 [NiddlePinAlly]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Gây 1 [PenetrateTakeDamageUp] vào lượt tiếp theo</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nếu mục tiêu có từ 5 [NiddlePinAlly] trở lên, tiêu hao 5 [NiddlePinAlly] của mục tiêu để gây [NiddlePinnedAlly] cho mục tiêu đó vào lượt tiếp theo (tính theo từng mục tiêu)<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1071704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Gừừừ...",
+          "desc": "[DuelCounter]\n[StartBattle] Tiêu hao 20% HP của bản thân để nhận 1 [Enhancement] vào lượt tiếp theo (1 lần mỗi lượt)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [NiddlePinAlly]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Gừừừ...",
+          "desc": "[DuelCounter]\n[StartBattle] Tiêu hao 20% HP của bản thân để nhận <style=\"highlight\">2 [Enhancement] và +5 Số lượng [ChargeRougeAlly]</style> vào lượt tiếp theo (1 lần mỗi lượt)\n<style=\"highlight\">[WhenUse] Với mỗi 2 Cường độ [ChargeRougeAlly] trên bản thân, Sức mạnh Cuối cùng +1 (Tối đa 2)</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [NiddlePinAlly]<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1071705,
+      "levelList": [
+        {
+          "level": 2,
+          "name": "Hai đường may ngoài đường sườn? Kim đôi! Loại!",
+          "desc": "[WideAreaRampage]\nKhi đánh trúng bằng Kĩ năng này, hồi 8% HP\n[WhenUse] Tiêu hao toàn bộ [NeedlekinAlly] của bản thân để áp dụng 1 [PenetrateDamageUp] cho đơn vị này và 2 đồng minh ngẫu nhiên khác vào lượt tiếp theo\n- Ưu tiên các Bản sắc \"Le Rouge\" (theo Thứ tự Triển khai)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [NiddlePinAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [NiddlePinAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [ChargeRougeAlly] của bản thân tăng thêm 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [NiddlePinAlly]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

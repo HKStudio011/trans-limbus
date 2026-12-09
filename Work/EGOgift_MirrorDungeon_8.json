@@ -117,6 +117,72 @@
           "simpleDesc": "Gây sát thương Trảm kích lên mục tiêu chính"
         }
       ]
+    },
+    {
+      "id": 9301,
+      "name": "Đồi Gió Hú",
+      "desc": "Khi kết thúc lượt, nếu đang Choáng, hồi phục khỏi Choáng; sau đó, vào đầu lượt tiếp theo, gây 4 Cường độ [Sinking] và +4 Số lượng [Sinking] lên toàn bộ kẻ địch (1 lần mỗi trận chiến; trong trận chiến tập trung, áp dụng lên mọi Bộ phận)\n- Hiệu ứng trên kích hoạt thêm ((số Bản sắc 「Đồi Gió Hú」 triển khai + số Bản sắc 「Gia tộc Edgar」 triển khai) / 2) lần mỗi trận chiến (tối đa 4 lần mỗi trận chiến; bao gồm nhân viên dự bị)\n\nKhi tiêu diệt kẻ địch, 1 kẻ địch có Số lượng [Sinking] thấp nhất nhận +2 Số lượng [Sinking] (trong trận chiến tập trung, tính theo Bộ phận)\n\nKhi đánh trúng đơn vị có Tinh thần, nếu mục tiêu có -45 Tinh thần, gây sát thương U sầu bằng Cường độ [Sinking] của mục tiêu\n\nTrong trận chiến tập trung, khi đánh trúng kẻ địch có tổng (Cường độ [Sinking] + Số lượng [Sinking]) từ 10 trở lên:\nGây ((Cường độ [Sinking] của mục tiêu) / 2) sát thương U sầu (1 lần mỗi Kĩ năng)\n\nNếu Kĩ năng đánh trúng kẻ địch gây [Sinking] (bao gồm Số lượng [Sinking] và [Sinking] đặc biệt), thay vì gây (Cường độ [Sinking] của mục tiêu / 2) sát thương U sầu, gây (Cường độ [Sinking] của mục tiêu) sát thương U sầu\n(Mỗi lượt, chỉ áp dụng cho Kĩ năng gây Trầm luân đầu tiên đánh trúng)\n\n[Hiệu ứng dành riêng cho <noparse>Wild Hunt</noparse> Heathcliff]\nKhi bắt đầu lượt: Nếu đơn vị này không có [NightPathfinding], nhận 1 [NightPathfinding]\n- Khi có 5/10 [Coffin], nhận 2/3 [NightPathfinding]\n- Áp dụng 1 [SoundOfStorm] lên các Bản sắc 「Đồi Gió Hú」 và 「Gia tộc Edgar」 (3 lần mỗi Bản sắc mỗi trận chiến)\n\nNhân đôi lượng [Coffin] nhận được\n- Nhận 2 [Coffin] khi Bản sắc 「Đồi Gió Hú」 hoặc 「Gia tộc Edgar」 đánh bại kẻ địch\n\nHiệu ứng Kĩ năng 「Bi thán, ai thán, và phá tan đi」:\n- Mất thêm 15 Tinh thần từ hiệu ứng 「Khi sử dụng」\n  · Hiệu ứng của Kĩ năng hoặc Quà E.G.O này không thể làm Tinh thần của đơn vị này xuống dưới -40\n- Khi Đồng xu cuối đánh trúng, nếu kẻ địch có từ 20 [Sinking] trở lên, gây sát thương U sầu bằng 100% sát thương cuối cùng của Đồng xu này",
+      "simpleDesc": [
+        {
+          "abilityID": 9432,
+          "simpleDesc": "Vào lượt tiếp theo, gây 4 Cường độ và Số lượng [Sinking] lên toàn bộ kẻ địch"
+        },
+        {
+          "abilityID": 94321,
+          "simpleDesc": "Kẻ địch có Số lượng [Sinking] thấp nhất nhận +2 Số lượng [Sinking]"
+        },
+        {
+          "abilityID": 9436,
+          "simpleDesc": "Gây sát thương U sầu dựa trên [Sinking] của mục tiêu"
+        },
+        {
+          "abilityID": 94361,
+          "simpleDesc": "Gây sát thương U sầu dựa trên [Sinking] của mục tiêu"
+        },
+        {
+          "abilityID": 93011,
+          "simpleDesc": "Nhận [NightPathfinding]; áp dụng [SoundOfStorm] lên Bản sắc có từ khóa đặc trưng nhất định"
+        },
+        {
+          "abilityID": 93012,
+          "simpleDesc": "Nhân đôi lượng [Coffin] nhận được"
+        },
+        {
+          "abilityID": 93013,
+          "simpleDesc": "Nhận [Coffin] khi Bản sắc có từ khóa đặc trưng nhất định đánh bại kẻ địch"
+        },
+        {
+          "abilityID": 93014,
+          "simpleDesc": "「Bi thán, ai thán, và phá tan đi」 mất thêm Tinh thần khi sử dụng"
+        },
+        {
+          "abilityID": 93015,
+          "simpleDesc": "「Bi thán, ai thán, và phá tan đi」 gây sát thương U sầu khi Đồng xu cuối đánh trúng"
+        }
+      ]
+    },
+    {
+      "id": 9302,
+      "name": "Thước đo Sương giá",
+      "desc": "Khi bắt đầu lượt: Nếu Tinh thần từ 40 trở lên hoặc từ -40 trở xuống, nhận 1 [GainSinStockAdder]\n\n[Hiệu ứng dành riêng cho Bản sắc có từ 2 Kĩ năng Đồng xu Trừ trở lên]\nKhi bắt đầu lượt: Mất 15 Tinh thần (hiệu ứng này không làm Tinh thần của đơn vị này xuống dưới -40)\n\nTrong trận chiến này, khi nhận sát thương Tinh thần khiến Tinh thần của đơn vị này xuống -45, Tinh thần của đơn vị này không thể xuống dưới -44 trong lượt (1 lần mỗi trận chiến)\n(※ Chỉ áp dụng với sát thương Tinh thần; không áp dụng với hiệu ứng thay đổi Tinh thần hoặc hiệu ứng tiêu hao Tinh thần như sử dụng Kĩ năng E.G.O)\n\nTrước khi tấn công bằng Kĩ năng 3 hoặc Kĩ năng E.G.O, tiêu hao tối đa 5 Tài nguyên E.G.O cùng thuộc tính với Kĩ năng đó để gây +(Tài nguyên E.G.O đã tiêu hao x 10)% sát thương",
+      "simpleDesc": [
+        {
+          "abilityID": 9302,
+          "simpleDesc": "Nhận [GainSinStockAdder] khi đáp ứng điều kiện Tinh thần"
+        },
+        {
+          "abilityID": 93021,
+          "simpleDesc": "Khi bắt đầu lượt: Mất Tinh thần"
+        },
+        {
+          "abilityID": 93022,
+          "simpleDesc": "Giữ Tinh thần ở -44 một lần khi nhận sát thương Tinh thần khiến Tinh thần xuống -45"
+        },
+        {
+          "abilityID": 93023,
+          "simpleDesc": "Tiêu hao Tài nguyên E.G.O để gây thêm sát thương bằng Kĩ năng 3 và Kĩ năng E.G.O"
+        }
+      ]
     }
   ]
 }

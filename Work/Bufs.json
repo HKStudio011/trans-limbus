@@ -4014,6 +4014,7 @@
     {
       "id": "DawnTeam",
       "name": "Văn phòng Hoàng hôn",
+      "excludeAutoLink": true,
       "desc": "- Tầng tối đa: 3\n- Nhận 1 Cấp tấn công cho mỗi Tầng\n- Đầu lượt: Ở 3 Tầng, hồi 5 SP\n- Đầu lượt: Nếu tất cả các Đồng minh khác có \"Văn phòng Hoàng hôn\" bị đánh bại, hết hiệu ứng",
       "summary": "",
       "undefined": "-",
@@ -4288,6 +4289,346 @@
       "desc": "- Toàn bộ Đồng xu Kĩ năng của đơn vị này có 100% cơ hội tung Mặt Sấp (hiệu ứng này được ưu tiên hơn các Kĩ năng, Passive và hiệu ứng khác của đơn vị này)\n- Hết hiệu lực khi kết thúc lượt",
       "summary": "",
       "undefined": "-"
+    },
+    {
+      "id": "SewingKingMark",
+      "name": "Dấu ấn của Vua Kim Chỉ",
+      "desc": "- Giá trị tối đa: 1\n- Nhận +20% sát thương từ các Bản sắc \"Sisyphe\"\n- Khi kết thúc lượt: Nhận 1 Trói buộc vào lượt tiếp theo\n- Khi kết thúc lượt: Nhận sát thương cố định bằng 5% sát thương HP (bao gồm sát thương Khiên) nhận từ Kĩ năng của Tù nhân\n- Khi chết, gây sát thương cố định bằng 10% HP tối đa của đơn vị này cho 1 đồng minh ngẫu nhiên (trong Trận chiến Tập trung, một Phần)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "HungrySinclair",
+      "name": "Cơn đói không ngớt",
+      "desc": "- Giá trị tối đa: 150\n- Có thể nhận tối đa 50 giá trị mỗi lượt",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "TransformSinclair",
+      "name": "Phẩm giá cao quý",
+      "desc": "Nhận tất cả các hiệu ứng sau dựa trên Cường độ Nhịp đập trên bản thân:\n- 2+: Nhận -25% sát thương từ Xuất huyết\n- 3+: Kĩ năng cơ bản gây thêm +1 Uy lực và Số lượng Xuất huyết\n- 4+: Sức mạnh Cơ bản của Kĩ năng cơ bản +1\n\n- Tốc độ tối thiểu & tối đa +1\n- Khi đơn vị này nhận sát thương khiến HP giảm về 0, HP của đơn vị này không giảm xuống dưới 1 trong lượt đó (1 lần mỗi Trận đấu)\n\n- Áp dụng các hiệu ứng sau cho Bản sắc đồng minh \"Le Rouge\" (bao gồm đơn vị này):\n  · Tốc độ tối thiểu & tối đa +1\n  · Nếu không đủ Số lượng Sạc để kích hoạt hiệu ứng của Kĩ năng tiêu hao Số lượng Sạc, tiêu hao 1 Buffet để nhận 1 Số lượng Sạc cho mỗi Số lượng Sạc còn thiếu cần để kích hoạt",
+      "summary": "Cường hóa Kĩ năng cơ bản khi đáp ứng điều kiện nhất định",
+      "undefined": "-"
+    },
+    {
+      "id": "BoneNailSinclair",
+      "name": "L'Abject",
+      "desc": "- Xuất huyết đặc biệt\n- Giá trị tối đa: 5\n- Nhận +2% sát thương từ Bản sắc \"Le Rouge\" cho mỗi giá trị (tối đa 10%)\n- Khi bắt đầu lượt: Nhận +1 Số lượng Xuất huyết\n- Khi kết thúc lượt: Nhận (giá trị / 2) Trói buộc vào lượt tiếp theo (làm tròn xuống)\n- Khi bắt đầu lượt: Nếu Haute Couture::The Crimson God of Le Rouge Sinclair không có mặt trên chiến trường, hiệu ứng này hết hạn",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "BuffetSinclair",
+      "name": "Cuồng nộ mất kiểm soát",
+      "desc": "- Giá trị tối đa: 3\n- Cấp độ Tấn công +1 cho mỗi giá trị (tối đa 3)\n- Tốc độ tối thiểu & tối đa +1\n- Gây +1% sát thương cho mỗi Xuất huyết trên bản thân (tối đa 15%)\n\n- Không thể bị Choáng (ngoại trừ Choáng cưỡng chế)\n- Nhận -50% sát thương từ Xuất huyết\n- Không thể bị đánh bại bởi sát thương Xuất huyết\n\n- Khi dùng Kĩ năng Tấn công Cơ bản, nhận +3 Số lượng Xuất huyết\n- Khi Kĩ năng Tấn công Cơ bản trúng đích, nhận Xuất huyết bằng giá trị Cuồng nộ mất kiểm soát\n\n- Khi kết thúc lượt: Mất 1 Số lượng",
+      "summary": "Khi dùng Kĩ năng Tấn công Cơ bản, nhận Số lượng Xuất huyết\nKhi Kĩ năng Tấn công Cơ bản trúng đích, nhận Xuất huyết bằng giá trị Cuồng nộ mất kiểm soát",
+      "undefined": "-"
+    },
+    {
+      "id": "DinnerField",
+      "name": "Buffet",
+      "desc": "- Giá trị tối đa: 999\n- Mỗi khi HP của đồng minh hoặc kẻ địch trên chiến trường được hồi, giá trị này tăng (lượng HP thực tế được hồi / 10)\n · Tối đa 100 cho mỗi lần hồi\n · Làm tròn lên cho mỗi lần\n · Không tính hồi HP từ Quà E.G.O\n\n- Giá trị này được chia sẻ bởi tất cả nhân vật\n- Đặt lại khi chuyển sang khu vực khác",
+      "summary": "",
+      "undefined": "-",
+      "flavor": "Tiệc Buffet xương thịt đã được dọn ra. Hãy để nơi đây trở thành sảnh yến tiệc cho tất cả."
+    },
+    {
+      "id": "BuffetFriendShield",
+      "name": "Phụng sự Thần linh",
+      "desc": "- Phòng ngự Viện trợ đặc biệt\n- Giá trị tối đa: 1\n\n- Khi Haute Couture::The Crimson God of Le Rouge Sinclair sắp nhận một đòn Tấn công Không đối kháng từ kẻ địch, tiêu hao 1 giá trị để chuyển mục tiêu của kẻ địch sang bản thân\n · Sau đó, sao chép và sử dụng \"La Garde\" của Haute Couture::The Crimson God of Le Rouge Sinclair\n- Nếu có nhiều đồng minh có giá trị Phòng ngự Viện trợ, đồng minh có giá trị cao nhất được ưu tiên kích hoạt\n- Hiệu ứng này được tính là Phòng ngự Viện trợ và được cộng vào khi tính giá trị Phòng ngự Viện trợ\n\n- Khi kết thúc lượt: Hiệu ứng này hết hạn",
+      "summary": "",
+      "undefined": "-",
+      "flavor": "Hãy cùng phụng sự vị Thần mới của chúng ta."
+    },
+    {
+      "id": "BuffetThirst",
+      "name": "Cơn đói tuyệt vọng",
+      "desc": "- Cấp độ Tấn công +2\n\n- Khi bắt đầu Đồng xu của Kĩ năng Tấn công Cơ bản dùng lên kẻ địch, tiêu hao 1 Số lượng Sạc để gây +5% sát thương\n · Thay vào đó, Kĩ năng gây Uy lực hoặc Số lượng Xuất huyết gây +10% sát thương (bao gồm Xuất huyết đặc biệt)\n · Khi giá trị Buffet trên chiến trường từ 1 trở lên, nếu Số lượng Sạc của đơn vị này chưa tối đa, tiêu hao 1 Buffet để nhận +1 Số lượng Sạc\n · Nếu cả Số lượng Sạc và Buffet đều bằng 0, tiêu hao HP bằng 1% HP tối đa của bản thân để kích hoạt hiệu ứng (làm tròn xuống; sát thương do hiệu ứng này không gây Choáng hoặc làm HP của đơn vị này giảm xuống dưới 1; kích hoạt ngay cả ở 1 HP)\n\n- Khi kết thúc lượt: Hiệu ứng này hết hạn",
+      "summary": "Tiêu hao Số lượng Sạc để gây thêm sát thương",
+      "undefined": "-",
+      "flavor": "Càng đói, càng tuyệt vọng.\nCàng bị dồn đến đường cùng, càng khao khát."
+    },
+    {
+      "id": "RougeFamilySinclair",
+      "name": "Cái nôi Đỏ thẫm",
+      "desc": "Khi các đồng minh \"Le Rouge\" khác đáp ứng điều kiện, kích hoạt hiệu ứng tương ứng cho Haute Couture::The Crimson God of Le Rouge Sinclair\n- Hiệu ứng vẫn duy trì ngay cả khi đồng minh tương ứng bị đánh bại",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "NiddlePinGather",
+      "name": "Đinh nhỏ sắc nhọn",
+      "desc": "- Giá trị tối đa: 30",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "NiddlePinAlly",
+      "name": "Kim Chỉ",
+      "desc": "- Xuất huyết đặc biệt\n- Giá trị tối đa: 10\n- Khi kết thúc lượt: Mất 1 giá trị\n\n- Mỗi giá trị bị mất của hiệu ứng này khiến đơn vị nhận 1 Uy lực Xuất huyết và 3 sát thương Sắc dục\n\n- Khi kết thúc lượt: Nếu kẻ địch Haute Couture::The Crimson God of Le Rouge Sinclair có mặt trên chiến trường và đơn vị này đang có hiệu ứng này, đơn vị này nhận 1 L'Abject",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "NiddlePinnedAlly",
+      "name": "Nhồi Xác",
+      "desc": "- Giá trị tối đa: 1\n- Sức mạnh Cuối cùng của Kĩ năng -1\n- Khi dùng Kĩ năng Tấn công, kích hoạt Xuất huyết trên bản thân và mất 1 Số lượng Xuất huyết (1 lần mỗi Kĩ năng)\n- Khi kết thúc lượt: Nhận +2 Số lượng Xuất huyết, 1 Giảm Uy lực và 2 Trói buộc vào lượt tiếp theo\n- Khi kết thúc lượt: Hiệu ứng này hết hạn",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "NeedlekinAlly",
+      "name": "Needlekin",
+      "desc": "- Giá trị tối đa: 3\n- Cấp độ Tấn công +1 cho mỗi giá trị",
+      "summary": "",
+      "undefined": "-",
+      "flavor": "Im đi! Im đi!"
+    },
+    {
+      "id": "HowlingCocoonAlly",
+      "name": "Tiếng kêu của Kén - Yếu ớt",
+      "desc": "- Giá trị tối đa: 5\n- Sức mạnh Cuối cùng của Kĩ năng cơ bản +1\n- Khi Kĩ năng cơ bản trúng đích, hồi 3% HP (5 lần mỗi lượt)\n\n- Khi bắt đầu lượt: Nếu Haute Couture::The Crimson God of Le Rouge Sinclair đồng minh không có mặt trên chiến trường, hiệu ứng này hết hạn",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "HowlingCocoonTwoAlly",
+      "name": "Tiếng kêu của Kén - Hung ác",
+      "desc": "- Giá trị tối đa: 1\n- Sức mạnh Cuối cùng của Kĩ năng cơ bản +1\n- Gây +10% sát thương bằng Kĩ năng cơ bản\n- Khi Kĩ năng cơ bản trúng đích, hồi 6% HP (5 lần mỗi lượt)\n\n- Khi bắt đầu lượt: Nếu Haute Couture::The Crimson God of Le Rouge Sinclair đồng minh không có mặt trên chiến trường, hiệu ứng này hết hạn",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "NoirBindArmorAlly",
+      "name": "Le Noir: Áo khoác Worsted",
+      "desc": "- Giá trị tối đa: 15\n- Cấp độ Tấn công +1, Cấp độ Phòng thủ +1 cho mỗi 5 giá trị\n- Khi bị đánh trúng trong lúc có Khiên, nhận 1 giá trị (5 giá trị mỗi lượt)\n- Khi kết thúc lượt: Vào lượt tiếp theo, nhận (giá trị x 5) Khiên và mất 1 giá trị",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "ReadyToListenHonglu",
+      "name": "Chuẩn bị thuật lại",
+      "desc": "- Giá trị tối đa: 2\n- Khi kết thúc lượt: Nhận (giá trị) Bảo hộ vào lượt tiếp theo\n- Khi kết thúc lượt: Ở giá trị tối đa, tiêu hao toàn bộ giá trị để nhận 2 Thời gian lắng nghe vào lượt tiếp theo\n- Có thể nhận tối đa 1 giá trị mỗi lượt\n- Nếu đơn vị này có Thời gian lắng nghe, không thể nhận Chuẩn bị thuật lại",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "TimeToListenHonglu",
+      "name": "Thời gian lắng nghe",
+      "desc": "- Giá trị tối đa: 2\n- Sức mạnh Cơ bản của Kĩ năng cơ bản +1\n- Khi bắt đầu trận chiến (1 lần mỗi lượt cho mỗi Tù nhân):\n  · Bản sắc trang bị Kĩ năng Đồng xu Cộng ở ô ngoài cùng bên trái hồi 4 Tinh thần\n  · Bản sắc trang bị Kĩ năng Đồng xu Trừ ở ô ngoài cùng bên trái mất 4 Tinh thần (hiệu ứng này không thể làm Tinh thần của đơn vị giảm xuống dưới -40)\n- Khi bắt đầu trận chiến: Áp dụng 1 Tăng lượng sát thương Lười biếng cho các Bản sắc sau (1 lần mỗi lượt cho mỗi Tù nhân):\n  · Bản sắc trang bị Kĩ năng Đồng xu Cộng và có Tinh thần từ 40 trở lên; Bản sắc Le Noir nhận thêm 1 Tăng Sức mạnh Cơ bản\n  · Bản sắc trang bị Kĩ năng Đồng xu Trừ và có Tinh thần từ -40 trở xuống; Bản sắc Le Noir nhận thêm 1 Tăng Sức mạnh Cơ bản\n- Khi kết thúc lượt: Mất 1 giá trị",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "WarinessHonglu",
+      "name": "Hình phạt lắng nghe",
+      "desc": "- Giá trị tối đa: 2\n- Mất Cấp độ Tấn công bằng giá trị\n- Nếu có Bản sắc có Thời gian lắng nghe, nhận +(giá trị x 10)% sát thương từ Bản sắc \"Le Noir\"\n- Khi kết thúc lượt: Nếu có Bản sắc có Thời gian lắng nghe, mất 1 giá trị (nếu Bản sắc đã gây hiệu ứng này bị đánh bại hoặc rút lui, hiệu ứng hết hạn)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "WedgeOffice",
+      "name": "Văn phòng Nêm",
+      "excludeAutoLink": true,
+      "desc": "- Giá trị tối đa: 3\n- Cấp độ Tấn công +1 cho mỗi giá trị\n- Khi bắt đầu trận chiến: Ở 3 giá trị, nhận 1 Tăng lượng sát thương Đâm\n- Hết hạn khi kết thúc lượt",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "ComboWedge",
+      "name": "Khí thế",
+      "excludeAutoLink": true,
+      "desc": "- Giá trị tối đa: 30\n- Có thể nhận tối đa 20 giá trị mỗi lượt\nKhi bắt đầu lượt: Nếu đơn vị này đang bị Choáng, hồi phục khỏi Choáng (1 lần mỗi Trận đấu; ngoại trừ Choáng cưỡng chế)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "ComboWedgeDawn",
+      "name": "Sự gắn kết của Bình minh",
+      "excludeAutoLink": true,
+      "desc": "- Giá trị tối đa: 5",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "DespairKnightEGOProtect",
+      "name": "Sự bảo hộ trung thành của Hiệp sĩ",
+      "excludeAutoLink": true,
+      "desc": "Giá trị cơ bản: 3\nCác Kháng theo loại tấn công của đơn vị này cao hơn 1.5 được điều chỉnh về 1.5 (ngoại trừ khi Choáng)\nNếu đơn vị này bị Choáng, nhận -30% sát thương (bao gồm Choáng cưỡng chế)\n\nKhi kết thúc lượt: Mất 1 giá trị\nHết hạn khi nhân vật đã áp dụng hiệu ứng này rút lui, bị đánh bại hoặc áp dụng hiệu ứng này lên mục tiêu khác; bị thay thế khi nhân vật khác áp dụng hiệu ứng tương đương\n\nNếu đơn vị này bị kẻ địch đánh bại, gây 2 Mong manh cho kẻ tấn công vào lượt tiếp theo, và đơn vị đã áp dụng hiệu ứng này nhận 2 Tăng Uy lực Tấn công và 3 Tăng lượng sát thương vào lượt tiếp theo (1 lần mỗi lượt)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "DespairKnightEGOSword",
+      "name": "Thanh Kiếm Mài Bằng Nước Mắt",
+      "excludeAutoLink": true,
+      "desc": "- Giá trị tối đa: 3\n- Kĩ năng nhận hoặc tiêu hao Sạc gây +(Cường độ Sạc x 2)% sát thương (tối đa 10%)\n- Kĩ năng Đâm và Kĩ năng Ngạo mạn gây +(giá trị x 5)% sát thương\n- Khi trúng đích bằng Kĩ năng Đâm hoặc Ngạo mạn của đơn vị này, gây sát thương Ngạo mạn bằng ((giá trị x 2) + (5% sát thương cuối cùng của Đồng xu))\n- Khi kết thúc Tấn công: Nếu mục tiêu chính là kẻ địch, gây Uy lực Trầm luân bằng giá trị",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "DespairKnightEGOMind",
+      "name": "Lòng kiêu hãnh mòn mỏi",
+      "excludeAutoLink": true,
+      "desc": "- Giá trị tối đa: 999\n- Có thể nhận tối đa 500 giá trị mỗi lượt",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "DespairKnightEGOAlly",
+      "name": "Thanh Kiếm của Hiệp Sĩ Bị Lãng Quên",
+      "excludeAutoLink": true,
+      "desc": "- Giá trị tối đa: 3\n- Khi bị đánh trúng bởi Kĩ năng Đâm hoặc Ngạo mạn, nhận 1 giá trị (1 lần mỗi Kĩ năng)\n · Ở giá trị tối đa, nhận 50 sát thương Ngạo mạn; sau đó, hiệu ứng này hết hạn. Nhận 1 Mong manh Đâm trong lượt này và lượt tiếp theo\n- Chỉ 1 nhân vật có thể có hiệu ứng này tại một thời điểm (hiệu ứng hiện có hết hạn khi hiệu ứng này được gây lên mục tiêu khác)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "BattleFieldKnow",
+      "name": "Phân tích Chiến trường",
+      "excludeAutoLink": true,
+      "desc": "- Giá trị tối đa: 5\n- Mỗi khi nhận giá trị của hiệu ứng này, nhận +1 Số lượng Hơi thở\n- Khi kết thúc lượt: Nhận +(giá trị) Số lượng Hơi thở\n- Khi bắt đầu lượt: Nếu đơn vị này đang bị Choáng, hồi phục khỏi Choáng (2 lần mỗi Trận đấu; ngoại trừ Choáng cưỡng chế)\n- Kĩ năng Tấn công Cơ bản nhận các hiệu ứng sau dựa trên giá trị:\n  · 2+: Khi dùng Kĩ năng, gây +(30 / số Đồng xu)% sát thương lên kẻ địch (làm tròn xuống)\n  · 3+: Sức mạnh Đồng xu +1; Khi dùng Kĩ năng, chuyển Đồng xu cuối cùng thành Đồng xu không thể phá hủy\n  · 4+: Khi dùng Kĩ năng, gây +(30 / số Đồng xu)% sát thương lên kẻ địch (làm tròn xuống)\n  · 5+: Kháng Đâm của mục tiêu +0.1 từ khi Bắt đầu Tấn công đến khi Kết thúc Tấn công\n- Giá trị ngay trước khi dùng Kĩ năng được dùng để xác định việc kích hoạt hiệu ứng tăng sát thương và chuyển đổi Đồng xu không thể phá hủy",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "WedgeMarkYellow",
+      "name": "Nêm - Don Quixote",
+      "excludeAutoLink": true,
+      "desc": "- Giá trị tối đa: 8\n- Khi đạt đủ giá trị, cường hóa một Kĩ năng nhất định của Fixer Văn phòng Nêm Sinclair\n- Khi kết thúc lượt: Nhận +1 Số lượng Chấn động\n- Khi bắt đầu lượt: Nếu không còn nhân vật kẻ địch \"Văn phòng Nêm\" trên chiến trường, hiệu ứng này hết hạn",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "WedgeMarkGreen",
+      "name": "Nêm - Sinclair",
+      "excludeAutoLink": true,
+      "desc": "- Giá trị tối đa: 8\n- Khi đạt đủ giá trị, cường hóa một Kĩ năng nhất định của Fixer Văn phòng Nêm Don Quixote\n- Khi kết thúc lượt: Nhận +1 Số lượng Chấn động\n- Khi bắt đầu lượt: Nếu không còn nhân vật kẻ địch \"Văn phòng Nêm\" trên chiến trường, hiệu ứng này hết hạn",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "ComboSkill",
+      "name": "Liên kết",
+      "excludeAutoLink": true,
+      "desc": "Nếu Bản sắc liên quan đang trên chiến trường, còn sống và không bị bất động, kích hoạt các hiệu ứng liên kết (không kích hoạt nếu Bản sắc liên quan đang ở một trong các trạng thái sau: mọi trạng thái bất động, E.G.O Xâm thực và Choáng)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "BurningMatch",
+      "name": "Ngọn Lửa từ Que Diêm Thứ 4",
+      "excludeAutoLink": true,
+      "desc": "- Uy lực/Số lượng tối đa: 100/4\n- Khi bị đánh trúng bởi Kĩ năng gây Uy lực, Số lượng Bỏng hoặc Bỏng đặc biệt: Khi kết thúc Tấn công của Kĩ năng đó, nhận 5 Uy lực (1 lần mỗi Kĩ năng)\n- Khi kết thúc lượt: Nhận +1 Số lượng\n- Ở 4 Số lượng, nhận (Uy lực x Số lượng + 44) sát thương Phẫn nộ; sau đó, hiệu ứng này hết hạn",
+      "summary": "",
+      "undefined": "-",
+      "flavor": "\"Khi ánh sáng từ que diêm thứ ba tắt đi, và que diêm thứ tư bùng cháy...\""
+    },
+    {
+      "id": "BulletJoesu",
+      "name": "Đạn - Tù nhân",
+      "excludeAutoLink": true,
+      "desc": "- Đạn đặc biệt\n- Dung lượng tối đa: 6\n- Khi trúng đích, nếu đã tiêu hao Đạn - Tù nhân, gây số giá trị Tù nhân Thuộc da bằng (số Đạn - Tù nhân đã tiêu hao) lên mục tiêu chính\n- Không thể nhận hoặc tăng số lượng Đạn này bằng các hiệu ứng bên ngoài, trừ \"Bổ sung nhân sự\"\n- Không hết hạn ở 0 giá trị",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "MoodooJoesu",
+      "name": "Tù nhân Thuộc da",
+      "excludeAutoLink": true,
+      "desc": "- Giá trị tối đa: 6\n- Cấp độ Tấn công -(giá trị / 3) (làm tròn lên)\n- Cấp độ Phòng thủ -(giá trị / 2) (làm tròn lên)\n- Khi kết thúc lượt: Mất 1 giá trị",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "RuleDontA",
+      "name": "Quy tắc: Cấm nhắm vào Le Noir",
+      "excludeAutoLink": true,
+      "desc": "- <color=#ff0000>Khi bắt đầu trận chiến:</color> Nếu mục tiêu chính của <color=#ff0000>Kĩ năng Tấn công ngoài cùng bên trái trên các ô kĩ năng của đơn vị này là kẻ địch \"Le Noir\",</color> kích hoạt các hiệu ứng sau (bao gồm Đơn vị Hỗ trợ):\n  · Nhận 1 Vi phạm Quy tắc Thuộc da\n  · Hiệu ứng này hết hạn\n- Khi kết thúc lượt: Hiệu ứng này hết hạn",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "RuleDontB",
+      "name": "Quy tắc: Cấm nhắm vào Kĩ năng Tấn công",
+      "excludeAutoLink": true,
+      "desc": "- <color=#ff0000>Khi bắt đầu trận chiến:</color> Nếu mục tiêu chính của <color=#ff0000>Kĩ năng Tấn công ngoài cùng bên trái trên các ô kĩ năng của đơn vị này là Kĩ năng Tấn công của kẻ địch,</color> kích hoạt các hiệu ứng sau (bao gồm Đơn vị Hỗ trợ):\n  · Nhận 1 Vi phạm Quy tắc Thuộc da\n  · Hiệu ứng này hết hạn\n- Khi kết thúc lượt: Hiệu ứng này hết hạn",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "RuleDontC",
+      "name": "Quy tắc: Cấm nhắm vào Kĩ năng Phòng thủ",
+      "excludeAutoLink": true,
+      "desc": "- <color=#ff0000>Khi bắt đầu trận chiến:</color> Nếu mục tiêu chính của <color=#ff0000>Kĩ năng Tấn công ngoài cùng bên trái trên các ô kĩ năng của đơn vị này là Kĩ năng Phòng thủ của kẻ địch,</color> kích hoạt các hiệu ứng sau (bao gồm Đơn vị Hỗ trợ):\n  · Nhận 1 Vi phạm Quy tắc Thuộc da\n  · Hiệu ứng này hết hạn\n- Khi kết thúc lượt: Hiệu ứng này hết hạn",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "RuleViolation",
+      "name": "Vi phạm Quy tắc Thuộc da",
+      "excludeAutoLink": true,
+      "desc": "- Giá trị tối đa: 3\n- Nhận +(giá trị x 5)% sát thương từ Kĩ năng Tấn công Cơ bản của Haute Couture::Le Noir B3F Drying Room Yi Sang\n- Nhận +(giá trị x 20)% sát thương từ Kĩ năng \"Punishing Burnishing Finishing\" của Haute Couture::Le Noir B3F Drying Room Yi Sang\n- Nếu đơn vị này bị đánh bại, khi bắt đầu lượt tiếp theo, gây hiệu ứng này lên đồng minh (Phần) có HP tối đa của Lõi cao nhất (giá trị được chuyển tiếp; ngoại trừ đồng minh không thể bị nhắm mục tiêu; không chuyển sang đợt tiếp theo)\n- Khi bắt đầu lượt: Nếu không có kẻ địch Haute Couture::Le Noir B3F Drying Room Yi Sang, hiệu ứng hết hạn",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "RuleSanction",
+      "name": "<size=120%>H</size>ÌNH PHẠT<size=120%>C</size>HO KẺ<size=120%>V</size>I PHẠM<size=120%>Q</size>UY TẮC",
+      "excludeAutoLink": true,
+      "desc": "- Giá trị tối đa: 5",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "MoreJoesu",
+      "name": "Bổ sung nhân sự",
+      "excludeAutoLink": true,
+      "desc": "- Hiệu ứng áp dụng cho Đạn - Tù nhân\n- Tiêu hao Số lượng Bảo tồn cho đến khi đơn vị này có giá trị Đạn - Tù nhân tối đa. (Nhận 1 Đạn - Tù nhân cho mỗi 2 Số lượng Bảo tồn đã tiêu hao)\n- Nếu đơn vị này có ít hơn 2 Số lượng Bảo tồn, không kích hoạt",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "RougeGregRed",
+      "name": "Sợi chỉ Hồng ngọc của Dục vọng",
+      "desc": "- Nếu đơn vị này nhận Số lượng Nhịp đập vượt quá giới hạn tối đa, áp dụng Số lượng Sạc bằng Số lượng Nhịp đập vượt ra lên các đồng minh có Sợi chỉ Liên kết (tối đa 10 mỗi lượt)",
+      "summary": ""
+    },
+    {
+      "id": "RougeGregYellow",
+      "name": "Sợi chỉ Vàng của Khát vọng",
+      "desc": "- Đồng minh có Sợi chỉ Liên kết gây +(Cộng hưởng Sắc dục x 5)% sát thương bằng Kĩ năng (tối đa 20%)",
+      "summary": ""
+    },
+    {
+      "id": "RougeGregBlue",
+      "name": "Sợi chỉ Lam ngọc của An nhàn",
+      "desc": "- Khi hồi HP cho bản thân, hồi cho đồng minh có Sợi chỉ Liên kết một lượng HP bằng như vậy (bao gồm cả lượng hồi vượt mức)",
+      "summary": ""
+    },
+    {
+      "id": "RougeGregWarmUp",
+      "name": "Ràng buộc trong Đỏ thẫm",
+      "desc": "- Giá trị tối đa: 2\n- Kĩ năng gây +5% sát thương cho mỗi giá trị (bao gồm Kĩ năng E.G.O)",
+      "summary": ""
+    },
+    {
+      "id": "RougeGregLink",
+      "name": "Sợi chỉ Liên kết",
+      "desc": "- Hết hạn khi nhân vật đã áp dụng hiệu ứng này rút lui, bị đánh bại hoặc áp dụng hiệu ứng này lên mục tiêu khác",
+      "summary": ""
+    },
+    {
+      "id": "RougeGregAutoHeal",
+      "name": "Khâu lại",
+      "desc": "- Giá trị tối đa: 3\n- Khi mất HP, hồi 6% HP và mất 1 giá trị",
+      "summary": ""
+    },
+    {
+      "id": "GoldBuffet",
+      "name": "Áo choàng Vàng",
+      "desc": "- Giá trị tối đa: 1\n- Cấp độ Phòng thủ +3\n- Khi kết thúc lượt: Nếu đơn vị này đã bị Choáng lần đầu trong Trận đấu này, hồi phục khỏi Choáng (ngoại trừ Choáng cưỡng chế; 1 lần mỗi Trận đấu)",
+      "summary": ""
     }
   ]
 }

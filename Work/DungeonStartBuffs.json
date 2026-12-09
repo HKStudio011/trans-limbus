@@ -2,11 +2,11 @@
   "dataList": [
     {
       "id": "ADDITIONAL_COST_RATE_ON_CLEAR_FLOOR",
-      "description": "Khi di chuyển tầng, <color=#5bffde>Chi phí sở hữu</color> tăng {0}% (Tối đa 100)"
+      "description": "Khi chuyển sang tầng tiếp theo, <color=#5bffde>Chi phí hiện có</color> tăng {0}% (tối đa 100)"
     },
     {
       "id": "ADDITIONAL_SHOP_SELL_EGO_GIFT_COST_RATE_ONCE",
-      "description": "<color=#5bffde>Chi phí bán Quà lưu niệm</color> tăng {0}% (1 lần mỗi Cửa hàng)"
+      "description": "<color=#5bffde>Giá bán Quà E.G.O</color> tăng {0}% (1 lần mỗi Cửa hàng)"
     },
     {
       "id": "ADDITIONAL_FLOOR_THEME_SLOT",
@@ -18,39 +18,39 @@
     },
     {
       "id": "ADDITIONAL_PERSONALITY_LEVEL_ON_SELECT_NEW_FLOOR_THEME",
-      "description": "Khi chọn Gói chủ đề chưa có ghi chép, cấp độ tất cả <color=#5bffde>Bản sắc</color> +{0} (Tối đa 9)"
+      "description": "Khi chọn Gói chủ đề chưa được ghi nhận, cấp độ của tất cả <color=#5bffde>Bản sắc</color> +{0} (tối đa 9)"
     },
     {
       "id": "ADDITIONAL_SHOP_EGO_GIFT_SLOT",
-      "description": "<color=#5bffde>Danh sách Quà lưu niệm của Cửa hàng</color> +{0}"
+      "description": "<color=#5bffde>Danh sách Quà E.G.O của Cửa hàng</color> +{0}"
     },
     {
       "id": "ADDITIONAL_PERSONALITY_LEVEL_ON_ENTER_1ST_FLOOR",
-      "description": "Khi vào, <color=#5bffde>Cấp độ Bản sắc</color> +{0}"
+      "description": "Khi vào, tất cả Bản sắc được tăng {0} <color=#5bffde>Cấp độ</color>"
     },
     {
       "id": "ADDITIONAL_PERSONALITY_LEVEL_ON_CLEAR_FLOOR",
-      "description": "Khi hoàn thành tầng, <color=#5bffde>Cấp độ Bản sắc</color> +{0} (Tối đa 5)"
+      "description": "Khi hoàn thành tầng, tất cả Bản sắc được tăng {0} <color=#5bffde>Cấp độ</color> (tối đa 5)"
     },
     {
       "id": "ACQUIRE_3_TIER_RANDOM_MATERIAL_EGO_GIFT_ON_ENTER_SHOP",
-      "description": "Khi vào Cửa hàng, nhận {0} <color=#5bffde>Quà lưu niệm dùng để Tổng hợp/Bán</color> ngẫu nhiên từ Bậc 3 trở xuống"
+      "description": "Khi vào Cửa hàng, nhận ngẫu nhiên {0} <color=#5bffde>Quà E.G.O chỉ dùng để Tổng hợp/Bán</color> từ Bậc 3 trở xuống"
     },
     {
       "id": "ACQUIRE_3_TIER_RANDOM_EGO_GIFT_ON_ENTER_3RD_FLOOR",
-      "description": "Khi vào tầng 3, nhận {0} <color=#5bffde>Quà lưu niệm Bậc 3</color> ngẫu nhiên"
+      "description": "Khi vào tầng 3, nhận {0} <color=#5bffde>Quà E.G.O Bậc 3</color> ngẫu nhiên"
     },
     {
       "id": "ACQUIRE_LOWER_TIER_RANDOM_EGO_GIFT_ON_COMBINE",
-      "description": "Khi tổng hợp, nhận một <color=#5bffde>Quà lưu niệm</color> ngẫu nhiên có bậc thấp hơn 2 bậc so với kết quả tổng hợp (Bậc 3 trở lên) (1 lần mỗi Cửa hàng)"
+      "description": "Khi Tổng hợp, nhận thêm một <color=#5bffde>Quà E.G.O</color> ngẫu nhiên thấp hơn kết quả Tổng hợp 2 Bậc (kết quả phải từ Bậc 3 trở lên) (1 lần mỗi Cửa hàng)"
     },
     {
       "id": "ADDITIONAL_START_EGO_GIFT_SELECT",
-      "description": "Số lượng <color=#5bffde>Quà lưu niệm khởi đầu</color> +{0}"
+      "description": "Số lượng <color=#5bffde>Quà E.G.O khởi đầu</color> +{0}"
     },
     {
       "id": "ACQUIRE_3_TIER_RANDOM_KEYWORD_EGO_GIFT_ON_ENTER_1ST_FLOOR",
-      "description": "Khi vào, <color=#5bffde>chọn {0} trong số các Quà lưu niệm Bậc 3</color> ngẫu nhiên của từ khóa đã chọn để nhận"
+      "description": "Khi vào, <color=#5bffde>chọn {0} trong số các Quà E.G.O Bậc 3</color> ngẫu nhiên thuộc từ khóa đã chọn để nhận"
     },
     {
       "id": "REVIVE_ONCE_PER_FLOOR",
@@ -70,7 +70,7 @@
     },
     {
       "id": "ADDITIONAL_SHOP_HIGH_TIER_EGO_GIFT_CHANCE",
-      "description": "Tăng tỷ lệ xuất hiện <color=#5bffde>Quà lưu niệm bậc cao</color> tại Cửa hàng"
+      "description": "Tăng tỷ lệ xuất hiện <color=#5bffde>Quà E.G.O Bậc cao</color> tại Cửa hàng"
     },
     {
       "id": "FREE_SHOP_KEYWORD_REFRESH_EGO_GIFT_ONCE",
@@ -78,11 +78,11 @@
     },
     {
       "id": "ACQUIRE_2_TIER_RANDOM_EGO_GIFT_ON_ENTER_2ND_FLOOR",
-      "description": "Khi vào tầng 2, nhận {0} <color=#5bffde>Quà lưu niệm Bậc 2</color> ngẫu nhiên"
+      "description": "Khi vào tầng 2, nhận {0} <color=#5bffde>Quà E.G.O Bậc 2</color> ngẫu nhiên"
     },
     {
       "id": "ACQUIRE_1_TIER_RANDOM_EGO_GIFT_ON_ENTER_1ST_FLOOR",
-      "description": "Khi vào tầng 1, nhận {0} <color=#5bffde>Quà lưu niệm Bậc 1</color> ngẫu nhiên"
+      "description": "Khi vào tầng 1, nhận {0} <color=#5bffde>Quà E.G.O Bậc 1</color> ngẫu nhiên"
     },
     {
       "id": "MaxSpeedUpAdder",
@@ -94,7 +94,7 @@
     },
     {
       "id": "GiveBuffOnRSOnNewFloorTheme",
-      "description": "Nhận được {2} <color=#5bffde>{1}</color> trong trận chiến Gói chủ đề chưa có ghi chép (từ tầng {4} trở xuống)"
+      "description": "Trong các trận chiến của Gói chủ đề chưa được ghi nhận (chỉ ở tầng {4} trở xuống), nhận {2} <color=#5bffde>{1}</color>"
     },
     {
       "id": "GiveBuffOnRSOnThemePackUnlockCount",

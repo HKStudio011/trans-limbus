@@ -1,0 +1,78 @@
+name: release
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Release version (HK_Vddmmyy_By_AI); blank uses current UTC date"
+        required: false
+        type: string
+  push:
+    tags:
+      - "HK_V*_By_AI"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.event.inputs.version || github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    name: Package and publish release
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Determine release version
+        id: version
+        shell: pwsh
+        run: |
+          $version = '${{ github.event.inputs.version }}'
+          if (-not $version) {
+            if ('${{ github.ref_type }}' -eq 'tag') {
+              $version = '${{ github.ref_name }}'
+            } else {
+              $version = 'HK_V' + [DateTime]::UtcNow.ToString('ddMMyy') + '_By_AI'
+            }
+          }
+          if ($version -notmatch '^HK_V[0-9]{6}_By_AI$') {
+            throw "Invalid release version '$version'. Expected HK_Vddmmyy_By_AI."
+          }
+          "version=$version" >> $env:GITHUB_OUTPUT
+
+      - name: Validate Work data and completion
+        run: node tools/ci/validate-work.mjs --require-complete
+
+      - name: Package release ZIP
+        shell: pwsh
+        run: |
+          $version = '${{ steps.version.outputs.version }}'
+          & tools/ci/package-release.ps1 -Version $version -OutFile "$env:RUNNER_TEMP/$version.zip"
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.version.outputs.version }}
+          name: Trans Limbus — ${{ steps.version.outputs.version }}
+          body: |
+            ## Trans Limbus — Bản dịch tiếng Việt
+
+            ZIP chứa toàn bộ dữ liệu `Work/` dưới thư mục `${{ steps.version.outputs.version }}/`.
+
+            - Commit: `${{ github.sha }}`
+            - Nội dung: JSON localization và TTF fonts.
+
+            ### Cài đặt
+
+            1. Tải và giải nén ZIP vào thư mục `LimbusCompany_Data/Lang/`.
+            2. Mở `config.json` và đặt `"lang"` thành `${{ steps.version.outputs.version }}`.
+            3. Khởi động game và chọn bản dịch vừa cài.
+          files: ${{ runner.temp }}/${{ steps.version.outputs.version }}.zip

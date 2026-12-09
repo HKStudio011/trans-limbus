@@ -1,0 +1,679 @@
+{
+  "dataList": [
+    {
+      "id": 600201,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Vân Hành",
+          "desc": "[WhenUse] Nếu mục tiêu có từ 6 [Laceration] trở lên, Sức mạnh Đồng xu +1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây +2 Số lượng [Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [AttackDown]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [Laceration] (1 lần mỗi Kĩ năng)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Sử dụng lại Đồng xu này (1 lần mỗi Kĩ năng)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600202,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Ám Vân",
+          "desc": "[WhenUse] Nếu mục tiêu có từ 6 [Laceration] trở lên, Sức mạnh Đồng xu +1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 3 [Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Paralysis]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nhận +2 Số lượng [Laceration] (1 lần mỗi Kĩ năng)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Sử dụng lại Đồng xu này (1 lần mỗi Kĩ năng)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600203,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Tư thế Rút kiếm",
+          "desc": "[WhenUse] Hồi 5 Tinh thần\n- Khi HP từ 50% trở xuống, thay vào đó hồi 10 Tinh thần",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [SlashTakeDamageUp]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [DefenseDown]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600204,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Vân Trảm",
+          "desc": "Ưu tiên mục tiêu có Cường độ [Laceration] cao nhất\n[WhenUse]\n- Nhận +1 Trọng lượng Tấn công và Sức mạnh Đồng xu +1 với mỗi 50 [SharpSensibility]\n- Gây +(Giá trị [SharpSensibility])% sát thương\n[WhenUse] Gây +(Cường độ [Laceration] của mục tiêu chính)% sát thương (tối đa 50%)\n[DefeatDuel] Nhận 3 [Paralysis], gây -75% sát thương và sát thương từ Kĩ năng này không thể khiến mục tiêu bị Choáng\n[EndSkillAll] Tiêu hao toàn bộ [SharpSensibility]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây 3 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây 3 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây +3 Số lượng [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Nếu mục tiêu có từ 5 Số lượng [Laceration] trở lên, kích hoạt [Laceration] trên mục tiêu 2 lần. Mục tiêu mất 2 Số lượng [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600205,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Vũ Trảm",
+          "desc": "[WhenUse] Nếu mục tiêu có từ 6 [Laceration] trở lên, Sức mạnh Đồng xu +1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây +2 Số lượng [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây 3 [AttackDown]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 3 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Nếu mục tiêu có từ 10 Số lượng [Laceration] trở lên, kích hoạt [Laceration] trên mục tiêu 1 lần. Mục tiêu mất 1 Số lượng [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600206,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Hắc Vân Trảm",
+          "desc": "[WhenUse] Nếu mục tiêu có từ 6 [Laceration] trở lên, Sức mạnh Đồng xu +1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây 3 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây 2 [Paralysis]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây +2 Số lượng [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây +2 Số lượng [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Nếu mục tiêu có từ 10 Số lượng [Laceration] trở lên, kích hoạt [Laceration] trên mục tiêu 1 lần. Mục tiêu mất 1 Số lượng [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600207,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Chém Không Gian [Hắc Vân]",
+          "desc": "Ưu tiên mục tiêu có Cường độ [Laceration] cao nhất\n[WhenUse]\n- Nhận +1 Trọng lượng Tấn công với mỗi 25 [SharpSensibility]\n- Sức mạnh Đồng xu +1 với mỗi 50 [SharpSensibility]\n- Gây +(Giá trị [SharpSensibility])% sát thương\n[WhenUse] Gây +(tổng Cường độ [Laceration] và Số lượng [Laceration] của mục tiêu chính)% sát thương (tối đa 100%)\n[DefeatDuel] Nhận 4 [Paralysis], gây -75% sát thương và sát thương từ Kĩ năng này không thể khiến mục tiêu bị Choáng\n[EndSkillAll] Tiêu hao toàn bộ [SharpSensibility]",
+          "flavor": "Một kiếm thuật do Tổ trưởng Tổ thứ Hai của Hội Hắc Vân sáng tạo. Nhát chém tuy chưa đạt đến mức hoàn hảo, nhưng trong một khoảnh khắc ngắn ngủi, nó vẫn cắt đứt cả không gian.",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây +2 Số lượng [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [Laceration] và +2 Số lượng [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Nếu mục tiêu có từ 5 Số lượng [Laceration] trở lên, kích hoạt [Laceration] trên mục tiêu 2 lần. Mục tiêu mất 2 Số lượng [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 601101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Truy Kích Động Áp",
+          "desc": "[WhenUse] Sức mạnh Đồng xu +1 với mỗi [DogThunder] trên bản thân (tối đa 3)\n[WhenUse] Gây +15% sát thương với mỗi tổng 5 ([Laceration] + [Burst]) trên mục tiêu (tối đa 60%)\n[WhenUse] Nếu mục tiêu có từ 3 [ElectricShock] trở lên, chuyển toàn bộ Đồng xu của Kĩ năng này thành [SuperCoin]\n[DefeatDuel] Gây -50% sát thương và sát thương từ Kĩ năng này không thể khiến mục tiêu bị Choáng",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 5 [Burst] vào lượt tiếp theo"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây +4 Số lượng [Burst] vào lượt tiếp theo"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 601102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Cột Thu Lôi",
+          "desc": "[WhenUse] Sức mạnh Đồng xu +1 với mỗi [DogThunder] trên bản thân (tối đa 3)\n[WhenUse] Gây +20% sát thương với mỗi tổng 5 ([Laceration] + [Burst]) trên mục tiêu (tối đa 80%)\n[WhenUse] Nếu mục tiêu có từ 3 [ElectricShock] trở lên, chuyển toàn bộ Đồng xu của Kĩ năng này thành [SuperCoin]\n[DefeatDuel] Gây -50% sát thương và sát thương từ Kĩ năng này không thể khiến mục tiêu bị Choáng",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 5 [Burst] và +2 Số lượng [Burst] vào lượt tiếp theo"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 601103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Xích Lôi",
+          "desc": "[WhenUse] Nhận +1 Trọng lượng Tấn công với mỗi 2 [ElectricPolePower] trên bản thân (tối đa 5)\n[WhenUse] Sức mạnh Cuối cùng +1 và gây +10% sát thương với mỗi [ElectricPolePower] trên bản thân (lần lượt tối đa 10, tối đa 100%)\n[WhenUse] Gây +15% sát thương với mỗi tổng 5 ([Laceration] + [Burst]) trên mục tiêu chính (tối đa 60%)\n[DefeatDuel] Gây -50% sát thương và sát thương từ Kĩ năng này không thể khiến mục tiêu bị Choáng\n[EndSkill] [ElectricPolePower] hết hạn",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 10 [Burst] vào lượt tiếp theo"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây +2 Số lượng [Burst] vào lượt tiếp theo"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600703,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Xử Lý Rác",
+          "desc": "Nếu mục tiêu có từ 4 [Laceration] trở lên, Sức mạnh Đồng xu +1\n[DefeatDuel] Sát thương từ Kĩ năng này không thể khiến mục tiêu bị Choáng",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 4 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây +1 Số lượng [Laceration]"
+                },
+                {
+                  "desc": "Khi Đồng xu này đánh trúng, hồi HP bằng 30% sát thương HP đã gây ra"
+                },
+                {
+                  "desc": "[OnSucceedAttackHead] Sử dụng lại Đồng xu này (3 lần mỗi Kĩ năng)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "333..1973",
+          "desc": "[StartBattle] Nhận 4 [Persistent]\n[DefeatDuel] Sát thương từ Kĩ năng này không thể khiến mục tiêu bị Choáng",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Giảm Ngưỡng Choáng của bản thân đi 5"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây +3 Số lượng Xuất huyết"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600706,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Đêm Nơi Ngõ Hẻm",
+          "desc": "Nếu mục tiêu có từ 2 [Laceration] trở lên, Sức mạnh Đồng xu +1\n[DefeatDuel] Sát thương từ Kĩ năng này không thể khiến mục tiêu bị Choáng",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Hồi 8 HP"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây +2 Số lượng [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Hồi 8 HP"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Giảm Ngưỡng Choáng của bản thân đi 8"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Kích hoạt [Laceration] trên mục tiêu 1 lần (giảm 1 Số lượng [Laceration])"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Cú Chạm Cần Thiết",
+          "desc": "[WhenUse] Nhận +5 Số lượng [ChargeRouge]\n[WhenUse] Nếu mục tiêu có từ 5 [Laceration] trở lên, Sức mạnh Cơ bản +1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận +5 Số lượng [ChargeRouge]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Ồ, không hẳn là phong cách chúng ta mong muốn.",
+          "desc": "[WhenUse] Nhận +3 Số lượng [ChargeRouge]\n[WhenUse] Nếu mục tiêu có từ 5 [Laceration] trở lên, Sức mạnh Đồng xu +1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây +2 Số lượng [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Phản hồi",
+          "desc": "[WhenUse] Sức mạnh Đồng xu +1 với mỗi 3 Số lượng [Laceration] trên mục tiêu (tối đa 2)\n[WhenUse] Ở 10+ Số lượng [ChargeRouge], tiêu thụ 10 Số lượng [ChargeRouge] trên bản thân để nhận Sức mạnh Đồng xu +1; chuyển toàn bộ Đồng xu của Kĩ năng này thành [SuperCoin]\n[WhenUse] Nhận +5 Số lượng [ChargeRouge]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 3 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 3 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [AttackDown] vào lượt tiếp theo"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Điều phối",
+          "desc": "[WhenUse] Sức mạnh Cuối cùng +2 (tối đa 10) và gây +10% sát thương (tối đa 50%) <color=#ff6000><mark=#ff000040><b><u>với mỗi bộ phận Vạt Tay áo Đặc trưng Le Rouge chưa bị phá hủy</u></b></mark></color>\n[WinDuel] Tiêu thụ toàn bộ Số lượng [ChargeRouge] trên bản thân và gây +5% sát thương với mỗi Số lượng [ChargeRouge] đã tiêu thụ (tối đa 100%)\n[DefeatDuel] Gây -80% sát thương và sát thương từ Kĩ năng này không thể khiến mục tiêu bị Choáng",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây +2 Số lượng [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Kích hoạt [Laceration] trên mục tiêu 1 lần. Mục tiêu mất 1 Số lượng [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Phản hồi Mãnh liệt",
+          "desc": "[WhenUse] Sức mạnh Đồng xu +1 với mỗi 3 Số lượng [Laceration] trên mục tiêu (tối đa 2)\n[WhenUse] Ở 10+ Số lượng [ChargeRouge], tiêu thụ 10 Số lượng [ChargeRouge] trên bản thân để nhận Sức mạnh Đồng xu +1; chuyển toàn bộ Đồng xu của Kĩ năng này thành [SuperCoin]\n[WhenUse] Nhận +5 Số lượng [ChargeRouge]\n[WinDuel] Nhận +5 Số lượng [ChargeRouge]",
+          "flavor": "Rốt cuộc <b>ai</b> bình thường lại cho rằng làm thế này là hoàn thành tốt công việc chứ? Giơ tay xem nào?",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [Binding] vào lượt tiếp theo"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Ở 10+ Số lượng [ChargeRouge], tiêu thụ 10 Số lượng [ChargeRouge] trên bản thân để sử dụng lại Đồng xu này (1 lần mỗi Kĩ năng)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600106,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Xin mọi người chú ý! Tôi xin thông báo định hướng thương hiệu của Le Rouge từ nay về sau.",
+          "desc": "[CantDuel]\n[SupportEnemy]\n\n[WhenUse] Tất cả đồng minh khác nhận +10 Số lượng [ChargeRouge]",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600107,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Tái Định vị Thương hiệu",
+          "desc": "[CantDuel]\n[CantIdentify]\n\n[WhenUse] Khi kết thúc lượt: Tiêu diệt tất cả Nhân viên cấp cao Le Rouge còn lại và nhận 1 [RougeManagerInterior] với mỗi Nhân viên cấp cao Le Rouge bị tiêu diệt\n- Nhận thêm 1 cộng dồn [RougeManagerInterior] với mỗi 25% HP hiện tại còn lại của Nhân viên cấp cao Le Rouge nói trên (tối đa 4)\n[EndBattle] Triệu hồi 3 Nhân viên cấp cao Le Rouge vào lượt tiếp theo",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

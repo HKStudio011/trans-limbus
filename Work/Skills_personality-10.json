@@ -3187,6 +3187,393 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1101701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Va Chạm",
+          "desc": "[WhenUse] Nhận 1 [Breath]\n[ComboSkill]: Khi Cộng hưởng với Kĩ năng của Fixer Don Quixote thuộc <noparse>Văn phòng Nêm</noparse>, nhận các hiệu ứng sau (1 lần mỗi lượt):\n- [WhenUse] Sức mạnh Đối kháng +1\n- [WhenUse] Nhận 1 [BattleFieldKnow]\n- [WhenUse] Tái sử dụng Đồng xu cuối cùng 1 lần",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận 1 [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [Vibration]"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Gây 1 [WedgeMarkYellow]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Va Chạm",
+          "desc": "<style=\"highlight\">[WhenUse] Với mỗi 4 tổng (Sức mạnh [Breath] của bản thân + Sức mạnh [Vibration] của mục tiêu), Sức mạnh Cuối cùng +1 (Tối đa 2)</style>\n[WhenUse] Nhận <style=\"highlight\">2</style> [Breath]\n[ComboSkill]: Khi Cộng hưởng với Kĩ năng của Fixer Don Quixote thuộc <noparse>Văn phòng Nêm</noparse>, nhận các hiệu ứng sau (1 lần mỗi lượt):\n- [WhenUse] Sức mạnh Đối kháng +<style=\"highlight\">2</style>\n- [WhenUse] Nhận 1 [BattleFieldKnow]\n- [WhenUse] Tái sử dụng Đồng xu cuối cùng 1 lần",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận <style=\"highlight\">2</style> [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [Vibration]"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Gây 1 [WedgeMarkYellow]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Va Chạm",
+          "desc": "[WhenUse] Với mỗi 4 tổng (Sức mạnh [Breath] của bản thân + Sức mạnh [Vibration] của mục tiêu), Sức mạnh Cuối cùng +1 (Tối đa <style=\"highlight\">3</style>)\n[WhenUse] Nhận 2 [Breath]\n[ComboSkill]: Khi Cộng hưởng với Kĩ năng của Fixer Don Quixote thuộc <noparse>Văn phòng Nêm</noparse>, nhận các hiệu ứng sau (1 lần mỗi lượt):\n- [WhenUse] Sức mạnh Đối kháng +2\n- [WhenUse] Nhận 1 [BattleFieldKnow]\n- [WhenUse] Tái sử dụng Đồng xu cuối cùng 1 lần",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận 2 [Breath]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [Vibration]"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Gây 1 [WedgeMarkYellow]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Thừa Thế Tấn Công",
+          "desc": "[WhenUse] Nhận 2 [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận 1 [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [Vibration] tăng thêm 2"
+                }
+              ]
+            },
+            {}
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Thừa Thế Tấn Công",
+          "desc": "<style=\"highlight\">[WhenUse] Nếu tổng (Sức mạnh [Breath] của bản thân + Sức mạnh [Vibration] của mục tiêu) từ 6 trở lên, Sức mạnh Đồng xu +1</style>\n[WhenUse] Nhận <style=\"highlight\">3</style> [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận <style=\"highlight\">2</style> [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [Vibration] tăng thêm 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">Với mỗi [BattleFieldKnow] của bản thân, Sát thương +5% (Tối đa 15%)</style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Thừa Thế Tấn Công",
+          "desc": "[WhenUse] Nếu tổng (Sức mạnh [Breath] của bản thân + Sức mạnh [Vibration] của mục tiêu) từ 6 trở lên, Sức mạnh Đồng xu +1\n[WhenUse] Nhận 3 [Breath] <style=\"highlight\"></style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận 2 [Breath]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [Vibration] tăng thêm 2"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Với mỗi [BattleFieldKnow] của bản thân, Sát thương +5% (Tối đa <style=\"highlight\">20</style>%)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101703,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Quét Thương",
+          "desc": "[WhenUse] Nếu tổng (Sức mạnh [Breath] của bản thân + Sức mạnh [Vibration] của mục tiêu) từ 6 trở lên, Sức mạnh Đồng xu +1\n[WhenUse] Nhận 2 [Breath]\n[ComboSkill]: Khi Cộng hưởng với Kĩ năng của Fixer Don Quixote thuộc <noparse>Văn phòng Nêm</noparse>, nhận các hiệu ứng sau (1 lần mỗi lượt):\n- [WhenUse] Sức mạnh Đối kháng +1\n- [WhenUse] Nhận 1 [BattleFieldKnow]\n- [WhenUse] Sát thương +20%",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận 4 [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [Vibration] tăng thêm 3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Với mỗi [BattleFieldKnow] của bản thân, Sát thương +10% (Tối đa 40%)"
+                },
+                {
+                  "desc": "Nếu mục tiêu ở trạng thái [Switch_Vibration] hoặc [FusionVibration], Sát thương +20%"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nếu mục tiêu không ở trạng thái [Switch_Vibration], kích hoạt [Switch_Vibration] sang [VibrationCollapse]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion]; sau đó, Số lượng [Vibration] của mục tiêu giảm 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Quét Thương",
+          "desc": "[WhenUse] Nếu tổng (Sức mạnh [Breath] của bản thân + Sức mạnh [Vibration] của mục tiêu) từ 6 trở lên, Sức mạnh Đồng xu +1\n[WhenUse] Nhận 2 [Breath]\n[ComboSkill]: Khi Cộng hưởng với Kĩ năng của Fixer Don Quixote thuộc <noparse>Văn phòng Nêm</noparse>, nhận các hiệu ứng sau (1 lần mỗi lượt):\n- [WhenUse] Sức mạnh Đối kháng +<style=\"highlight\">3</style>\n- [WhenUse] Nhận 1 [BattleFieldKnow]\n- [WhenUse] Sát thương +<style=\"highlight\">30</style>%",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận 4 [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [Vibration] tăng thêm 3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Với mỗi [BattleFieldKnow] của bản thân, Sát thương +10% (Tối đa 40%)"
+                },
+                {
+                  "desc": "Nếu mục tiêu ở trạng thái [Switch_Vibration] hoặc [FusionVibration], Sát thương +<style=\"highlight\">30</style>%"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nếu mục tiêu không ở trạng thái [Switch_Vibration], kích hoạt [Switch_Vibration] sang [VibrationCollapse]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion]; sau đó, Số lượng [Vibration] của mục tiêu giảm 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Điều Hòa Hơi Thở",
+          "desc": "[WhenUse] Nếu Sức mạnh [Breath] từ 6 trở lên, Sức mạnh Đồng xu +1\n[OnSucceedEvade] Nhận 1 [Breath] (3 lần mỗi lượt)\n[OnBattleEnd] Nếu đơn vị này không nhận được [BattleFieldKnow] từ hiệu ứng Kĩ năng trong lượt này, nhận 1 [BattleFieldKnow] (1 lần mỗi lượt)",
+          "coinlist": [
+            {}
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Điều Hòa Hơi Thở",
+          "desc": "<style=\"highlight\">[StartBattle] Nếu mục tiêu có từ 4 [WedgeMarkYellow] trở lên, thay vào đó kích hoạt \"Ta Sẽ Xuyên Thấu Ngươi Nhanh Và Chuẩn Xác\" (1 lần mỗi lượt; có thể kích hoạt cho tấn công một chiều)</style>\n[WhenUse] Nếu Sức mạnh [Breath] từ 6 trở lên, Sức mạnh Đồng xu +1\n[OnSucceedEvade] Nhận <style=\"highlight\">2</style> [Breath] (3 lần mỗi lượt)\n[OnBattleEnd] Nếu đơn vị này không nhận được [BattleFieldKnow] từ hiệu ứng Kĩ năng trong lượt này, nhận 1 [BattleFieldKnow] (1 lần mỗi lượt)",
+          "coinlist": [
+            {}
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Điều Hòa Hơi Thở",
+          "desc": "[StartBattle] Nếu mục tiêu có từ 4 [WedgeMarkYellow] trở lên, thay vào đó kích hoạt \"Ta Sẽ Xuyên Thấu Ngươi Nhanh Và Chuẩn Xác\" (1 lần mỗi lượt; có thể kích hoạt cho tấn công một chiều)\n[WhenUse] Nếu Sức mạnh [Breath] từ 6 trở lên, Sức mạnh Đồng xu +1\n[OnSucceedEvade] Nhận 2 [Breath] (3 lần mỗi lượt)\n<style=\"highlight\">[OnSucceedEvade] Nhận 1 [Agility] vào lượt tiếp theo (1 lần mỗi lượt)</style>\n[OnBattleEnd] Nếu đơn vị này không nhận được [BattleFieldKnow] từ hiệu ứng Kĩ năng trong lượt này, nhận 1 [BattleFieldKnow] (1 lần mỗi lượt)",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101705,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Ta Sẽ Xuyên Thấu Ngươi Nhanh Và Chuẩn Xác",
+          "desc": "Kĩ năng này được tính là Kĩ năng Tấn công ngay cả khi kích hoạt thay cho Kĩ năng Phòng thủ; kĩ năng này không bị ảnh hưởng bởi các hiệu ứng thay đổi Uy lực Phòng thủ, mà thay vào đó chịu ảnh hưởng của các hiệu ứng thay đổi Uy lực Tấn công\nVới mỗi 2 [WedgeMarkYellow] trên mục tiêu, Sức mạnh Đối kháng +1 (Tối đa 4)\n[WhenUse] Nếu tổng (Sức mạnh [Breath] của bản thân + Sức mạnh [Vibration] của mục tiêu) từ 6 trở lên, Sức mạnh Đồng xu +1\n[WhenUse] Nhận 2 [Breath]\n[ComboSkill]: Khi Cộng hưởng với Kĩ năng của Fixer Don Quixote thuộc <noparse>Văn phòng Nêm</noparse>, nhận các hiệu ứng sau (1 lần mỗi lượt):\n- [WhenUse] Sức mạnh Đối kháng +1\n- [WhenUse] Nhận 1 [BattleFieldKnow]\n- [WhenUse] Sát thương +20%\n[EndSkill] Xóa toàn bộ [WedgeMarkYellow] trên mục tiêu\n[EndSkill] Bản sắc Đại diện <noparse>Văn phòng Nêm</noparse> Outis đồng minh nhận 3 [ComboWedge]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nhận 4 [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [Vibration] tăng thêm 3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Với mỗi [BattleFieldKnow] của bản thân, Sát thương +10% (Tối đa 40%)",
+                  "summary": "Gây thêm sát thương dựa trên [BattleFieldKnow]"
+                },
+                {
+                  "desc": "Nếu mục tiêu ở trạng thái [Switch_Vibration] hoặc [FusionVibration], Sát thương +30%",
+                  "summary": "Sát thương +30%"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Tái sử dụng Đồng xu này (1 lần mỗi Kĩ năng)"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Nếu mục tiêu không ở trạng thái [Switch_Vibration], kích hoạt [Switch_Vibration] sang [VibrationCollapse]",
+                  "summary": "[ReUseOnSucceedAttack] Kích hoạt [Switch_Vibration] sang [VibrationCollapse]"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Gây sát thương Đâm bằng ([WedgeMarkYellow] trên mục tiêu x 6)% sát thương cuối cùng của Đồng xu này (Tối đa 48%)",
+                  "summary": "[ReUseOnSucceedAttack] Gây sát thương Đâm dựa trên [WedgeMarkYellow] trên mục tiêu"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Kích hoạt [VibrationExplosion] 2 lần; sau đó, Số lượng [Vibration] của mục tiêu giảm 2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Ta Sẽ Xuyên Thấu Ngươi Nhanh Và Chuẩn Xác",
+          "desc": "Kĩ năng này được tính là Kĩ năng Tấn công ngay cả khi kích hoạt thay cho Kĩ năng Phòng thủ; kĩ năng này không bị ảnh hưởng bởi các hiệu ứng thay đổi Uy lực Phòng thủ, mà thay vào đó chịu ảnh hưởng của các hiệu ứng thay đổi Uy lực Tấn công\nVới mỗi 2 [WedgeMarkYellow] trên mục tiêu, Sức mạnh Đối kháng +1 (Tối đa 4)\n[WhenUse] Nếu tổng (Sức mạnh [Breath] của bản thân + Sức mạnh [Vibration] của mục tiêu) từ 6 trở lên, Sức mạnh Đồng xu +1\n[WhenUse] Nhận 2 [Breath]\n[ComboSkill]: Khi Cộng hưởng với Kĩ năng của Fixer Don Quixote thuộc <noparse>Văn phòng Nêm</noparse>, nhận các hiệu ứng sau (1 lần mỗi lượt):\n- [WhenUse] Sức mạnh Đối kháng +<style=\"highlight\">3</style>\n- [WhenUse] Nhận 1 [BattleFieldKnow]\n- [WhenUse] Sát thương +<style=\"highlight\">30</style>%\n[EndSkill] Xóa toàn bộ [WedgeMarkYellow] trên mục tiêu\n[EndSkill] Bản sắc Đại diện <noparse>Văn phòng Nêm</noparse> Outis đồng minh nhận 3 [ComboWedge]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nhận 4 [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Số lượng [Vibration] tăng thêm 3"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Với mỗi [BattleFieldKnow] của bản thân, Sát thương +10% (Tối đa 40%)",
+                  "summary": "Gây thêm sát thương dựa trên [BattleFieldKnow]"
+                },
+                {
+                  "desc": "Nếu mục tiêu ở trạng thái [Switch_Vibration] hoặc [FusionVibration], Sát thương +30%",
+                  "summary": "Sát thương +30%"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Tái sử dụng Đồng xu này (1 lần mỗi Kĩ năng)"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Nếu mục tiêu không ở trạng thái [Switch_Vibration], kích hoạt [Switch_Vibration] sang [VibrationCollapse]",
+                  "summary": "[ReUseOnSucceedAttack] Kích hoạt [Switch_Vibration] sang [VibrationCollapse]"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Gây sát thương Đâm bằng ([WedgeMarkYellow] trên mục tiêu x 6)% sát thương cuối cùng của Đồng xu này (Tối đa 48%)",
+                  "summary": "[ReUseOnSucceedAttack] Gây sát thương Đâm dựa trên [WedgeMarkYellow] trên mục tiêu"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Kích hoạt [VibrationExplosion] 2 lần; sau đó, Số lượng [Vibration] của mục tiêu giảm 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
