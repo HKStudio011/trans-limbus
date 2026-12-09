@@ -15,7 +15,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: release-${{ github.event.inputs.version || github.ref_name }}
+  group: release
   cancel-in-progress: false
 
 jobs:
@@ -34,11 +34,15 @@ jobs:
       - name: Determine release version
         id: version
         shell: pwsh
+        env:
+          VERSION_INPUT: ${{ github.event.inputs.version }}
+          REF_NAME: ${{ github.ref_name }}
+          REF_TYPE: ${{ github.ref_type }}
         run: |
-          $version = '${{ github.event.inputs.version }}'
+          $version = $env:VERSION_INPUT
           if (-not $version) {
-            if ('${{ github.ref_type }}' -eq 'tag') {
-              $version = '${{ github.ref_name }}'
+            if ($env:REF_TYPE -eq 'tag') {
+              $version = $env:REF_NAME
             } else {
               $version = 'HK_V' + [DateTime]::UtcNow.ToString('ddMMyy') + '_By_AI'
             }
@@ -52,10 +56,19 @@ jobs:
         run: node tools/ci/validate-work.mjs --require-complete
 
       - name: Package release ZIP
+        id: package
         shell: pwsh
+        env:
+          RELEASE_VERSION: ${{ steps.version.outputs.version }}
         run: |
-          $version = '${{ steps.version.outputs.version }}'
-          & tools/ci/package-release.ps1 -Version $version -OutFile "$env:RUNNER_TEMP/$version.zip"
+          & tools/ci/package-release.ps1 -Version $env:RELEASE_VERSION -OutFile "$env:RUNNER_TEMP/$env:RELEASE_VERSION.zip"
+          Add-Type -AssemblyName System.IO.Compression.FileSystem
+          $archive = [IO.Compression.ZipFile]::OpenRead("$env:RUNNER_TEMP/$env:RELEASE_VERSION.zip")
+          try {
+            "count=$($archive.Entries.Count)" >> $env:GITHUB_OUTPUT
+          } finally {
+            $archive.Dispose()
+          }
 
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
@@ -68,6 +81,7 @@ jobs:
             ZIP chứa toàn bộ dữ liệu `Work/` dưới thư mục `${{ steps.version.outputs.version }}/`.
 
             - Commit: `${{ github.sha }}`
+            - Số tệp: `${{ steps.package.outputs.count }}`
             - Nội dung: JSON localization và TTF fonts.
 
             ### Cài đặt
