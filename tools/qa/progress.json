@@ -9704,6 +9704,14 @@
     "EGOVoiceDig/Voice_EGO_Ishmael_8.json"
    ],
    "note": "Update 101226 voice: dich 86 record; 140 chuoi; verify OK"
+  },
+  {
+   "ts": "2026-12-10T16:38:39.064Z",
+   "action": "done",
+   "files": [
+    "LimtochessUI.json"
+   ],
+   "note": "Update 101226 Limtochess: xu ly 103 record moi; 97 chuoi sua; 0 ERROR; WARN nhan hien thi duoc giu"
   }
  ],
  "files": {
@@ -59350,13 +59358,9 @@
   "LimtochessUI.json": {
    "group": "ui",
    "size": 159264,
-   "status": "in_progress",
+   "status": "done",
    "attempts": 2,
    "history": [
-    {
-     "ts": "2026-12-06T06:43:02.013Z",
-     "action": "reset"
-    },
     {
      "ts": "2026-12-06T06:47:58.376Z",
      "action": "claim"
@@ -59373,10 +59377,15 @@
     {
      "ts": "2026-12-10T05:34:40.913Z",
      "action": "claim"
+    },
+    {
+     "ts": "2026-12-10T16:38:39.058Z",
+     "action": "done",
+     "note": "Update 101226 Limtochess: xu ly 103 record moi; 97 chuoi sua; 0 ERROR; WARN nhan hien thi duoc giu"
     }
    ],
-   "finished": "2026-12-06T07:46:50.721Z",
-   "note": "Update Limtochess: xu ly 109 record moi; 111 chuoi thay doi gom 6 QA cu; 0 ERROR; khong con WARN newline; WARN nhan hien thi duoc giu",
+   "finished": "2026-12-10T16:38:39.058Z",
+   "note": "Update 101226 Limtochess: xu ly 103 record moi; 97 chuoi sua; 0 ERROR; WARN nhan hien thi duoc giu",
    "started": "2026-12-10T05:34:40.913Z"
   },
   "PanicInfo-schema.json": {
@@ -59908,5 +59917,5 @@
    "note": "Update 101226 gameplay files: dich 76 record moi; 283 chuoi; 0 ERROR; WARN nhan hien thi duoc giu"
   }
  },
- "updated": "2026-12-10T15:32:27.023Z"
+ "updated": "2026-12-10T16:38:39.064Z"
 }
