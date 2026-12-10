@@ -5,20 +5,20 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Ironsteed Trample",
-          "desc": "[WhenUse] If target has 6+ ([Burst] + [Vibration]), Base Power +3\n[DefeatDuel] Reduce target's [Vibration] Potency by 2",
+          "name": "Thiết Mã Toái",
+          "desc": "[WhenUse] Nếu tổng [Burst] và [Vibration] của mục tiêu từ 6 trở lên, Sức mạnh Cơ bản +3\n[DefeatDuel] Cường độ [Vibration] của mục tiêu giảm 2",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Burst]"
+                  "desc": "[OnSucceedAttack] Gây 1 [Burst]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +1 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Số lượng [Burst] tăng thêm 1"
                 }
               ]
             }
@@ -31,34 +31,34 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Rupturing Trample",
-          "desc": "[WhenUse] Base Power +2 for every 4 ([Burst] + [Vibration]) on target (max 4)",
+          "name": "Phá Đạp Toái",
+          "desc": "[WhenUse] Mỗi 4 tổng [Burst] và [Vibration] của mục tiêu, Sức mạnh Cơ bản +2 (Tối đa 4)",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +3 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Số lượng [Burst] tăng thêm 3"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Vibration]"
+                  "desc": "[OnSucceedAttack] Gây 3 [Vibration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Burst]"
+                  "desc": "[OnSucceedAttack] Gây 2 [Burst]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Vibration] Count"
+                  "desc": "[OnSucceedAttack] Số lượng [Vibration] tăng thêm 2"
                 }
               ]
             }
@@ -71,13 +71,13 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Line-Crushing Cavalry Charge",
-          "desc": "[WhenUse] If target has 6+ ([Burst] + [Vibration]), Base Power +2\n[WhenUse] At -30 or lower SP, this unit's Coins always flip Tails\n[DefeatDuel] Reduce target's [Vibration] Potency by 2",
+          "name": "Mã Trận Phấn Toái",
+          "desc": "[WhenUse] Nếu tổng [Burst] và [Vibration] của mục tiêu từ 6 trở lên, Sức mạnh Cơ bản +2\n[WhenUse] Nếu Tinh thần của bản thân từ -30 trở xuống, Đồng xu của bản thân luôn ra mặt sấp\n[DefeatDuel] Cường độ [Vibration] của mục tiêu giảm 2",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 8 [Burst] and +5 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Gây 8 [Burst], Số lượng [Burst] tăng thêm 5"
                 }
               ]
             }
@@ -90,33 +90,33 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Trample and Decapitate",
-          "desc": "[WhenUse] Base Power +2 for every 4 ([Burst] + [Vibration]) on target (max 4)\n- At 15+ ([Burst] + [Vibration]) on target, Minus Coin Power +1",
+          "name": "Kích Toái Trảm",
+          "desc": "[WhenUse] Mỗi 4 tổng [Burst] và [Vibration] của mục tiêu, Sức mạnh Cơ bản +2 (Tối đa 4)\n- Nếu tổng [Burst] và [Vibration] của mục tiêu từ 15 trở lên, Sức mạnh Đồng xu Trừ +1",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Burst]"
+                  "desc": "[OnSucceedAttack] Gây 2 [Burst]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +1 [Vibration] Count"
+                  "desc": "[OnSucceedAttack] Số lượng [Vibration] tăng thêm 1"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Số lượng [Burst] tăng thêm 2"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [Vibration]"
+                  "desc": "[OnSucceedAttack] Gây 2 [Vibration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion]. Số lượng [Vibration] của mục tiêu giảm 1"
                 }
               ]
             }
@@ -129,8 +129,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Filthy snakes... I'll crush you all...",
-          "desc": "[WhenUse] Base Power +2 for every 4 ([Burst] + [Vibration]) on the main target (max 4)\n- At 10+ ([Burst] + [Vibration]) on the main target, Minus Coin Power +1\n[DefeatDuel] Base Power -8\n[DefeatDuel] Deal -80% damage and damage dealt by this Skill cannot Stagger the target",
+          "name": "Lũ rắn bẩn thỉu... Ta sẽ nghiền nát các ngươi...",
+          "desc": "[WhenUse] Mỗi 4 tổng [Burst] và [Vibration] của mục tiêu chính, Sức mạnh Cơ bản +2 (Tối đa 4)\n- Nếu tổng [Burst] và [Vibration] của mục tiêu chính từ 10 trở lên, Sức mạnh Đồng xu Trừ +1\n[DefeatDuel] Sức mạnh Cơ bản -8\n[DefeatDuel] Sát thương gây ra -80%, và sát thương của Kĩ năng này không thể gây Choáng cho mục tiêu",
           "coinlist": [
             {
               "coindescs": [
@@ -138,7 +138,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 2 [Burst]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây 2 [Burst]"
                 }
               ]
             },
@@ -148,7 +148,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 2 [Vibration]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây 2 [Vibration]"
                 }
               ]
             },
@@ -158,7 +158,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 2 [Burst]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây 2 [Burst]"
                 }
               ]
             },
@@ -168,10 +168,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion]. Số lượng [Vibration] của mục tiêu giảm 1"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict [SweptAwayWei] against sub-targets next turn"
+                  "desc": "[OnSucceedAttack] Gây [SweptAwayWei] cho các mục tiêu phụ vào lượt tiếp theo"
                 }
               ]
             }
@@ -184,8 +184,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Swiftsteed Linebreaker",
-          "desc": "[WhenUse] Base Power +2 for every 4 ([Burst] + [Vibration]) on the main target (max 6)\n[DefeatDuel] Base Power -5\n[DefeatDuel] Deal -80% damage and damage dealt by this Skill cannot Stagger the target",
+          "name": "Bôn Mã Xuyên Trận",
+          "desc": "[WhenUse] Mỗi 4 tổng [Burst] và [Vibration] của mục tiêu chính, Sức mạnh Cơ bản +2 (Tối đa 6)\n[DefeatDuel] Sức mạnh Cơ bản giảm 5\n[DefeatDuel] Sát thương giảm 80%, mục tiêu không bị Choáng bởi sát thương của Kĩ năng này",
           "coinlist": [
             {
               "coindescs": [
@@ -193,10 +193,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] If it's the main target, inflict +5 [Vibration]"
+                  "desc": "[OnSucceedAttack] Nếu là mục tiêu chính, gây 5 [Vibration]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 3 [Vibration] against 1 sub-target"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây 3 [Vibration] cho 1 mục tiêu phụ"
                 }
               ]
             },
@@ -206,10 +206,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion]. Số lượng [Vibration] của mục tiêu giảm 1"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict [SweptAwayWei] against sub-targets next turn"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây [SweptAwayWei] cho các mục tiêu phụ vào lượt tiếp theo"
                 }
               ]
             }
@@ -222,8 +222,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "You Shall Not Pass...!",
-          "desc": "Prioritizes the target with the least [Vibration] Potency\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>If target does not have [Vibration],</color></mark></b></u> Base Power -5\n[WhenUse] Base Power +1 for every 2 [Vibration] on target (max 5)\n[BeforeAttack] <color=#ff6000><mark color=#ff000040><b><u>If target does not have [Vibration],</color></mark></b></u> deal -90% damage\n[DefeatDuel] Base Power -4\n[DefeatDuel] Damage dealt by this Skill cannot Stagger the target",
+          "name": "Tuyệt đối không cho qua chỗ này...!",
+          "desc": "Ưu tiên mục tiêu có Cường độ [Vibration] thấp nhất\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>Nếu mục tiêu không có [Vibration],</color></mark></b></u> Sức mạnh Cơ bản -5\n[WhenUse] Mỗi 2 [Vibration] trên mục tiêu, Sức mạnh Cơ bản +1 (Tối đa 5)\n[BeforeAttack] <color=#ff6000><mark color=#ff000040><b><u>Nếu mục tiêu không có [Vibration],</color></mark></b></u> gây -90% sát thương\n[DefeatDuel] Sức mạnh Cơ bản -4\n[DefeatDuel] Sát thương của Kĩ năng này không thể gây Choáng cho mục tiêu",
           "coinlist": [
             {
               "coindescs": [
@@ -231,7 +231,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion]. Số lượng [Vibration] của mục tiêu giảm 1"
                 }
               ]
             },
@@ -241,7 +241,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion]. Số lượng [Vibration] của mục tiêu giảm 1"
                 }
               ]
             },
@@ -251,7 +251,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion]. Số lượng [Vibration] của mục tiêu giảm 1"
                 }
               ]
             },
@@ -261,7 +261,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion]. Số lượng [Vibration] của mục tiêu giảm 1"
                 }
               ]
             }
@@ -274,8 +274,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Mad Steed's Voidrender",
-          "desc": "Deal +1% damage for every 1% missing HP on self (max 80%)\n[BeforeAttack] At 50% or less HP, gain +2 more Atk Weight\n[BeforeAttack] If this unit does not have [LegStrengthHorse], this Skill deals +120% damage; then, gain 2 [Vulnerable] next turn\n[DefeatDuel] Base Power -12\n[DefeatDuel] Deal -80% damage and damage dealt by this Skill cannot Stagger the target",
+          "name": "Cuồng Mã Liệt Không Xung",
+          "desc": "Mỗi 1% Máu đã mất của bản thân, sát thương +1% (Tối đa 80%)\n[BeforeAttack] Nếu Máu của bản thân từ 50% trở xuống, Trọng lượng Tấn công +2\n[BeforeAttack] Nếu bản thân không có [LegStrengthHorse], sát thương của Kĩ năng này +120%, lượt tiếp theo nhận 2 [Vulnerable]\n[DefeatDuel] Sức mạnh Cơ bản giảm 12\n[DefeatDuel] Sát thương giảm 80%, mục tiêu không bị Choáng bởi sát thương của Kĩ năng này",
           "coinlist": [
             {
               "coindescs": [
@@ -283,10 +283,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 5 [Burst]"
+                  "desc": "[OnSucceedAttack] Gây 5 [Burst]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 5 [Burst] and +5 [Burst] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây 5 [Burst], Số lượng [Burst] tăng thêm 5"
                 }
               ]
             },
@@ -296,10 +296,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 5 [Vibration]"
+                  "desc": "[OnSucceedAttack] Gây 5 [Vibration]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 5 [Vibration] and +5 [Vibration] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây 5 [Vibration], Số lượng [Vibration] tăng thêm 5"
                 }
               ]
             },
@@ -309,7 +309,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion]. Số lượng [Vibration] của mục tiêu giảm 1"
                 }
               ]
             },
@@ -319,10 +319,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1"
+                  "desc": "[OnSucceedAttack] Kích hoạt [VibrationExplosion]. Số lượng [Vibration] của mục tiêu giảm 1"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Trigger [VibrationExplosion]; then, reduce target's [Vibration] Count by 1."
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Kích hoạt [VibrationExplosion]. Số lượng [Vibration] của mục tiêu giảm 1."
                 }
               ]
             }
@@ -335,20 +335,20 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Frontal Swirl (前旋斬)",
-          "desc": "[WhenUse] Coin Power +1 for every 5 [Laceration] on target (max 2)\n[WhenUse] Gain 1 [SipOfAlcoholJin]",
+          "name": "Tiền Toàn Trảm",
+          "desc": "[WhenUse] Mỗi 5 [Laceration] trên mục tiêu, Sức mạnh Đồng xu +1 (Tối đa 2)\n[WhenUse] Nhận 1 [SipOfAlcoholJin]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                  "desc": "[OnSucceedAttack] Gây 3 [Laceration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] Số lượng [Laceration] tăng thêm 2"
                 }
               ]
             }
@@ -361,23 +361,23 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Way of the Open-throat Chugging (咽道酒)",
-          "desc": "[WhenUse] Coin Power +1 for every 5 [Laceration] on target (max 2)\n[WhenUse] Gain 1 [SipOfAlcoholJin]",
+          "name": "Yết Hầu Tửu",
+          "desc": "[WhenUse] Mỗi 5 [Laceration] trên mục tiêu, Sức mạnh Đồng xu +1 (Tối đa 2)\n[WhenUse] Nhận 1 [SipOfAlcoholJin]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] Số lượng [Laceration] tăng thêm 2"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 4 [Laceration]"
+                  "desc": "[OnSucceedAttack] Gây 4 [Laceration]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] If target has 5+ [Laceration], inflict +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] Nếu [Laceration] của mục tiêu từ 5 trở lên, Số lượng [Laceration] tăng thêm 2"
                 }
               ]
             }
@@ -390,8 +390,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Waterfall (落酒)",
-          "desc": "[WhenUse] If target has 5+ [Laceration], Coin Power +1\n[WhenUse] Base Power +1 for every [DrunkBlood] Count on target (max 2)\n[WinDuel] Gain 1 [SipOfAlcoholJin]\n[DefeatDuel] Lose 2 [SipOfAlcoholJin]",
+          "name": "Lạc Tửu",
+          "desc": "[WhenUse] Nếu [Laceration] của mục tiêu từ 5 trở lên, Sức mạnh Đồng xu +1\n[WhenUse] Mỗi 1 Số lượng [DrunkBlood] trên mục tiêu, Sức mạnh Cơ bản +1 (Tối đa 2)\n[WinDuel] Nhận 1 [SipOfAlcoholJin]\n[DefeatDuel] Mất 2 [SipOfAlcoholJin]",
           "coinlist": [
             {
               "coindescs": [
@@ -399,7 +399,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                  "desc": "[OnSucceedAttack] Gây 3 [Laceration]"
                 }
               ]
             },
@@ -409,7 +409,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                  "desc": "[OnSucceedAttack] Gây 3 [Laceration]"
                 }
               ]
             },
@@ -419,10 +419,10 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                  "desc": "[OnSucceedAttack] Gây 3 [Laceration]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict +3 [Laceration] Count"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Số lượng [Laceration] tăng thêm 3"
                 }
               ]
             }
@@ -435,30 +435,30 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Drunklaim (取)",
-          "desc": "[WhenUse] Coin Power +1 for every 5 [Laceration] on target (max 2)\n[WhenUse] Base Power +1 for every [DrunkBlood] on target (max 2)\n[WhenUse] At 3+ [SipOfAlcoholJin], convert all Coins to [SuperCoin]s\n[DefeatDuel] Deal -80% damage and damage dealt by this Skill cannot Stagger the target",
+          "name": "Thủ",
+          "desc": "[WhenUse] Mỗi 5 [Laceration] trên mục tiêu, Sức mạnh Đồng xu +1 (Tối đa 2)\n[WhenUse] Mỗi 1 [DrunkBlood] trên mục tiêu, Sức mạnh Cơ bản +1 (Tối đa 2)\n[WhenUse] Nếu [SipOfAlcoholJin] của bản thân từ 3 trở lên, tất cả Đồng xu chuyển thành [SuperCoin]\n[DefeatDuel] Sát thương giảm 80%, mục tiêu không bị Choáng bởi sát thương của Kĩ năng này",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                  "desc": "[OnSucceedAttack] Số lượng [Laceration] tăng thêm 2"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 4 [Laceration]"
+                  "desc": "[OnSucceedAttack] Gây 4 [Laceration]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "Deal +1% damage for every ([Laceration] + [Laceration] Count) on the target (max 20%)"
+                  "desc": "Mỗi ([Laceration] + Số lượng [Laceration]) trên mục tiêu, Sát thương +1% (Tối đa 20%)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] If this unit has 3+ [SipOfAlcoholJin], reuse this Skill once (once per Skill)"
+                  "desc": "[OnSucceedAttack] Nếu [SipOfAlcoholJin] của bản thân từ 3 trở lên, sử dụng lại Kĩ năng này 1 lần (1 lần mỗi Kĩ năng)"
                 }
               ]
             }
@@ -471,22 +471,22 @@
       "levelList": [
         {
           "level": 1,
-          "name": "True Decapitation Deathblow (眞鎭終斬)",
-          "desc": "[WhenUse] Coin Power +5 for every 6 [Laceration] on target (max 10)\n[WhenUse] If target has [DrunkBlood], convert all Coins to [SuperCoin]s\n[DefeatDuel] Deal -80% damage and damage dealt by this Skill cannot Stagger the target",
+          "name": "Chân Trấn Chung Trảm",
+          "desc": "[WhenUse] Mỗi 6 [Laceration] trên mục tiêu, Sức mạnh Đồng xu +5 (Tối đa 10)\n[WhenUse] Nếu mục tiêu có [DrunkBlood], tất cả Đồng xu chuyển thành [SuperCoin]\n[DefeatDuel] Sát thương giảm 80%, mục tiêu không bị Choáng bởi sát thương của Kĩ năng này",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "Deal +1% damage for every ([Laceration] + [Laceration] Count) on the target (max 100%)"
+                  "desc": "Mỗi ([Laceration] + Số lượng [Laceration]) trên mục tiêu, Sát thương +1% (Tối đa 100%)"
                 },
                 {
-                  "desc": "Deal +10% damage for every [DrunkBlood] on target (max 50%)"
+                  "desc": "Mỗi 1 [DrunkBlood] trên mục tiêu, Sát thương +10% (Tối đa 50%)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Gain 2 [SipOfAlcoholJin]"
+                  "desc": "[OnSucceedAttack] Nhận 2 [SipOfAlcoholJin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal (([DrunkBlood] on target x 5)% of this Coin's final damage) Lust damage"
+                  "desc": "[OnSucceedAttack] Gây sát thương hệ Sắc dục bằng (([DrunkBlood] trên mục tiêu x 5)% sát thương cuối cùng của Đồng xu này)"
                 }
               ]
             }
@@ -499,8 +499,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Intoxicated Leaning (醉靠)",
-          "desc": "[WhenUse] Gain 100 Shield for every [SipOfAlcoholJin] on self (max 500)\n[WhenUse] If target has [DrunkBlood], inflict 5 [Laceration]",
+          "name": "Túy Kháo",
+          "desc": "[WhenUse] Mỗi 1 [SipOfAlcoholJin] của bản thân, nhận 100 Lá chắn (Tối đa 500)\n[WhenUse] Nếu mục tiêu có [DrunkBlood], gây 5 [Laceration]",
           "coinlist": [
             {}
           ]
@@ -512,20 +512,20 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Drunken Returning Strike (醉回攻)",
-          "desc": "[DuelCounter]\n[WhenUse] Deal +20% damage for every [SipOfAlcoholJin] on self (max 100%)\n[WhenUse] If target has [DrunkBlood], deal +50% damage",
+          "name": "Túy Hồi Công",
+          "desc": "[DuelCounter]\n[WhenUse] Mỗi 1 [SipOfAlcoholJin] của bản thân, Sát thương +20% (Tối đa 100%)\n[WhenUse] Nếu mục tiêu có [DrunkBlood], Sát thương +50%",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 2 [SlashResistDown] next turn"
+                  "desc": "[OnSucceedAttack] Gây 2 [SlashResistDown] vào lượt tiếp theo"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Deal (([DrunkBlood] on target x 5)% of this Coin's final damage) Lust damage"
+                  "desc": "[OnSucceedAttack] Gây sát thương hệ Sắc dục bằng (([DrunkBlood] trên mục tiêu x 5)% sát thương cuối cùng của Đồng xu này)"
                 }
               ]
             }
@@ -538,8 +538,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Ultimate True Decapitation Deathblow (眞-眞鎭終斬)",
-          "desc": "Prioritizes Jia Xichun\n[CantChangeTarget]\n[WhenUse] If this unit's Speed is faster than the target's, Coin Power +1\n[WhenUse] Gain 1 [AttackUp] and 1 [Agility] next turn for every [SipOfAlcoholJin] on self (max 3)\n[WinDuel] Gain +7 Atk Weight",
+          "name": "Chân - Chân Trấn Chung Trảm",
+          "desc": "Chỉ định Jia Xichun làm mục tiêu\n[CantChangeTarget]\n[WhenUse] Nếu Tốc độ của bản thân cao hơn mục tiêu, Sức mạnh Đồng xu +1\n[WhenUse] Mỗi 1 [SipOfAlcoholJin] của bản thân, nhận 1 [AttackUp] và 1 [Agility] vào lượt tiếp theo (Tối đa 3)\n[WinDuel] Trọng lượng Tấn công +7",
           "coinlist": [
             {
               "coindescs": [
@@ -547,16 +547,16 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "Deal +1% damage for every ([Laceration] + [Laceration] Count) on the target (max 100%)"
+                  "desc": "Mỗi ([Laceration] + Số lượng [Laceration]) trên mục tiêu, Sát thương +1% (Tối đa 100%)"
                 },
                 {
-                  "desc": "Deal +10% damage for every [DrunkBlood] on target (max 50%)"
+                  "desc": "Mỗi 1 [DrunkBlood] trên mục tiêu, Sát thương +10% (Tối đa 50%)"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflict 10 [Laceration]"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây 10 [Laceration]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] Deal (([DrunkBlood] on target x 10)% of this Coin's final damage) Lust damage"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Gây sát thương hệ Sắc dục bằng (([DrunkBlood] trên mục tiêu x 10)% sát thương cuối cùng của Đồng xu này)"
                 }
               ]
             }
@@ -569,16 +569,16 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Drunken Decapitation Bladefall (落醉斬)",
-          "desc": "[WhenUse] Base Power +1 for every 5 [Breath] on self (max 2)\n[WhenUse] If this unit's Speed is faster than the target's, Coin Power +1",
+          "name": "Lạc Túy Trảm",
+          "desc": "[WhenUse] Mỗi 5 [Breath] của bản thân, Sức mạnh Cơ bản +1 (Tối đa 2)\n[WhenUse] Nếu Tốc độ của bản thân cao hơn mục tiêu, Sức mạnh Đồng xu +1",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "Ultimate True Decapitation Deathblow (眞-眞鎭終斬) deals +20% damage"
+                  "desc": "Sát thương của Chân - Chân Trấn Chung Trảm +20%"
                 },
                 {
-                  "desc": "[CriticalOnSucceedAttack] Reuse this Coin (5 times max)"
+                  "desc": "[CriticalOnSucceedAttack] Sử dụng lại Đồng xu này (Tối đa 5 lần)"
                 }
               ]
             }
@@ -591,8 +591,8 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Drunken Shadowwalking (醉影步)",
-          "desc": "[WhenUse] Base Power +6 for every 2 surviving ally (max 12)\n[OnSucceedEvade] Gain 3 [Breath]\n[EndBattle] Gain +2 [Breath] Count",
+          "name": "Túy Ảnh Bộ",
+          "desc": "[WhenUse] Mỗi 2 đồng đội còn sống, Sức mạnh Cơ bản +6 (Tối đa 12)\n[OnSucceedEvade] Nhận 3 [Breath]\n[EndBattle] Nhận +2 Số lượng [Breath]",
           "coinlist": [
             {
               "coindescs": [
