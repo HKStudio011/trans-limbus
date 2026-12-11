@@ -2673,6 +2673,522 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1051601,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Tỵ Mộ [巳募]",
+          "desc": "[WhenUse] Nhận +2 Số lượng [Breath]\n[WhenUse] Áp dụng +2 Số lượng [Breath] cho 2 Bản sắc <Hắc Thú - Tỵ> đồng minh khác có thứ tự triển khai sớm nhất (2 lần mỗi lượt)\n[WinDuel] Gây +1 Số lượng [Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Burst]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Giảm 1 [BurstPoison] trên mục tiêu"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Tỵ Mộ [巳募]",
+          "desc": "<style=\"highlight\">[WhenUse] Nếu tổng (Cường độ [Breath] của bản thân + Cường độ [Burst] của mục tiêu) từ 6 trở lên, Sức mạnh Đồng xu +1</style>\n[WhenUse] Nhận +2 Số lượng [Breath]\n[WhenUse] Áp dụng +2 Số lượng [Breath] cho 2 Bản sắc <Hắc Thú - Tỵ> đồng minh khác có thứ tự triển khai sớm nhất (2 lần mỗi lượt)\n[WinDuel] Gây +1 Số lượng [Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Burst]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Gây 1 [SnakePoison]</style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Giảm 1 [BurstPoison] trên mục tiêu<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Tỵ Mộ [巳募]",
+          "desc": "<style=\"highlight\">[WhenUse] Nếu đơn vị này có [SnakeStance], Sức mạnh Cuối cùng +1\n[WhenUse] Sức mạnh Đồng xu +1 cho mỗi 6 (Cường độ [Breath] của bản thân + Cường độ [Burst] của mục tiêu) (tối đa 2)</style>\n[WhenUse] Nhận +2 Số lượng [Breath]\n[WhenUse] Áp dụng +2 Số lượng [Breath] cho 2 Bản sắc <Hắc Thú - Tỵ> đồng minh khác có thứ tự triển khai sớm nhất (2 lần mỗi lượt)\n[WinDuel] Gây +1 Số lượng [Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Burst]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [SnakePoison]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Gây 1 [ParryingResultDown] vào lượt sau</style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Giảm 1 [BurstPoison] trên mục tiêu<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1051602,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Tỵ Nha",
+          "desc": "[WhenUse] Nhận +2 Số lượng [Breath]\n[WinDuel] Gây +1 Số lượng [Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây [BurstPoison]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nhận 1 [SnakeStance]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Giảm 1 [BurstPoison] trên mục tiêu"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Tỵ Nha",
+          "desc": "<style=\"highlight\">[WhenUse] Nếu tổng (Cường độ [Breath] của bản thân + Cường độ [Burst] của mục tiêu) từ 6 trở lên, Sức mạnh Đồng xu +1</style>\n[WhenUse] Nhận +2 Số lượng [Breath]\n[WinDuel] Gây +1 Số lượng [Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Burst]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [Burst]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Nếu Cường độ [Breath] của bản thân từ 30 trở lên, tiêu hao 10 Cường độ [Breath] để Tái sử dụng Đồng xu này 1 lần (1 lần mỗi Kĩ năng)</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây [BurstPoison]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nhận 1 [SnakeStance]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Giảm 1 [BurstPoison] trên mục tiêu<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Tỵ Nha",
+          "desc": "<style=\"highlight\">[WhenUse] Nếu đơn vị này có [SnakeStance], Sức mạnh Cuối cùng +1\n[WhenUse] Sức mạnh Đồng xu +1 cho mỗi 6 (Cường độ [Breath] của bản thân + Cường độ [Burst] của mục tiêu) (tối đa 2)</style>\n[WhenUse] Nhận +<style=\"highlight\">3</style> Số lượng [Breath]\n[WinDuel] Gây +1 Số lượng [Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Burst]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Gây 1 [DefenseDown] vào lượt sau</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nếu Cường độ [Breath] của bản thân từ 30 trở lên, tiêu hao 10 Cường độ [Breath] để Tái sử dụng Đồng xu này 1 lần (1 lần mỗi Kĩ năng)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây [BurstPoison]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nhận 1 [SnakeStance]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Giảm 1 [BurstPoison] trên mục tiêu<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Gây sát thương Đâm bằng 10% sát thương cuối cùng của Đồng xu này</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1051603,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Tuyệt Tỵ Giảo Sát [絶巳絞殺]",
+          "desc": "[BeforeUse] Với 15+ [SnakeHeatMeursault], kích hoạt \"Bá Tỵ Tuyệt Mệnh Tỵ Loạn\" thay thế\n[WhenUse] Nếu đơn vị này có [SnakeStance], Sức mạnh Cuối cùng +1\n[WhenUse] Nếu tổng (Cường độ [Breath] của bản thân + Cường độ [Burst] của mục tiêu) từ 6 trở lên, Sức mạnh Đồng xu +1\n[WhenUse] Nhận +3 Số lượng [Breath]\n[WhenUse] Nhận 3 [SnakeStance]\n[WhenUse] Nếu mục tiêu có [BurstPoison], Sức mạnh Cuối cùng +1\n[WinDuel] Gây +1 Số lượng [Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận 2 Cường độ [Breath]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây +1 Số lượng [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận 2 Cường độ [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [SnakePoison]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Giảm 1 [BurstPoison] trên mục tiêu"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Giảm 1 [BurstPoison] trên mục tiêu"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây [BurstPoison]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Giảm 1 [BurstPoison] trên mục tiêu"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Tuyệt Tỵ Giảo Sát [絶巳絞殺]",
+          "desc": "[BeforeUse] Với 15+ [SnakeHeatMeursault], kích hoạt \"Bá Tỵ Tuyệt Mệnh Tỵ Loạn\" thay thế\n[WhenUse] Nếu đơn vị này có [SnakeStance], Sức mạnh Cuối cùng +<style=\"highlight\">2</style>\n<style=\"highlight\">[WhenUse] Sức mạnh Đồng xu +1 cho mỗi 6 (Cường độ [Breath] của bản thân + Cường độ [Burst] của mục tiêu) (tối đa 2)</style>\n<style=\"highlight\">[WhenUse] Gây +(Cường độ [Breath] của bản thân)% sát thương (tối đa 30%)</style>\n[WhenUse] Nhận +3 Số lượng [Breath]\n[WhenUse] Nhận 3 [SnakeStance]\n[WhenUse] Nếu mục tiêu có [BurstPoison], Sức mạnh Cuối cùng +1\n[WinDuel] Gây +1 Số lượng [Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận 2 Cường độ [Breath]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây +1 Số lượng [Burst]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận 2 Cường độ [Breath]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 2 [SnakePoison]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Giảm 1 [BurstPoison] trên mục tiêu<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Gây sát thương Đâm bằng 10% sát thương cuối cùng của Đồng xu này</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Giảm 1 [BurstPoison] trên mục tiêu<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây [BurstPoison]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Giảm 1 [BurstPoison] trên mục tiêu<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Gây sát thương Đâm bằng 20% sát thương cuối cùng của Đồng xu này</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1051604,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Phản Xúc [反蹴]",
+          "desc": "[CanDuelGuard]\n[StartBattle] Nhận 3 [SnakeStance] vào lượt sau\n[StartBattle] Nhận +2 Số lượng [Breath] (2 lần mỗi lượt)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Phản Xúc [反蹴]",
+          "desc": "[CanDuelGuard]\n[StartBattle] Nhận 3 [SnakeStance] vào lượt sau\n[StartBattle] Nhận +2 Số lượng [Breath] (2 lần mỗi lượt)\n<style=\"highlight\">[StartBattle] Nhận 4 Cường độ [Breath] (2 lần mỗi lượt)\n[WhenUse] Nếu Cường độ [Breath] của bản thân từ 10 trở lên, Sức mạnh Đồng xu +1</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1051605,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Bá Tỵ Tuyệt Mệnh Tỵ Loạn [伯巳絶命巳亂]",
+          "desc": "[WideAreaRampage]\n[WhenUse] Nếu đơn vị này có [SnakeStance], gây +15% sát thương\n[WhenUse] Nếu tổng (Cường độ [Breath] của bản thân + Cường độ [Burst] của mục tiêu) từ 6 trở lên, Sức mạnh Đồng xu +1\n[WhenUse] Nhận +3 Số lượng [Breath]\n[WhenUse] Nhận 3 [SnakeStance]\n[WinDuel] Gây +1 Số lượng [Burst] cho tất cả mục tiêu\n[EndSkill] Tiêu hao 15 [SnakeHeatMeursault] của bản thân\n[EndSkill] Gây 2 [SnakePoison] cho tất cả mục tiêu mà đơn vị này đã đánh trúng",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nhận 2 Cường độ [Breath]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây +2 Số lượng [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 4 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Giảm 1 [BurstPoison] trên mục tiêu"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây [BurstPoison]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Giảm 1 [BurstPoison] trên mục tiêu"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây +1 Số lượng [Burst]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Giảm 1 [BurstPoison] trên mục tiêu"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây +1 Số lượng [Burst]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Giảm 1 [BurstPoison] trên mục tiêu"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Bá Tỵ Tuyệt Mệnh Tỵ Loạn [伯巳絶命巳亂]",
+          "desc": "[WideAreaRampage]\n[WhenUse] Nếu đơn vị này có [SnakeStance], gây +<style=\"highlight\">30</style>% sát thương\n<style=\"highlight\">[WhenUse] Sức mạnh Đồng xu +1 cho mỗi 6 (Cường độ [Breath] của bản thân + Cường độ [Burst] của mục tiêu) (tối đa 2)</style>\n<style=\"highlight\">[WhenUse] Gây +(Cường độ [Breath] của bản thân)% sát thương (tối đa 30%)</style>\n[WhenUse] Nhận +3 Số lượng [Breath]\n[WhenUse] Nhận 3 [SnakeStance]\n[WinDuel] Gây +1 Số lượng [Burst] cho tất cả mục tiêu\n[EndSkill] Tiêu hao 15 [SnakeHeatMeursault] của bản thân\n[EndSkill] Gây 2 [SnakePoison] cho tất cả mục tiêu mà đơn vị này đã đánh trúng",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nhận 2 Cường độ [Breath]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây +2 Số lượng [Burst]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 4 [Burst]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Giảm 1 [BurstPoison] trên mục tiêu<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây [BurstPoison]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Giảm 1 [BurstPoison] trên mục tiêu<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Gây sát thương Đâm bằng 10% sát thương cuối cùng của Đồng xu này</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây +1 Số lượng [Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Giảm 1 [BurstPoison] trên mục tiêu<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Gây sát thương Đâm bằng 20% sát thương cuối cùng của Đồng xu này</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây +1 Số lượng [Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Giảm 1 [BurstPoison] trên mục tiêu<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Gây sát thương Đâm bằng 30% sát thương cuối cùng của Đồng xu này</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

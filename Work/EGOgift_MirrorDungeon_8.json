@@ -183,6 +183,109 @@
           "simpleDesc": "Tiêu hao Tài nguyên E.G.O để gây thêm sát thương bằng Kĩ năng 3 và Kĩ năng E.G.O"
         }
       ]
+    },
+    {
+      "id": 9303,
+      "name": "Nghịch Lân: Mai Hoa Tiêm",
+      "desc": "[Hiệu ứng chỉ áp dụng cho Bản sắc xuất kích #1]\nKhi bắt đầu màn chơi: Nhận 1 [YesDragonGift]\n\nGây +1% sát thương cho mỗi 1% HP đã mất của bản thân\n\nKhi Bản sắc này nhận sát thương khiến HP giảm về 0, sát thương đó không thể khiến HP giảm xuống dưới 1 trong lượt này, Bản sắc đó hồi phục khỏi Choáng do sát thương và nhận Lá chắn bằng 50% HP tối đa (1 lần mỗi màn chơi; không tính Choáng cưỡng chế)\n- Lá chắn nhận được từ hiệu ứng này không hết hạn khi kết thúc lượt\n- Khi hiệu ứng này kích hoạt, [YesDragonGift] hết hạn\n\nKhi bắt đầu lượt: Nếu Bản sắc chịu hiệu ứng là Hong Lu Quân chủ Hồng Viên, áp dụng 1 [YesDragonHostility] (1 lần mỗi lượt)\n\nKhi Bản sắc có [YesDragonHostility] bị kẻ địch đánh trúng, [YesDragonHostility] hết hạn; sau đó, tất cả Kĩ năng của đồng minh nhận Sức mạnh Cuối cùng +2 và gây +20% sát thương trong phần còn lại của lượt",
+      "simpleDesc": [
+        {
+          "abilityID": 9303,
+          "simpleDesc": "Nhận [YesDragonGift]"
+        },
+        {
+          "abilityID": 93031,
+          "simpleDesc": "Gây thêm sát thương dựa trên HP đã mất của bản thân"
+        },
+        {
+          "abilityID": 93032,
+          "simpleDesc": "HP không giảm xuống dưới 1; nhận Lá chắn"
+        },
+        {
+          "abilityID": 93033,
+          "simpleDesc": "Hong Lu Quân chủ Hồng Viên nhận [YesDragonHostility]"
+        },
+        {
+          "abilityID": 93034,
+          "simpleDesc": "Tất cả Kĩ năng của đồng minh nhận Sức mạnh Cuối cùng và gây thêm sát thương"
+        }
+      ]
+    },
+    {
+      "id": 9304,
+      "name": "Kéo An toàn",
+      "desc": "Khi đồng minh có thứ tự triển khai sớm nhất vào thời điểm bắt đầu lượt làm phá vỡ Đồng xu của mình trong Đối kháng, Kĩ năng đó nhận Sức mạnh Đối kháng +2 cho mỗi Đồng xu bị phá vỡ (tối đa 10)\n\nĐồng minh có thứ tự triển khai sớm nhất vào thời điểm bắt đầu lượt: Khi bắt đầu Tấn công bằng Đồng xu Không thể phá hủy bị phá vỡ, Sức mạnh Cuối cùng +2 và gây +50% sát thương",
+      "simpleDesc": [
+        {
+          "abilityID": 9304,
+          "simpleDesc": "Nhận Sức mạnh Đối kháng dựa trên số Đồng xu bị phá vỡ"
+        },
+        {
+          "abilityID": 93041,
+          "simpleDesc": "Đồng xu Không thể phá hủy bị phá vỡ nhận Sức mạnh Cuối cùng và gây thêm sát thương"
+        }
+      ]
+    },
+    {
+      "id": 9305,
+      "name": "Giá Kiếm Trống",
+      "desc": "Khi bắt đầu lượt: Kích hoạt khi có từ 5 Bản sắc \"Mạng Nhện\" trở lên (tính tất cả Bản sắc trong Đội hình)\n\nĐồng minh gây +20% sát thương Trảm kích\n\nCác đơn vị \"Mạng Nhện\":\n- Kĩ năng 1 nhận Sức mạnh Đối kháng +1\n- Kĩ năng 2 nhận Sức mạnh Cơ bản +1\n- Kĩ năng 3 nhận Sức mạnh Đồng xu +(3 / Số Đồng xu) (tối thiểu 1, làm tròn xuống)\n\n[Hiệu ứng dành riêng cho Mạng Nhện: Đồ đệ]\nKhi Cha nuôi của một Đồ đệ có trong Đội hình: Kĩ năng 3 nhận Sức mạnh Cuối cùng +2 và gây +20% sát thương (kích hoạt kể cả khi Cha nuôi đã bị đánh bại; không tính Kĩ năng E.G.O)\n\n[Hiệu ứng dành riêng cho Mạng Nhện: Cha nuôi]\nKhi Đồ đệ của một Cha nuôi có trong Đội hình: Kĩ năng 3 gây +40% sát thương (kích hoạt kể cả khi Đồ đệ đã bị đánh bại; không tính Kĩ năng E.G.O)\n\n[Hiệu ứng dành riêng cho Lưỡi kiếm Mạng Nhện Ryōshū]\nNếu không còn đồng minh nào sống sót, các Kĩ năng gây +40% sát thương\nKhi Đồng xu cuối cùng của \"Không Gian Trảm - Tàn [空間斬 - 殘]\" đánh trúng, gây sát thương Trảm kích bằng 40% sát thương cuối cùng của Đồng xu đó",
+      "simpleDesc": [
+        {
+          "abilityID": 9305,
+          "simpleDesc": "Đồng minh gây thêm sát thương Trảm kích"
+        },
+        {
+          "abilityID": 93051,
+          "simpleDesc": "Kĩ năng 1, 2 và 3 nhận Uy lực"
+        },
+        {
+          "abilityID": 93055,
+          "simpleDesc": "Kĩ năng 3 nhận Sức mạnh Cuối cùng và gây thêm sát thương"
+        },
+        {
+          "abilityID": 93052,
+          "simpleDesc": "Kĩ năng 3 gây thêm sát thương"
+        },
+        {
+          "abilityID": 93053,
+          "simpleDesc": "Các Kĩ năng gây thêm sát thương"
+        },
+        {
+          "abilityID": 93054,
+          "simpleDesc": "Gây sát thương Trảm kích dựa trên sát thương cuối cùng"
+        }
+      ]
+    },
+    {
+      "id": 9306,
+      "name": "Thiết bị Phần thưởng Ngẫu nhiên Tuần hoàn",
+      "desc": "Khi bắt đầu lượt: Nhận (Số lượt hiện tại + Số Tầng) [RailWayTwoGift]\n- [RailWayTwoGift] ban ngẫu nhiên một trong các hiệu ứng sau (tối đa 15 lần):\n  · Gây +10% sát thương Phẫn nộ\n  · Gây +10% sát thương Sắc dục\n  · Gây +10% sát thương Lười biếng\n  · Gây +10% sát thương Phàm ăn\n  · Gây +10% sát thương U sầu\n  · Gây +10% sát thương Ngạo mạn\n  · Gây +10% sát thương Đố kỵ",
+      "simpleDesc": [
+        {
+          "abilityID": 9306,
+          "simpleDesc": "Nhận [RailWayTwoGift]"
+        }
+      ]
+    },
+    {
+      "id": 9307,
+      "name": "Trứng của Dị thường Tung Cánh Hoa Hồng Phấn",
+      "desc": "Khi đồng minh có thứ tự triển khai sớm nhất đánh trúng kẻ địch, nếu chưa có mục tiêu nào có [AlriuneGift], gây [AlriuneGift] lên mục tiêu của đòn tấn công đó (1 lần mỗi lượt; trong Trận chiến Tập trung, áp dụng cho Phần)\n- Kĩ năng Tấn công Cơ bản của đồng minh đó nhận Sức mạnh Cuối cùng +1 và gây +10% sát thương lên mục tiêu có [AlriuneGift]\n- Khi mục tiêu có [AlriuneGift] bị đánh bại, xóa [AlriuneGift] và gây 1~500 sát thương Phàm ăn 3 lần lên 1 kẻ địch ngẫu nhiên (1 lần mỗi lượt; trong Trận chiến Tập trung, cũng kích hoạt khi Phần bị phá hủy hoặc cắt đứt)",
+      "simpleDesc": [
+        {
+          "abilityID": 9307,
+          "simpleDesc": "Gây [AlriuneGift]"
+        },
+        {
+          "abilityID": 93071,
+          "simpleDesc": "Nhận Sức mạnh Cuối cùng và gây thêm sát thương"
+        },
+        {
+          "abilityID": 93072,
+          "simpleDesc": "Gây sát thương Phàm ăn lên một kẻ địch ngẫu nhiên"
+        }
+      ]
     }
   ]
 }

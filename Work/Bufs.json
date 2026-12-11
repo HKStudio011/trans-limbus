@@ -4627,8 +4627,104 @@
     {
       "id": "GoldBuffet",
       "name": "Áo choàng Vàng",
+      "excludeAutoLink": true,
       "desc": "- Giá trị tối đa: 1\n- Cấp độ Phòng thủ +3\n- Khi kết thúc lượt: Nếu đơn vị này đã bị Choáng lần đầu trong Trận đấu này, hồi phục khỏi Choáng (ngoại trừ Choáng cưỡng chế; 1 lần mỗi Trận đấu)",
       "summary": ""
+    },
+    {
+      "id": "SnakeHeatMeursault",
+      "name": "Bá Tỵ Ám Dạ [伯巳暗夜]",
+      "excludeAutoLink": true,
+      "desc": "- Giá trị tối đa: 20\n- Cấp độ Tấn công +1 cho mỗi 10 Giá trị\n- Có thể nhận tối đa 10 Giá trị mỗi lượt",
+      "summary": ""
+    },
+    {
+      "id": "SnakePoison",
+      "name": "Tỵ Độc",
+      "excludeAutoLink": true,
+      "desc": "- Giá trị tối đa: 2\n- Sức mạnh Đối kháng -1\n- Cấp độ Tấn công -1\n- Cấp độ Phòng thủ -1\n- Khi kết thúc lượt: Giảm 1 Giá trị",
+      "summary": ""
+    },
+    {
+      "id": "YesdragonBlood",
+      "name": "Ô Huyết Lệ",
+      "excludeAutoLink": true,
+      "desc": "- Giá trị tối đa: 10\n- Nhận +(Giá trị)% sát thương từ Kĩ năng Cơ bản gây Cường độ hoặc Số lượng Vết rách\n- Khi kết thúc lượt: Giảm 1 Giá trị",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "YesdragonHarpoon",
+      "name": "Mai Hoa Tiêm - Xuân [埋花櫼-春]",
+      "excludeAutoLink": true,
+      "desc": "- Giá trị tối đa: 1\n- Toàn bộ Đồng xu của Kĩ năng Tấn công Cơ bản ngoài cùng bên trái trên bảng điều khiển của đơn vị này trở thành Đồng xu Không thể phá hủy\n- Khi bắt đầu lượt: Nhận 3 Tăng Cấp độ Tấn công và 3 Giảm Cấp độ Phòng thủ\n- Bị xóa khi chết hoặc rút lui\n\n- Khi đơn vị này nhận sát thương khiến HP giảm xuống dưới 1, HP của đơn vị này không giảm xuống dưới 1 trong lượt đó, đồng thời hồi phục khỏi Choáng do sát thương\n- Trong phần còn lại của lượt đó, đơn vị này không thể bị Choáng hoặc bị đánh bại do sát thương, và dùng Kĩ năng Thức tỉnh của E.G.O \"Ô Huyết Khấp Lệ\" vào thứ tự cuối cùng của lượt. Xóa Mai Hoa Tiêm - Xuân khi Kĩ năng kết thúc\n\n- Khi đơn vị này nhận sát thương khiến HP giảm xuống dưới 1 lúc kết thúc lượt, dùng Kĩ năng Thức tỉnh của E.G.O \"Ô Huyết Khấp Lệ\" theo Tốc độ của đơn vị này vào lượt sau",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "YesdragonEnhance",
+      "name": "Long Thủ [龍取]",
+      "excludeAutoLink": true,
+      "desc": "- Giá trị tối đa: 2\n- Sát thương nhận vào -5% cho mỗi Giá trị\n\n- Nếu Bản sắc này có cả Từ khóa Đặc điểm <Đông bộ> và <Người Phò tá>,\n  · Kĩ năng Tấn công Cơ bản nhận Sức mạnh Cuối cùng +1\n  · Khi có 2 Giá trị, Kĩ năng Tấn công Cơ bản gây +20% sát thương\n\n- Nếu Bản sắc này có cả Từ khóa Đặc điểm <Đông bộ> và <Người Cai trị>,\n  · Khi dùng Kĩ năng Tấn công Cơ bản, nhận +1 Số lượng Hơi thở\n  · Kĩ năng Tấn công Cơ bản nhận Sức mạnh Cuối cùng +(Giá trị)\n  · Khi dùng Kĩ năng 3, nhận Sức mạnh Cuối cùng +(Giá trị) cho mỗi 2 loại hiệu ứng bất lợi trên mục tiêu chính (tối đa 4)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "YesdragonEnhanceHead",
+      "name": "Kiết Kiết Đơn Thân - Quân [孑孑單身-君]",
+      "excludeAutoLink": true,
+      "desc": "- Giá trị tối đa: 1\n- Khi đơn vị này nhận sát thương khiến HP giảm xuống dưới 1, HP của đơn vị này không giảm xuống dưới 1 trong lượt đó, đồng thời hồi phục khỏi Choáng do sát thương (1 lần mỗi màn chơi)\n  · Trong phần còn lại của lượt đó, đơn vị này không thể bị Choáng hoặc bị đánh bại do sát thương; sau đó, dùng Kĩ năng Thức tỉnh của E.G.O \"Ô Huyết Khấp Lệ\" vào thứ tự cuối cùng của lượt\n  · Khi Kĩ năng đó kết thúc, hồi 60% HP tối đa, rồi nhận Tích Vũ [積雨]\n  · Với Hong Lu, kích hoạt dưới dạng \"Ô Huyết Khấp Lệ - Chung\"; sau đó, khi Kĩ năng đó kết thúc, xóa Mai Hoa Tiêm\n  · Với Sinclair, khi Kĩ năng đó kết thúc, xóa Bất Hứa\n  · Với Ishmael, khi Kĩ năng đó kết thúc, xóa Mai Hoa Tiêm - Xuân\n  · Nếu đơn vị này có Mai Hoa Tiêm - Xuân hoặc Mai Hoa Tiêm, hiệu ứng này được ưu tiên kích hoạt.\n  · E.G.O kích hoạt do hiệu ứng này không tiêu hao tài nguyên E.G.O.\n\n- Áp dụng các hiệu ứng sau cho E.G.O Ô Huyết Khấp Lệ\n  · Gây +30% sát thương\n  · Trước khi tấn công: Gây +10% sát thương cho mỗi Trọng lượng Tấn công vượt quá số mục tiêu thực tế (trong Trận chiến Tập trung, tính theo Phần)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "YesdragonBloodAlly",
+      "name": "Tích Vũ [積雨]",
+      "excludeAutoLink": true,
+      "desc": "- Giá trị tối đa: 1\n- Khi đánh trúng bằng Kĩ năng Tấn công Cơ bản, gây 1 Ô Huyết Lệ (10 lần mỗi lượt)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "DrunkAwakeningAlly",
+      "name": "Tinh Thần Giác Tỉnh [Túy Khí]",
+      "excludeAutoLink": true,
+      "desc": "- Khi Chí mạng mục tiêu chính, Kĩ năng Tấn công Cơ bản gây +20% sát thương",
+      "summary": "",
+      "undefined": "-",
+      "flavor": "Dù rượu có khiến cả thế giới quay cuồng, cảnh con gái ta rơi xuống... vẫn hiện về ám ảnh, rõ ràng đến đáng sợ."
+    },
+    {
+      "id": "SamjaeGeombeop",
+      "name": "Lãng Lãng Kiếm Pháp",
+      "excludeAutoLink": true,
+      "desc": "- Cấp độ Tấn công +2\n- Kĩ năng Cơ bản gây +(60 / Số Đồng xu)% sát thương (làm tròn xuống)\n- Biến mất khi kết thúc lượt",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "SipOfAlcoholAlly",
+      "name": "Một Ngụm (Chân)",
+      "excludeAutoLink": true,
+      "desc": "- Giá trị tối đa: 12\n- Khi Giá trị của hiệu ứng này tăng, nhận +1 Số lượng Hơi thở\n- Khi kết thúc trận chiến: Nhận +(Giá trị / 2) Số lượng Hơi thở (tối đa 4, làm tròn xuống)\n- Khi kết thúc lượt: Nhận (Giá trị / 2) Nhanh nhẹn vào lượt sau (tối đa 3, làm tròn xuống)\n- Khi kết thúc lượt: Hồi 1% HP cho mỗi Giá trị (tối đa 8%)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "Paju",
+      "name": "Phá Tửu",
+      "excludeAutoLink": true,
+      "desc": "- Nhận +10% sát thương từ Vết rách\n- Nhận +10% sát thương từ Bản sắc Vết rách hoặc Bản sắc Hơi thở\n- Biến mất khi kết thúc lượt",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "Hoegwangbanjo",
+      "name": "Lãng Lãng [浪浪]",
+      "excludeAutoLink": true,
+      "desc": "- Khi dùng \"Túy Thụy Lãng Lãng\", HP của đơn vị này không thể giảm xuống dưới 10 cho đến khi kết thúc tấn công của Kĩ năng đó",
+      "summary": "",
+      "undefined": "-"
     }
   ]
 }

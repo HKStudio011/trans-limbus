@@ -28,6 +28,219 @@
       "id": 156404,
       "name": "Trận Chiến Tiếp Tục",
       "desc": "Bắt đầu màn chơi này với 45 Tinh thần"
+    },
+    {
+      "id": 160301,
+      "name": "Quan Sát",
+      "desc": "Khi vào màn chơi lần đầu, áp dụng 1 [ObservedPerson] cho toàn bộ kẻ địch; sau đó, nhận Cường độ và Số lượng [Breath] bằng số đơn vị có [ObservedPerson]\n\nKhi bắt đầu lượt: Áp dụng 1 [ObservedPerson] cho các mục tiêu không có [ObservedPerson]\n\nVới mỗi 10 [ObservedPerson] trên mục tiêu, Cường độ và Số lượng [Vibration] gây ra bằng Kĩ năng của đơn vị này +1 (tối đa 3)"
+    },
+    {
+      "id": 160302,
+      "name": "Thích Nghi",
+      "desc": "Mỗi khi gây sát thương bằng hiệu ứng Kĩ năng Tấn công của đơn vị này, nhận 1 Cường độ [Breath] (tối đa 15 mỗi lượt)\n- Nếu mục tiêu có 15+ [ObservedPerson], nhận thêm 1 Cường độ [Breath] mỗi lần đánh trúng\n\nMỗi khi nhận sát thương từ hiệu ứng Kĩ năng Tấn công của Tù nhân, nhận +1 Số lượng [Breath] (tối đa 15 mỗi lượt)\n- Nếu mục tiêu có 15+ [ObservedPerson], nhận thêm +1 Số lượng [Breath] mỗi lần bị đánh trúng\n\n<color=#ff9000><mark=#ff000040><b><u>Khi bắt đầu lượt: Gây 3 [ResultReduction] và 5 [ObservedPerson] lên Tù nhân đã gây nhiều sát thương nhất cho đơn vị này ở lượt trước\n- Nếu mục tiêu có 30 [ObservedPerson], thay vào đó gây 5 [ResultReduction]</u></b></mark></color>"
+    },
+    {
+      "id": 160303,
+      "name": "Cơ Chế Phòng Vệ",
+      "desc": "Khi bắt đầu lượt: <color=#ff9000><mark=#ff000040><b><u>Nhận Lá chắn bằng 30% HP đã mất (HP Lá chắn không thể vượt quá 25% HP tối đa)</u></b></mark></color>\n- Nếu đơn vị này có [Combustion], mất (Số lượng [Combustion] x 1.5)% HP Lá chắn\n- Lá chắn nhận +100% sát thương từ hiệu ứng [Burst]\n\nKhi kết thúc lượt: Nếu Lá chắn nhận được từ hiệu ứng này bị phá hủy, thì trong phần còn lại của màn chơi này, cứ mỗi lần Lá chắn bị phá hủy, nhận 1 [DefenseDown] khi bắt đầu lượt (tối đa 5)"
+    },
+    {
+      "id": 160304,
+      "name": "Thiên Kiến Xác Nhận",
+      "desc": "Khi kết thúc lượt: <color=#ff9000><mark=#ff000040><b><u>Hút 10 Tinh thần từ Tù nhân</u></b></mark></color> (tối đa 3 Tù nhân theo thứ tự Tinh thần giảm dần; không cộng dồn trên cùng một mục tiêu)\n(Không kích hoạt nếu Hohenheim đang Hoảng loạn)\n\n<color=#ff9000><mark=#ff000040><b><u>Tinh thần của đơn vị này không giảm xuống dưới 15</u></b></mark></color>"
+    },
+    {
+      "id": 160305,
+      "name": "Thiết Lập Giả Thuyết",
+      "desc": "Vào lượt 3: Nhận mô thức mới và chuẩn bị dùng một Kĩ năng mạnh.\nSau khi lượt 3 kết thúc: Hiệu ứng trên kích hoạt khi đơn vị này có 30+ Số lượng [Breath] vào cuối lượt\n\nNếu đơn vị này không nhận sát thương HP nào trong thời gian chuẩn bị trước khi dùng Kĩ năng mạnh, Kĩ năng đó được cường hóa mạnh (không tính sát thương lên HP Lá chắn)"
+    },
+    {
+      "id": 160306,
+      "name": "Bất Thích Nghi",
+      "desc": "Khi bị suy yếu do Sự kiện Lựa chọn, Nội tại này thay thế 「Thích Nghi」\n\nMỗi khi gây sát thương bằng hiệu ứng Kĩ năng Tấn công của đơn vị này, nhận 1 Cường độ [Breath] (tối đa 15 mỗi lượt)\n- Nếu mục tiêu có 15+ [ObservedPerson], nhận thêm 1 Cường độ [Breath] mỗi lần đánh trúng; tuy nhiên, giảm 3 [ObservedPerson] của mục tiêu\n\nMỗi khi nhận sát thương từ hiệu ứng Kĩ năng Tấn công của Tù nhân, nhận +1 Số lượng [Breath] (tối đa 15 mỗi lượt)\n- Nếu mục tiêu có 15+ [ObservedPerson], nhận thêm +1 Số lượng [Breath] mỗi lần bị đánh trúng; tuy nhiên, giảm 3 [ObservedPerson] của mục tiêu\n\nSát thương Chí mạng không tăng cũng không giảm"
+    },
+    {
+      "id": 160307,
+      "name": "Cơ Chế Phòng Vệ Sơ Sài",
+      "desc": "Khi bị suy yếu do Sự kiện Lựa chọn, Nội tại này thay thế 「Cơ Chế Phòng Vệ」\n\nKhi bắt đầu lượt: Nhận Lá chắn bằng 15% HP đã mất (HP Lá chắn không thể vượt quá 5% HP tối đa)\n- Nếu đơn vị này có [Combustion], mất (Số lượng [Combustion] x 2)% HP Lá chắn\n- Lá chắn nhận +150% sát thương từ hiệu ứng [Burst]\n\nKhi kết thúc lượt: Nếu Lá chắn nhận được từ hiệu ứng này bị phá hủy, thì trong phần còn lại của màn chơi này, cứ mỗi lần Lá chắn bị phá hủy, nhận 2 [DefenseDown] khi bắt đầu lượt (tối đa 10)"
+    },
+    {
+      "id": 160308,
+      "name": "Tự Nghi Ngờ Bản Thân",
+      "desc": "Khi bị suy yếu do Sự kiện Lựa chọn, Nội tại này thay thế 「Thiên Kiến Xác Nhận」\n\nKhi bắt đầu lượt: <color=#ff9000><mark=#ff000040><b><u>Nhận 3 [Vulnerable]</u></b></mark></color> và mất 15 Tinh thần\nKhi kết thúc lượt: Hút 5 Tinh thần từ các mục tiêu có Tinh thần cao hơn đơn vị này (tối đa 3 mục tiêu; theo thứ tự Tinh thần giảm dần; không cộng dồn trên cùng một mục tiêu)\n(Không kích hoạt nếu Hohenheim đang Hoảng loạn)"
+    },
+    {
+      "id": 160309,
+      "name": "Thích Nghi",
+      "desc": "Mỗi khi gây sát thương bằng hiệu ứng Kĩ năng Tấn công của đơn vị này, nhận 1 Cường độ [Breath] (tối đa 15 mỗi lượt)\n- Nếu mục tiêu có 15+ [ObservedPerson], nhận thêm 1 Cường độ [Breath] mỗi lần đánh trúng\n\nMỗi khi nhận sát thương từ hiệu ứng Kĩ năng Tấn công của Tù nhân, nhận +1 Số lượng [Breath] (tối đa 15 mỗi lượt)\n- Nếu mục tiêu có 15+ [ObservedPerson], nhận thêm +1 Số lượng [Breath] mỗi lần bị đánh trúng\n\n<color=#ff9000><mark=#ff000040><b><u>Khi bắt đầu lượt: Gây 3 [ResultReduction] và 5 [ObservedPerson] lên Tù nhân đã gây nhiều sát thương nhất cho đơn vị này ở lượt trước\n- Nếu mục tiêu có 30 [ObservedPerson], thay vào đó gây 5 [ResultReduction]</u></b></mark></color>"
+    },
+    {
+      "id": 160310,
+      "name": "Cơ Chế Phòng Vệ",
+      "desc": "Khi bắt đầu lượt: <color=#ff9000><mark=#ff000040><b><u>Nhận Lá chắn bằng 30% HP đã mất (HP Lá chắn không thể vượt quá 25% HP tối đa)</u></b></mark></color>\n- Nếu đơn vị này có [Combustion], mất (Số lượng [Combustion] x 1.5)% HP Lá chắn\n- Lá chắn nhận +100% sát thương từ hiệu ứng [Burst]\n\nKhi kết thúc lượt: Nếu Lá chắn nhận được từ hiệu ứng này bị phá hủy, thì trong phần còn lại của màn chơi này, cứ mỗi lần Lá chắn bị phá hủy, nhận 1 [DefenseDown] khi bắt đầu lượt (tối đa 5)"
+    },
+    {
+      "id": 160311,
+      "name": "Bất Thích Nghi",
+      "desc": "Khi bị suy yếu do Sự kiện Lựa chọn, Nội tại này thay thế 「Thích Nghi」\n\nMỗi khi gây sát thương bằng hiệu ứng Kĩ năng Tấn công của đơn vị này, nhận 1 Cường độ [Breath] (tối đa 15 mỗi lượt)\n- Nếu mục tiêu có 15+ [ObservedPerson], nhận thêm 1 Cường độ [Breath] mỗi lần đánh trúng; tuy nhiên, giảm 3 [ObservedPerson] của mục tiêu\n\nMỗi khi nhận sát thương từ hiệu ứng Kĩ năng Tấn công của Tù nhân, nhận +1 Số lượng [Breath] (tối đa 15 mỗi lượt)\n- Nếu mục tiêu có 15+ [ObservedPerson], nhận thêm +1 Số lượng [Breath] mỗi lần bị đánh trúng; tuy nhiên, giảm 3 [ObservedPerson] của mục tiêu\n\nSát thương Chí mạng không tăng cũng không giảm"
+    },
+    {
+      "id": 160312,
+      "name": "Không Thể Thay Đổi Hoảng Loạn",
+      "desc": "Áp dụng hiệu ứng [PanicChangeLock]\nKhi kết thúc lượt: Nếu đơn vị này đang Hoảng loạn, nâng Tinh thần lên 45"
+    },
+    {
+      "id": 160601,
+      "name": "Chơi Đuổi Bắt Nào! Ta Đến Đây!",
+      "desc": "Khi bắt đầu lượt: Nếu không có [TagGameBuff] trên sân, 1/2/3 Đại tội Đố kỵ nhận 3 [TagGameBuff] theo thứ tự ưu tiên sau (số đơn vị nhận hiệu ứng tăng sau mỗi lần kích hoạt; hiệu ứng được áp dụng ngẫu nhiên trong cùng mức ưu tiên):\n  • Ưu tiên 1: Meursault, Don Quixote, Sinclair\n  • Ưu tiên 2: Heathcliff, Ishmael\n  • Ưu tiên 3: Outis\n\n<color=#ff9000><mark=#ff000040><b><u>Nếu [TagGameBuff] hết hạn trong khi Đại tội Đố kỵ có hiệu ứng [TagGameBuff] vẫn còn sống,</u></b></mark></color> kích hoạt các hiệu ứng sau:\n- Mỗi Tù nhân nhận sát thương cố định bằng 40% HP tối đa của bản thân (có thể bị giết hoặc bị Choáng do hiệu ứng này)\n- Giảm Tinh thần của một Tù nhân ngẫu nhiên có thể bước vào <noparse>Xâm thực E.G.O</noparse> hoặc Hoảng loạn xuống -45\n\nNếu Đại tội Đố kỵ có [TagGameBuff] bị Tù nhân giết, Tù nhân đó nhận 1 [ResultEnhancement] trong phần còn lại của màn chơi này (1 lần mỗi Kĩ năng; hiệu ứng này có thể cộng dồn)"
+    },
+    {
+      "id": 160602,
+      "name": "Chơi với mình không? Chơi với mình không? Chơi với mình không?",
+      "desc": "Khi kết thúc lượt: Nếu đơn vị này là đồng minh duy nhất còn sống, hoặc HP của Bản thể từ 50% trở xuống, dùng \"Mãi mãi chơi cùng nhau nhé~!\" vào lượt sau (1 lần mỗi màn chơi)"
+    },
+    {
+      "id": 160603,
+      "name": "Hết Giờ Chơi",
+      "desc": "Khi bắt đầu lượt: Phần \"Thú Nhồi Bông\" <color=#ff9000><mark=#ff000040><b><u>nhận [Protection] bằng số Đại tội Đố kỵ, không tính đơn vị này</u></b></mark></color>\n\nKhi Phần \"Thú Nhồi Bông\" bị phá hủy, Chơi với mình không? và các Đại tội Đố kỵ còn lại bị giết"
+    },
+    {
+      "id": 160604,
+      "name": "Thú Nhồi Bông Yêu Quý",
+      "desc": "<color=#ff9000><mark=#ff000040><b><u>Sát thương HP mà Bản thể nhận được cố định ở 0</u></b></mark></color>"
+    },
+    {
+      "id": 160701,
+      "name": "Sức Mạnh Bị Kiềm Chế",
+      "desc": "Khi vào màn chơi, nhận [MiddleFingerLeashBuff]"
+    },
+    {
+      "id": 162101,
+      "name": "Nhất Tiêm Chi Mệnh [一櫼之命]",
+      "desc": "Khi bắt đầu màn chơi: Nhận 3 [YesdragonSelfRefraction]\nKhi kết thúc lượt: Nhận 1 [YesdragonSelfRefraction] vào lượt sau\nMỗi khi Nội tại \"Chấn Nộ\" kích hoạt, lượng [YesdragonSelfRefraction] nhận được từ hiệu ứng này +1"
+    },
+    {
+      "id": 162102,
+      "name": "Chấn Nộ [震怒]",
+      "desc": "Bộ phận Nghịch Lân chỉ nhận sát thương từ Kĩ năng chọn nó làm mục tiêu chính; không nhận sát thương từ bất kỳ nguồn nào khác\nKhi bộ phận Nghịch Lân bị đánh trúng, loại bộ phận Nghịch Lân khỏi các ô Kĩ năng vào lượt sau; nhận 1 [AttackUp] và 1 [DefenseDown] cho mỗi Giá trị [YesdragonSelfRefraction] mà Kĩ năng \"Nghịch Lân Chi Họa\" đã tiêu hao"
+    },
+    {
+      "id": 162104,
+      "name": "Long Lân",
+      "desc": "Không bị ảnh hưởng bởi [Agility] và [Binding]\nNhận -50% sát thương HP từ [Combustion], [Laceration], [Vibration], [Burst], và [Sinking]; mức tăng Ngưỡng choáng do [Vibration] -50%"
+    },
+    {
+      "id": 162105,
+      "name": "Thiên Không Khó Chạm",
+      "desc": "Khi bắt đầu màn chơi: Bộ phận Đầu nhận Lá chắn bằng 100% HP tối đa của đơn vị này\nKhông mất Lá chắn khi kết thúc lượt\nKhi Lá chắn bị phá hủy, bước vào giai đoạn mới"
+    },
+    {
+      "id": 162201,
+      "name": "Thân Thể Ô Uế",
+      "desc": "Toàn bộ Phần trở nên Có thể phá hủy và Không thể tách rời\nCác Phần bị phá hủy tái sinh sau 3 lượt với 30% HP"
+    },
+    {
+      "id": 162202,
+      "name": "Nhất Tiêm Chi Mệnh [一櫼之命]",
+      "desc": "Không thể bị giết chừng nào Phần <noparse>Mai Hoa Tiêm</noparse> chưa bị phá hủy"
+    },
+    {
+      "id": 162203,
+      "name": "Vảy Vỡ",
+      "desc": "Khi bộ phận Nghịch Lân bị phá hủy, Nội tại \"Chấn Nộ\" không kích hoạt, và toàn bộ Phần nhận 6 [DefenseDown]\nTrong khi bộ phận Nghịch Lân bị phá hủy, toàn bộ Phần nhận 3 [AttackUp] và 6 [DefenseDown] khi bắt đầu lượt"
+    },
+    {
+      "id": 162204,
+      "name": "Đầu Vỡ",
+      "desc": "Trong khi bộ phận Đầu bị phá hủy, toàn bộ Phần nhận 2 [Vulnerable] mỗi lượt"
+    },
+    {
+      "id": 162207,
+      "name": "Mai Hoa Mãn Khai [梅花滿開]",
+      "desc": "Khi bắt đầu màn chơi: Nhận 3 [YesdragonSelfRefraction]\nKhi kết thúc lượt: Nhận 1 [YesdragonSelfRefraction] vào lượt sau\nMỗi khi Nội tại \"Chấn Nộ\" kích hoạt, lượng [YesdragonSelfRefraction] nhận được từ hiệu ứng này +1\n- Khi Nghịch Lân tái sinh, đặt lại mức tăng [YesdragonSelfRefraction]"
+    },
+    {
+      "id": 162208,
+      "name": "Chấn Nộ [震怒]",
+      "desc": "Bộ phận Nghịch Lân chỉ nhận sát thương từ Kĩ năng chọn nó làm mục tiêu chính; không nhận sát thương từ bất kỳ nguồn nào khác\nKhi bộ phận Nghịch Lân bị đánh trúng, loại bộ phận Nghịch Lân khỏi các ô Kĩ năng vào lượt sau; nhận 1 [AttackUp] và 1 [DefenseDown] cho mỗi Giá trị [YesdragonSelfRefraction] mà Kĩ năng \"Nghịch Lân Chi Họa\" đã tiêu hao"
+    },
+    {
+      "id": 162301,
+      "name": "Long Mạch [龍脈]",
+      "desc": "Khi bắt đầu lượt: Nhận Lá chắn bằng 300% HP tối đa của Bản thể\n- Hiệu ứng này không kích hoạt khi được trang bị Kĩ năng Tấn công\nKhi bắt đầu lượt: Nếu đang bị Choáng, hồi phục khỏi Choáng"
+    },
+    {
+      "id": 162302,
+      "name": "Long Mạch Tuôn Trào",
+      "desc": "Khi bị đánh trúng, áp dụng [YesdragonPower] cho kẻ tấn công vào lượt sau\n\nKhi chết, lập tức áp dụng [YesdragonPower] cho toàn bộ Tù nhân"
+    },
+    {
+      "id": 162303,
+      "name": "Hồi Quang Phản Chiếu [回光返照]",
+      "desc": "Khi đơn vị này nhận sát thương khiến HP giảm về 0, HP của đơn vị này không giảm xuống dưới 1 trong lượt đó; hồi phục khỏi Choáng do sát thương\nTrong phần còn lại của lượt đó, đơn vị này không thể bị Choáng hoặc bị giết do sát thương; sau đó, dùng \"Tự Xuyên Diệt Ô[TabExplain]\" vào thứ tự cuối cùng của lượt"
+    },
+    {
+      "id": 162304,
+      "name": "Tinh Khí Cô Độc",
+      "desc": "Đơn vị này không thể nhận hiệu ứng hồi phục hoặc Phòng vệ Yểm trợ[TabExplain]\nChỉ nhận sát thương từ Kĩ năng chọn đơn vị này làm mục tiêu chính; không nhận sát thương từ bất kỳ nguồn nào khác"
+    },
+    {
+      "id": 162306,
+      "name": "Lối Thoát Bị Khúc Xạ",
+      "desc": "Không thể rút lui"
+    },
+    {
+      "id": 162401,
+      "name": "Vật Quy Nguyên Chủ [物歸原主]",
+      "desc": "Khi bị Kĩ năng \"Lạc Lôi\" của Ứng Long đánh trúng, chết ngay lập tức và áp dụng 1 [YesdragonSelfRefraction] cho Ứng Long"
+    },
+    {
+      "id": 163501,
+      "name": "Con Búp Bê Nặn Từ Đất Sét",
+      "desc": "Khi bắt đầu màn chơi: Hồi HP đến mức tối đa\n\nBản thể và Phần không nhận sát thương từ [Combustion] và [Laceration]",
+      "flavor": "Làn da như sứ ấy được nặn từ đất sét."
+    },
+    {
+      "id": 163502,
+      "name": "Hoa Không Tàn",
+      "desc": "Khi bắt đầu trận chiến: Nhận 1 [AlriunePetal]\n\nNếu đơn vị này bị Choáng,\n- Nhận 2 [Vulnerable] vào lượt sau\n- Hồi 20 Tinh thần cho Tù nhân và Đơn vị Hỗ trợ\n- Khi bắt đầu lượt: Nếu đơn vị này đã hồi phục khỏi Choáng, đặt lại [AlriunePetal] về 1\n\nKhi bắt đầu lượt: Nếu không có kẻ địch nào có [FlowerLaurelWreathMirror], <color=#ff6000><mark color=#ff000040><b><u>trang bị Kĩ năng \"Vương miện Nguyệt quế Thơm ngát\"</color></mark></b></u>\n- Trang bị Kĩ năng đó vào lượt sau nếu đơn vị này đã trang bị \"Mang theo hy vọng được trở về bụi tro...\" trong lượt này\n\n<color=#ff6000><mark color=#ff000040><b><u>Nhận -50% sát thương từ Kĩ năng của kẻ địch không có [FlowerLaurelWreathMirror]</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u> Nhận +150% sát thương từ kẻ địch có [FlowerLaurelWreathMirror]</color></mark></b></u>",
+      "flavor": "Hoa tàn. Rồi lại nở."
+    },
+    {
+      "id": 163503,
+      "name": "Xuân Đến",
+      "desc": "Gây 20 sát thương Tinh thần lên kẻ địch bị Choáng\n\nKhi bắt đầu lượt: <color=#ff6000><mark color=#ff000040><b><u>Nếu có mục tiêu đang Hoảng loạn hoặc Xâm thực, dùng \"... Nó sẽ trở về nấm mồ cùng tất cả những gì khao khát được sống\" lên mục tiêu đó</color></mark></b></u> (tối đa 2 lần mỗi lượt, ưu tiên kẻ địch chậm nhất theo Tốc độ tăng dần, không tính Đơn vị Hỗ trợ)\n\nNếu Kĩ năng đó giết mục tiêu, triệu hồi 1 \"Kẻ trồi lên từ mặt đất\" vào lượt sau\n- Hiệu ứng này không kích hoạt khi có 4 \"Kẻ trồi lên từ mặt đất\" trên sân",
+      "flavor": "Khi xuân đến, nó sẽ nở hoa."
+    },
+    {
+      "id": 163601,
+      "name": "Từ Đất",
+      "desc": "Đơn vị này không nhận sát thương từ [Combustion] và [Laceration]\n\n<color=#ff6000><mark color=#ff000040><b><u>+100% mức tăng Ngưỡng choáng do [Vibration]</color></mark></b></u>\n\n<color=#ff6000><mark color=#ff000040><b><u>Đơn vị này bị đánh bại khi bị Choáng</color></mark></b></u>",
+      "flavor": "Trở về đất."
+    },
+    {
+      "id": 163701,
+      "name": "Tiếng Than Khóc Không Ngừng",
+      "desc": "Khi vào màn chơi lần đầu, đổi Tinh thần thành -45 và bước vào trạng thái Hoảng loạn",
+      "flavor": "Những đứa con của thứ cổ xưa ấy không còn nữa."
+    },
+    {
+      "id": 163702,
+      "name": "Sợi Chỉ Đen Rối Rắm",
+      "desc": "Hiệu ứng của các Kĩ năng, Suy giảm nhuệ khí và Hoảng loạn của đơn vị này gây [TangleBlackYarn] lên kẻ địch\n※ [TangleBlackYarn] có thể được giảm bằng cách <color=#ff6000><mark color=#ff000040><b><u>sử dụng Kĩ năng Phòng thủ hoặc thông qua một số Kĩ năng nhất định của đơn vị này</color></mark></b></u>\nKhi bị đánh trúng, kích hoạt các hiệu ứng sau:\n- Nhận 1 [SickBlackYarn]\n- Nếu Kĩ năng đánh trúng đơn vị này là <color=#ff6000><mark color=#ff000040><b><u>Kĩ năng Trảm kích</color></mark></b></u>, nhận thêm 1 [SickBlackYarn]\n- Nếu Kĩ năng đánh trúng đơn vị này có <color=#ff6000><mark color=#ff000040><b><u>Trọng lượng Tấn công 5+</color></mark></b></u>, nhận [HeavyBlackYarn] vào lượt sau (1 lần mỗi lượt)",
+      "flavor": "Sợi chỉ đen quấn quanh cơ thể nó vốn không tồn tại trước đây. Thật may mắn, khi thời đại trước nhường chỗ cho thời đại tiếp theo, những sợi chỉ ấy đã quấn quanh cơ thể của thứ cổ xưa. Được bao bọc trong chỉ, nó đã sống sót đến Thời đại Cửa hàng Bách hóa. Giờ đây, những sợi chỉ đen ấy bắt đầu bung ra.\n\nTrước Thời đại Thủy cung là Thời đại Quảng trường, Thời đại Hầm tránh bom, Thời đại Phòng xử án, và nhiều thời đại khác nữa. Tên gọi và hình thức của chúng có thể khác nhau, nhưng bản chất điều khiển sự vận hành của Hệ thống Sisyphe vẫn luôn không đổi.\n\nQua mỗi Thời đại, con người thích nghi với thế giới biến đổi, chịu đựng từng thời kỳ trong hình dạng con người.\n\nNhững gì rối rắm trong sợi chỉ của Thời đại hiện tại không chỉ là của hai Thời đại liền trước, mà còn là của mọi Thời đại đã từng định cư nơi đây, lớp này chồng lên lớp khác."
+    },
+    {
+      "id": 163703,
+      "name": "Vào Làn Nước Cổ Xưa",
+      "desc": "Nếu một Phần bị <color=#ff6000><mark color=#ff000040><b><u>Choáng</color></mark></b></u>, loại bỏ <color=#ff6000><mark color=#ff000040><b><u>1 Ngưỡng choáng từ các Phần khác và kết thúc lượt</color></mark></b></u>; sau đó, tất cả các Phần nhận [HideBlackYarn] vào lượt sau\n\n<color=#ff6000><mark color=#ff000040><b><u>Nếu [HideBlackYarn] hết hạn do bị đánh trúng</color></mark></b></u>,\n- Nhận 10 [SickBlackYarn]\n- Nếu [SickBlackYarn] nhận được vượt quá giới hạn tối đa, nhận 3 Mong manh trong lượt này và lượt sau\n\nKhi kết thúc lượt: Nếu [HideBlackYarn] hết hạn,\n- Nhận (7 - Cường độ còn lại) [SickBlackYarn]\n- Nhận 1 [AngryBlackYarn] vào lượt sau",
+      "flavor": "Vào vòng tay của biển từ thời đại đã qua, nơi nó từng bơi lội tự nhiên và tự do nhất có thể."
+    },
+    {
+      "id": 163704,
+      "name": "Hơi Ẩm Còn Vương",
+      "desc": "Nhận ít sát thương HP và Tinh thần hơn từ [Combustion], [Laceration], [Vibration], [Burst], và [Sinking]; mức tăng Ngưỡng choáng do [Vibration] -50%\n\nLoại Hoảng loạn của đơn vị này không thay đổi khi bị gây hiệu ứng thay đổi Loại Hoảng loạn\nKhi kết thúc lượt: Nếu đơn vị này đang Hoảng loạn, Tinh thần trở về 0",
+      "flavor": "Thủy cung Sisyphe đã biến mất, nhưng cơ thể này vẫn giữ lại chút dấu vết của dòng nước thuở ấy—hơi ẩm chưa hóa thành sợi chỉ."
     }
   ]
 }

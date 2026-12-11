@@ -3574,6 +3574,418 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1101801,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Tiền Toàn Trảm [前旋斬]",
+          "desc": "Khi Kĩ năng này bị loại bỏ khỏi Ô ngoài cùng bên trái, nhận 2 Cường độ [Breath] và 3 [SipOfAlcoholAlly] (1 lần mỗi lượt)\n\n[WhenUse] [Discard] Kĩ năng còn lại trong cùng Ô Kĩ năng\n[WhenUse] Nhận +1 Số lượng [Breath]",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận 2 Cường độ [Breath]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Tiền Toàn Trảm [前旋斬]",
+          "desc": "Khi Kĩ năng này bị loại bỏ khỏi Ô ngoài cùng bên trái, nhận 2 Cường độ [Breath] và 3 [SipOfAlcoholAlly] (1 lần mỗi lượt)\n<style=\"highlight\">Nếu Tốc độ của đơn vị này cao hơn mục tiêu từ 2 trở lên, Sức mạnh Đồng xu +1</style>\n\n[WhenUse] [Discard] Kĩ năng còn lại trong cùng Ô Kĩ năng\n[WhenUse] Nhận +1 Số lượng [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Gây +1 Số lượng [Burst]</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">[OnStartCoin] Gây +(Cường độ [Breath] của bản thân x Số lượng [Breath] của bản thân)% sát thương (tối đa 10%)</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nhận 2 Cường độ [Breath]<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Tiền Toàn Trảm [前旋斬]",
+          "desc": "Khi Kĩ năng này bị loại bỏ khỏi Ô ngoài cùng bên trái, nhận 2 Cường độ [Breath] và 3 [SipOfAlcoholAlly] (1 lần mỗi lượt)\nNếu Tốc độ của đơn vị này cao hơn mục tiêu từ 2 trở lên, Sức mạnh Đồng xu +1\n\n[WhenUse] [Discard] Kĩ năng còn lại trong cùng Ô Kĩ năng\n<style=\"highlight\">[WhenUse] Sức mạnh Cuối cùng +1 cho mỗi 4 (Cường độ [Breath] của bản thân + Cường độ [Burst] của mục tiêu) (tối đa 3)</style>\n[WhenUse] Nhận +1 Số lượng [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây <style=\"highlight\">+2</style> Số lượng [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnStartCoin] Gây +(Cường độ [Breath] của bản thân x Số lượng [Breath] của bản thân)% sát thương (tối đa <style=\"highlight\">20%</style>)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nhận 2 Cường độ [Breath]<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101802,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Thủ [取]",
+          "desc": "Khi Kĩ năng này bị loại bỏ khỏi Ô ngoài cùng bên trái, nhận 4 [SipOfAlcoholAlly] và 1 [Agility] vào lượt sau (1 lần mỗi lượt)\n\n[WhenUse] [Discard] Kĩ năng còn lại trong cùng Ô Kĩ năng\n[WhenUse] Nhận 2 Cường độ [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây +1 Số lượng [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận 1 Cường độ [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nếu có từ 4 [SipOfAlcoholAlly] trở lên, Tái sử dụng Đồng xu này (1 lần mỗi Kĩ năng)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Thủ [取]",
+          "desc": "Khi Kĩ năng này bị loại bỏ khỏi Ô ngoài cùng bên trái, nhận 4 [SipOfAlcoholAlly] và 1 [Agility] vào lượt sau (1 lần mỗi lượt)\n<style=\"highlight\">Nếu Tốc độ của đơn vị này cao hơn mục tiêu, Sức mạnh Đối kháng +(chênh lệch Tốc độ) (tối đa 4)</style>\n\n[WhenUse] [Discard] Kĩ năng còn lại trong cùng Ô Kĩ năng\n[WhenUse] Nhận 2 Cường độ [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây +1 Số lượng [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận <style=\"highlight\">2</style> Cường độ [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nếu có từ 4 [SipOfAlcoholAlly] trở lên, Tái sử dụng Đồng xu này (1 lần mỗi Kĩ năng)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Thủ [取]",
+          "desc": "Khi Kĩ năng này bị loại bỏ khỏi Ô ngoài cùng bên trái, nhận 4 [SipOfAlcoholAlly] và 1 [Agility] vào lượt sau (1 lần mỗi lượt)\nNếu Tốc độ của đơn vị này cao hơn mục tiêu, Sức mạnh Đối kháng +(chênh lệch Tốc độ) (tối đa 4)\n\n[WhenUse] [Discard] Kĩ năng còn lại trong cùng Ô Kĩ năng\n<style=\"highlight\">[WhenUse] Nếu tổng (Cường độ [Breath] của bản thân + Cường độ [Burst] của mục tiêu) từ 6 trở lên, Sức mạnh Đồng xu +1</style>\n[WhenUse] Nhận 2 Cường độ [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây <style=\"highlight\">+2</style> Số lượng [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Nhận 2 Cường độ [Breath]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nếu có từ 4 [SipOfAlcoholAlly] trở lên, Tái sử dụng Đồng xu này (1 lần mỗi Kĩ năng)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101803,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Chân Trấn Chung Trảm [眞鎭終斬]",
+          "desc": "Khi Kĩ năng này bị loại bỏ khỏi Ô ngoài cùng bên trái, nhận 2 [ResultEnhancement] và 6 [SipOfAlcoholAlly] (1 lần mỗi lượt)\nNếu Tốc độ của đơn vị này cao hơn mục tiêu từ 2 trở lên, Sức mạnh Đồng xu +1\n\n[TurnStartBattle] Nếu không có Ô Kĩ năng nào chứa \"Túy Thụy Lãng Lãng\" và đơn vị này có cả [Hoegwangbanjo] lẫn [DrunkAwakeningAlly], thay thế Kĩ năng này bằng \"Túy Thụy Lãng Lãng\" (1 lần mỗi lượt; ưu tiên Kĩ năng ở hàng dưới của Ô ngoài cùng bên trái trên bảng điều khiển)\n[BeforeUse] Nếu đơn vị này có [DrunkAwakeningAlly], sử dụng \"Chân - Chân Trấn Chung Trảm\" thay thế (1 lần mỗi lượt)\n\n[WhenUse] [Discard] Kĩ năng còn lại trong cùng Ô Kĩ năng\n[WhenUse] Nếu tổng (Cường độ [Breath] của bản thân + Cường độ [Burst] của mục tiêu) từ 6 trở lên, Sức mạnh Đồng xu +1\n[WhenUse] Nếu đơn vị này có [SamjaeGeombeop], Sức mạnh Cuối cùng +1 và chuyển đổi tất cả Đồng xu thành [SuperCoin]\n[WhenUse] Nhận 3 Cường độ [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây +1 Số lượng [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây +1 Số lượng [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Gây +30% sát thương"
+                },
+                {
+                  "desc": "[OnStartCoin] Gây +(Cường độ [Breath] của bản thân x Số lượng [Breath] của bản thân)% sát thương (tối đa 60%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nhận 2 Cường độ [Breath]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây sát thương Ngạo mạn bằng 10% sát thương cuối cùng của Đồng xu này"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Chân Trấn Chung Trảm [眞鎭終斬]",
+          "desc": "Khi Kĩ năng này bị loại bỏ khỏi Ô ngoài cùng bên trái, nhận 2 [ResultEnhancement] và 6 [SipOfAlcoholAlly] (1 lần mỗi lượt)\nNếu Tốc độ của đơn vị này cao hơn mục tiêu từ 2 trở lên, Sức mạnh Đồng xu +1\n\n[TurnStartBattle] Nếu không có Ô Kĩ năng nào chứa \"Túy Thụy Lãng Lãng\" và đơn vị này có cả [Hoegwangbanjo] lẫn [DrunkAwakeningAlly], thay thế Kĩ năng này bằng \"Túy Thụy Lãng Lãng\" (1 lần mỗi lượt; ưu tiên Kĩ năng ở hàng dưới của Ô ngoài cùng bên trái trên bảng điều khiển)\n[BeforeUse] Nếu đơn vị này có [DrunkAwakeningAlly], sử dụng \"Chân - Chân Trấn Chung Trảm\" thay thế (1 lần mỗi lượt)\n\n[WhenUse] [Discard] Kĩ năng còn lại trong cùng Ô Kĩ năng\n<style=\"highlight\">[WhenUse] Sức mạnh Đồng xu +1 cho mỗi 6 (Cường độ [Breath] của bản thân + Cường độ [Burst] của mục tiêu) (tối đa 2)</style>\n[WhenUse] Nếu đơn vị này có [SamjaeGeombeop], Sức mạnh Cuối cùng +1 và chuyển đổi tất cả Đồng xu thành [SuperCoin]\n[WhenUse] Nhận 3 Cường độ [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây <style=\"highlight\">+2</style> Số lượng [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gây +1 Số lượng [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Gây +<style=\"highlight\">40</style>% sát thương"
+                },
+                {
+                  "desc": "[OnStartCoin] Gây +(Cường độ [Breath] của bản thân x Số lượng [Breath] của bản thân)% sát thương (tối đa <style=\"highlight\">100%</style>)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Nhận 2 Cường độ [Breath]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây sát thương Ngạo mạn bằng <style=\"highlight\">20</style>% sát thương cuối cùng của Đồng xu này"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101804,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Túy Ảnh Bộ [醉影步]",
+          "desc": "[StartBattle] [Discard] Kĩ năng còn lại trong cùng Ô Kĩ năng\n\n[OnSucceedEvade] Nhận 1 [Agility] vào lượt sau (1 lần mỗi lượt)\n\n[OnBattleEnd] Tiêu hao [SamjaeGeombeop] để hồi 8 Tinh thần (1 lần mỗi lượt)\n- Nếu đơn vị này vốn đã đạt Tinh thần tối đa khi hồi Tinh thần do hiệu ứng này, nhận 1 [SlashResultUp] vào lượt sau",
+          "coinlist": [
+            {}
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Túy Ảnh Bộ [醉影步]",
+          "desc": "<style=\"highlight\">Nếu Tốc độ của đơn vị này cao hơn kẻ tấn công từ 2 trở lên, Sức mạnh Đồng xu +1</style>\n[StartBattle] [Discard] Kĩ năng còn lại trong cùng Ô Kĩ năng\n\n[OnSucceedEvade] Nhận 1 [Agility] vào lượt sau (1 lần mỗi lượt)\n\n[OnBattleEnd] Tiêu hao [SamjaeGeombeop] để hồi 8 Tinh thần (1 lần mỗi lượt)\n- Nếu đơn vị này vốn đã đạt Tinh thần tối đa khi hồi Tinh thần do hiệu ứng này, nhận 1 [SlashResultUp] vào lượt sau",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101805,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Chân - Chân Trấn Chung Trảm [眞-眞鎭終斬]",
+          "desc": "Các hiệu ứng bên ngoài không thể khiến Kĩ năng này được Tái sử dụng\n\n[WhenUse] Sức mạnh Cuối cùng +1 cho mỗi 6 (Cường độ [Breath] của bản thân + Cường độ [Burst] trên tất cả mục tiêu của đòn tấn công này) (tối đa 2)\n[WhenUse] Gây +50% sát thương cho mục tiêu chính cho mỗi Trọng lượng Tấn công vượt quá số mục tiêu thực tế (trong Trận chiến Tập trung, tính theo Phần)\n[WhenUse] Nhận 4 Cường độ [Breath]\n\n[EndSkill] Tiêu hao toàn bộ [Agility], [SamjaeGeombeop] và [DrunkAwakeningAlly]\n[EndSkill] Nhận [Hoegwangbanjo] (1 lần mỗi màn chơi)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnStartCoin] Nếu đơn vị này có:\n- [Agility]: Gây +([Agility] của bản thân x 20)% sát thương cho mục tiêu chính (tối đa 60%)\n- [SamjaeGeombeop]: Đồng xu này nhận Sức mạnh Cuối cùng +3\n- [DrunkAwakeningAlly]: Kháng Trảm kích của mục tiêu chính +0.3 cho đến khi kết thúc Tấn công",
+                  "summary": "[OnStartCoin] Nếu đơn vị này có [Agility], [SamjaeGeombeop] và [DrunkAwakeningAlly], lần lượt gây thêm sát thương, nhận Sức mạnh Cuối cùng và làm mục tiêu chính yếu hơn trước Trảm kích"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 5 [Burst] và +3 Số lượng [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây sát thương Ngạo mạn bằng 10% sát thương cuối cùng của Đồng xu này"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Chân - Chân Trấn Chung Trảm [眞-眞鎭終斬]",
+          "desc": "Các hiệu ứng bên ngoài không thể khiến Kĩ năng này được Tái sử dụng\n\n[WhenUse] Sức mạnh Cuối cùng +1 cho mỗi 6 (Cường độ [Breath] của bản thân + Cường độ [Burst] trên tất cả mục tiêu của đòn tấn công này) (tối đa <style=\"highlight\">4</style>)\n[WhenUse] Gây +50% sát thương cho mục tiêu chính cho mỗi Trọng lượng Tấn công vượt quá số mục tiêu thực tế (trong Trận chiến Tập trung, tính theo Phần)\n[WhenUse] Nhận 4 Cường độ [Breath]\n\n[EndSkill] Tiêu hao toàn bộ [Agility], [SamjaeGeombeop] và [DrunkAwakeningAlly]\n[EndSkill] Nhận [Hoegwangbanjo] (1 lần mỗi màn chơi)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnStartCoin] Nếu đơn vị này có:\n- [Agility]: Gây +([Agility] của bản thân x <style=\"highlight\">30</style>)% sát thương cho mục tiêu chính (tối đa 60%)\n- [SamjaeGeombeop]: Đồng xu này nhận Sức mạnh Cuối cùng +<style=\"highlight\">4</style>\n- [DrunkAwakeningAlly]: Kháng Trảm kích của mục tiêu chính +<style=\"highlight\">0.5</style> cho đến khi kết thúc Tấn công",
+                  "summary": "[OnStartCoin] Nếu đơn vị này có [Agility], [SamjaeGeombeop] và [DrunkAwakeningAlly], lần lượt gây thêm sát thương, nhận Sức mạnh Cuối cùng và làm mục tiêu chính yếu hơn trước Trảm kích"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 5 [Burst] và +3 Số lượng [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây sát thương Ngạo mạn bằng <style=\"highlight\">20</style>% sát thương cuối cùng của Đồng xu này"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101806,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Túy Thụy Lãng Lãng [醉睡浪浪]",
+          "desc": "Kĩ năng này không thể bị ảnh hưởng bởi [Discard]\n\n[BeforeUse] Nếu đơn vị này không có [DrunkAwakeningAlly], thay thế Kĩ năng này bằng \"Chân Trấn Chung Trảm\"\n\n[WhenUse] Sức mạnh Đối kháng +(số loại hiệu ứng bất lợi trên mục tiêu chính / 2) (tối đa 2)\n[WhenUse] Sức mạnh Đồng xu +1 cho mỗi 6 (Cường độ [Breath] của bản thân + Cường độ [Burst] trên tất cả mục tiêu của đòn tấn công này) (tối đa 3)\n[WhenUse] Gây +20% sát thương cho mục tiêu chính cho mỗi Trọng lượng Tấn công vượt quá số mục tiêu thực tế (trong Trận chiến Tập trung, tính theo Phần)\n[WhenUse] Nhận 6 Cường độ [Breath]\n[WhenUse] Nhận 1 [Agility] vào lượt sau\n\n[EndSkill] Tiêu hao toàn bộ [Hoegwangbanjo] và [DrunkAwakeningAlly]",
+          "flavor": "Bí kỹ và tuyệt chiêu đỉnh cao của Túy Thủ. Người ta đồn rằng chỉ có hai người trong Thành Phố kế thừa được nó.",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây +3 Số lượng [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 5 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnStartCoin]\n- Gây +40% sát thương cho mục tiêu chính\n- Đồng xu này nhận Sức mạnh Cuối cùng +3\n- Kháng Trảm kích của mục tiêu chính +0.3 cho đến khi kết thúc Tấn công"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây sát thương Ngạo mạn bằng 10% sát thương cuối cùng của Đồng xu này"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Vulnerable] vào lượt sau"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Túy Thụy Lãng Lãng [醉睡浪浪]",
+          "desc": "Kĩ năng này không thể bị ảnh hưởng bởi [Discard]\n\n[BeforeUse] Nếu đơn vị này không có [DrunkAwakeningAlly], thay thế Kĩ năng này bằng \"Chân Trấn Chung Trảm\"\n\n[WhenUse] Sức mạnh Đối kháng +(<style=\"highlight\">số loại hiệu ứng bất lợi trên mục tiêu chính</style>) (tối đa 2)\n[WhenUse] Sức mạnh Đồng xu +1 cho mỗi 6 (Cường độ [Breath] của bản thân + Cường độ [Burst] trên tất cả mục tiêu của đòn tấn công này) (tối đa <style=\"highlight\">4</style>)\n[WhenUse] Gây +<style=\"highlight\">40%</style> sát thương cho mục tiêu chính cho mỗi Trọng lượng Tấn công vượt quá số mục tiêu thực tế (trong Trận chiến Tập trung, tính theo Phần)\n[WhenUse] Nhận 6 Cường độ [Breath]\n[WhenUse] Nhận <style=\"highlight\">2</style> [Agility] vào lượt sau\n\n[EndSkill] Tiêu hao toàn bộ [Hoegwangbanjo] và [DrunkAwakeningAlly]",
+          "flavor": "Bí kỹ và tuyệt chiêu đỉnh cao của Túy Thủ. Người ta đồn rằng chỉ có hai người trong Thành Phố kế thừa được nó.",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây <style=\"highlight\">+4</style> Số lượng [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 5 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnStartCoin]\n- Gây +<style=\"highlight\">60%</style> sát thương cho mục tiêu chính\n- Đồng xu này nhận Sức mạnh Cuối cùng +<style=\"highlight\">4</style>\n- Kháng Trảm kích của mục tiêu chính +<style=\"highlight\">0.5</style> cho đến khi kết thúc Tấn công"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây sát thương Ngạo mạn bằng <style=\"highlight\">20</style>% sát thương cuối cùng của Đồng xu này"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gây 1 [Vulnerable] vào lượt sau"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

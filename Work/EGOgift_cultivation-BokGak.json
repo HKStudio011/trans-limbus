@@ -1,0 +1,138 @@
+{
+  "dataList": [
+    {
+      "id": 9308,
+      "name": "Quân Bài Long Văn",
+      "desc": "Nếu đơn vị này nhanh hơn mục tiêu chính của Kĩ năng, Kĩ năng đó gây +10% sát thương cho mỗi chênh lệch Tốc độ (tối đa 30%)\n\n[Hiệu ứng dành riêng cho Bản sắc Công ty H]\nNếu có từ 5 Bản sắc \"Công ty H\" trở lên, kích hoạt hiệu ứng sau trong màn chơi này (không tính Bản sắc Dự bị)\n\nKĩ năng 3 gây +(50 / Số Đồng xu)% sát thương (bao gồm Kĩ năng cường hóa)\n- Kĩ năng Ngạo mạn gây thêm +20% sát thương\n\n[Hiệu ứng dành riêng cho Bản sắc Hắc Thú]\nKĩ năng Cơ bản của các Bản sắc \"Hắc Thú Thủ lĩnh\" nhận Sức mạnh Đồng xu +1\n\nKĩ năng Cơ bản nhận Sức mạnh Cơ bản bằng [HeishouComboCount] trên đơn vị này\n- Thay vào đó, Kĩ năng Phàm ăn và Kĩ năng 3 nhận Sức mạnh Cơ bản +2 cho mỗi [HeishouComboCount]",
+      "simpleDesc": [
+        {
+          "abilityID": 9308,
+          "simpleDesc": "Gây thêm sát thương theo chênh lệch Tốc độ"
+        },
+        {
+          "abilityID": 93081,
+          "simpleDesc": "Kĩ năng 3 gây thêm sát thương và nhận Sức mạnh Cơ bản"
+        },
+        {
+          "abilityID": 93082,
+          "simpleDesc": "Nhận Sức mạnh Cơ bản bằng [HeishouComboCount]"
+        }
+      ]
+    },
+    {
+      "id": 9309,
+      "name": "Xích Quạt",
+      "desc": "Dùng Kĩ năng gây +20% sát thương lên kẻ địch có từ 6 hiệu ứng tiêu cực trở lên (trong Trận chiến Tập trung, kiểm tra theo từng Phần)\n\n[Hiệu ứng dành riêng cho Ứng cử viên Gia chủ Ishmael]\nKĩ năng Cơ bản dùng lên kẻ địch có từ 6 hiệu ứng tiêu cực trở lên nhận +(8 / Số Đồng xu) Sức mạnh Cuối cùng (tối thiểu 1, làm tròn xuống; trong Trận chiến Tập trung, tính theo Phần)\n\nTrước khi dùng \"Xích Xuân\", nếu mục tiêu chính có từ 20 [Burst] trở lên, Đồng xu cuối cùng gây thêm sát thương Đố kỵ lên mục tiêu chính bằng 100% sát thương cuối cùng khi trúng đích\n\nNhân đôi lượng [StartXichun] nhận được qua hiệu ứng [StartXichun]\n\nKhi một Bản sắc đồng minh khác đánh trúng kẻ địch bằng Tấn công một chiều, nhận 1 [WaitingXichun] (1 lần mỗi Kĩ năng)\n\nKhi bắt đầu trận chiến: nếu đơn vị này có 3 [WaitingXichun], dùng \"Xích Kích - Bệ phóng [始]\" lên một mục tiêu ngẫu nhiên trước mọi Kĩ năng khác (không kích hoạt trong lượt đơn vị này được đưa ra sân hoặc quay trở lại)\n\nKhi kết thúc lượt: khi bị Choáng, hồi phục khỏi Choáng, sau đó áp dụng 1 [AttackUp] cho toàn bộ đồng minh khi bắt đầu lượt tiếp theo (1 lần mỗi màn chơi; không tính Choáng cưỡng chế)",
+      "simpleDesc": [
+        {
+          "abilityID": 9309,
+          "simpleDesc": "Gây thêm sát thương lên kẻ địch có nhiều hiệu ứng tiêu cực"
+        },
+        {
+          "abilityID": 93091,
+          "simpleDesc": "Kĩ năng Cơ bản nhận Sức mạnh Cuối cùng"
+        },
+        {
+          "abilityID": 93092,
+          "simpleDesc": "Dùng \"Xích Xuân\" gây sát thương Đố kỵ khi trúng đích"
+        },
+        {
+          "abilityID": 93093,
+          "simpleDesc": "Nhận gấp đôi [StartXichun]"
+        },
+        {
+          "abilityID": 93094,
+          "simpleDesc": "Nhận [WaitingXichun]"
+        },
+        {
+          "abilityID": 93095,
+          "simpleDesc": "Hồi phục khỏi Choáng và áp dụng [AttackUp] cho toàn bộ đồng minh"
+        }
+      ]
+    },
+    {
+      "id": 9310,
+      "name": "Hắc Miện Giáp",
+      "desc": "Khi một Tù nhân bị Choáng, Kháng Loại Tấn công của Tù nhân đó được cố định ở 0.5 trong thời gian Choáng (1 lần mỗi màn chơi; không tính Choáng cưỡng chế)\n- Nếu Tù nhân đó là Bản sắc \"Công ty H\", hồi 50% HP\n- Việc hồi phục khỏi Choáng ngay lập tức không tính vào giới hạn kích hoạt của hiệu ứng này\n\n[Hiệu ứng dành riêng cho Hắc Thú - Ngọ Thủ lĩnh Yi Sang]\nKhi bắt đầu lượt: nhận 3 [BreakthroughHorse]\n\nNếu Tốc độ của đơn vị này cao hơn đơn vị bị Kĩ năng nhắm tới, \"Tiên Phong Đột Phá\" và \"Hắc Phong Mã Cước Nguyệt Trảm\" nhận +2 Sức mạnh Đồng xu",
+      "simpleDesc": [
+        {
+          "abilityID": 9310,
+          "simpleDesc": "Cố định Kháng Loại Tấn công ở 0.5 khi Choáng"
+        },
+        {
+          "abilityID": 93101,
+          "simpleDesc": "Nhận [BreakthroughHorse] và Sức mạnh Đồng xu"
+        }
+      ]
+    },
+    {
+      "id": 9311,
+      "name": "Khăn Quàng Da Rắn",
+      "desc": "Khi kết thúc đòn tấn công: nếu kẻ địch có bất kỳ loại Chú Sát nào, kích hoạt các hiệu ứng sau (2 lần mỗi lượt)\n- Gây thêm 3 Số lượng [Burst] cho mục tiêu\n- Nhận 5 Cường độ [Breath] và thêm 2 Số lượng [Breath]\n\nKhi [BurstPoison] kích hoạt sát thương [Burst] trên kẻ địch, gây thêm sát thương Đố kỵ bằng với sát thương đó\n\n[Hiệu ứng dành riêng cho Bản sắc Hắc Thú - Tỵ]\nKhi bắt đầu lượt: nhận 1 [CriticalDamageUp] cho mỗi [SnakeStance] trên bản thân\n\nKhi Hắc Thú - Tỵ Rodion dùng \"Tuyệt Mệnh Tỵ Loạn\", Hắc Thú - Tỵ Gregor dùng \"Tuyệt Tị Oản Triệt\", hoặc Hắc Thú - Tỵ Thủ lĩnh Meursault dùng \"Tuyệt Tỵ Giảo Sát\" hay \"Bá Tỵ Tuyệt Mệnh Tỵ Loạn\", gây [BurstPoison] cho mục tiêu chính\n\nKhi dùng Kĩ năng 3 lên mục tiêu có [BurstPoison], Sức mạnh Cuối cùng +(5 / Số Đồng xu) (tối thiểu 1, làm tròn xuống; bao gồm Kĩ năng cường hóa)",
+      "simpleDesc": [
+        {
+          "abilityID": 9311,
+          "simpleDesc": "Gây thêm Số lượng [Burst] cho mục tiêu; nhận [Breath]"
+        },
+        {
+          "abilityID": 93111,
+          "simpleDesc": "Gây sát thương Đố kỵ bằng sát thương [BurstPoison]"
+        },
+        {
+          "abilityID": 93112,
+          "simpleDesc": "Nhận [CriticalDamageUp]"
+        },
+        {
+          "abilityID": 93113,
+          "simpleDesc": "Gây [BurstPoison]"
+        },
+        {
+          "abilityID": 93114,
+          "simpleDesc": "Kĩ năng 3 nhận Sức mạnh Cuối cùng"
+        }
+      ]
+    },
+    {
+      "id": 9312,
+      "name": "Bình Thanh Tửu",
+      "desc": "Khi Bản sắc sở hữu Kĩ năng Tấn công có hiệu ứng áp dụng hoặc nhận Cường độ [Breath] hoặc Số lượng [Breath] gây Chí mạng, nhận 1 [CriticalDamageUp] vào lượt tiếp theo (mỗi Bản sắc 1 lần mỗi lượt)\n- Nếu Kĩ năng đó gây Cường độ [Burst] hoặc Số lượng [Burst], nhận 2 [CriticalDamageUp] thay thế\n\n[<noparse>Túy Thủ Dạ Khách</noparse> Hiệu ứng dành riêng cho Sinclair]\nKhi lần đầu xuất hiện trong màn chơi, nhận 1 [DrunkAwakeningAlly] (1 lần mỗi màn chơi)\n\nNếu đơn vị này có từ 4 [SipOfAlcoholAlly] trở lên, sát thương nhận vào -20%\n\nKĩ năng Tấn công Cơ bản dùng lên kẻ địch có từ 15 Cường độ [Burst] trở lên nhận +(8 / Số Đồng xu) Sức mạnh Cuối cùng (tối thiểu 1, làm tròn xuống)",
+      "simpleDesc": [
+        {
+          "abilityID": 9312,
+          "simpleDesc": "Nhận [CriticalDamageUp] vào lượt tiếp theo"
+        },
+        {
+          "abilityID": 93121,
+          "simpleDesc": "Nhận [DrunkAwakeningAlly]"
+        },
+        {
+          "abilityID": 93122,
+          "simpleDesc": "Nhận ít sát thương hơn"
+        },
+        {
+          "abilityID": 93123,
+          "simpleDesc": "Kĩ năng Cơ bản nhận Sức mạnh Cuối cùng"
+        }
+      ]
+    },
+    {
+      "id": 9313,
+      "name": "Huy Hiệu Hiệp Hội Seven",
+      "desc": "Khi bắt đầu Đối kháng: nếu kẻ địch có 40+/60+/80+ Cường độ [Burst], kẻ địch đó mất 1/2/3 Sức mạnh Đối kháng (trong Trận chiến Tập trung, tính theo Phần)\n\n[Hiệu ứng dành riêng cho Bản sắc Hiệp hội Seven]\nThay hiệu ứng trên bằng hiệu ứng sau:\n- Khi bắt đầu Đối kháng: nếu kẻ địch có 20+/30+/40+ Cường độ [Burst], kẻ địch đó mất 3/4/5 Sức mạnh Đối kháng (trong Trận chiến Tập trung, tính theo Phần)\n\nNếu có 2+/3+/4+ Bản sắc Hiệp hội Seven, Kĩ năng Tấn công Cơ bản của họ nhận các hiệu ứng sau trong màn chơi này (không tính Đơn vị Dự bị):\n- 2+: Gây +70% sát thương lên kẻ địch có Kháng Loại Tấn công hoặc Kháng Thuộc tính ở mức Khắc chế\n- 3+: Trước khi Tấn công: nếu mục tiêu chính có từ 7 Cường độ [Burst] trở lên, Kĩ năng đó nhận Sức mạnh Cuối cùng +2\n- 4+: Trước khi Tấn công: nếu mục tiêu chính có từ 7 Số lượng [Burst] trở lên, Kĩ năng đó nhận Sức mạnh Đồng xu +2",
+      "simpleDesc": [
+        {
+          "abilityID": 9313,
+          "simpleDesc": "Kẻ địch mất Sức mạnh Đối kháng"
+        },
+        {
+          "abilityID": 93131,
+          "simpleDesc": "Gây thêm sát thương lên kẻ địch có Kháng Khắc chế"
+        },
+        {
+          "abilityID": 93132,
+          "simpleDesc": "Nhận Sức mạnh Cuối cùng và Sức mạnh Đồng xu"
+        }
+      ]
+    }
+  ]
+}

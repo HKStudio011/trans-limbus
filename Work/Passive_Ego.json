@@ -667,6 +667,24 @@
       "name": "Ngọn Lửa từ Que Diêm Thứ 4",
       "desc": "(3) Khi kết thúc tấn công bằng Kĩ năng E.G.O Ngọn Lửa từ Que Diêm Thứ 4, gây +1 Số lần [BurningMatch] cho tất cả mục tiêu trúng đòn và chia ngẫu nhiên 25 Cường độ [BurningMatch] giữa các mục tiêu trúng đòn (1 lần mỗi lượt cho mỗi E.G.O)",
       "summary": "(3) Khi kết thúc tấn công bằng Kĩ năng E.G.O Ngọn Lửa từ Que Diêm Thứ 4, gây [BurningMatch] lên mục tiêu trúng đòn"
+    },
+    {
+      "id": 2081111,
+      "name": "Khấp Lệ [泣淚]",
+      "desc": "[AlwaysUseEGOPassive2081131]\nKhi dùng Kĩ năng Cơ bản, nhận 2 Cường độ [Breath] và +2 Số lượng [Breath]\nKhi đơn vị này thay thế vào sân hoặc trở lại, hồi 15 Tinh thần và nhận 4 Cường độ [Breath] cùng +2 Số lượng [Breath]\nKhi đơn vị này vào màn chơi lần đầu, 3 Bản sắc <Tập đoàn H> đồng minh có Tinh thần thấp nhất hồi 15 Tinh thần\n\n[WhenUseEGOPassive]\nNếu đơn vị này là [PersonalityBreath], nhận +1 Số lượng [Breath] khi bắt đầu lượt\nKhi đồng minh khác thay thế vào sân hoặc trở lại, áp dụng cho đồng minh đó 4 Cường độ [Breath] và +2 Số lượng [Breath]\n- Nếu các đồng minh đó là đơn vị <Tập đoàn H>, áp dụng 2 [ParryingResultUp]\n\nKhi đánh trúng mục tiêu có [Burst] bằng Kĩ năng Cơ bản, nhận +1 Số lượng [Breath] (1 lần mỗi Kĩ năng)",
+      "summary": "Nhận [Breath]"
+    },
+    {
+      "id": 50009,
+      "name": "Long Lệ Thành Đào [龍淚成濤]",
+      "desc": "Kích hoạt các hiệu ứng sau dựa trên số đơn vị trang bị E.G.O \"<noparse>Ô Huyết Khấp Lệ</noparse>\" (bao gồm các Bản sắc không có trên sân)\n\n(2) Các hiệu ứng sau chỉ áp dụng cho Bản sắc có Từ khóa Đặc điểm <Người Cai trị> hoặc <Người Phò tá>:\n- Kĩ năng Cơ bản nhận Sức mạnh Đối kháng +1\n- Khi HP của Bản sắc đó giảm xuống bằng hoặc dưới Ngưỡng choáng, thay vì bị Choáng, Bản sắc đó nhận 1 [YesdragonEnhance] và xóa Ngưỡng choáng nằm trên HP hiện tại (1 lần mỗi màn chơi; không tính Choáng cưỡng chế)",
+      "summary": ""
+    },
+    {
+      "id": 50010,
+      "name": "Long Lệ Thành Đào [龍淚成濤]",
+      "desc": "(3) Kĩ năng Cơ bản của Bản sắc <Người Cai trị> và <Người Phò tá> nhận Sức mạnh Cuối cùng +1\n\nGiới hạn số lần hồi phục khỏi Choáng mỗi màn chơi của Hiệp lực (2) +1\n\nCác hiệu ứng sau chỉ áp dụng cho và chỉ tính các Bản sắc có Từ khóa Đặc điểm <Người Cai trị> hoặc <Người Phò tá>:\nCứ mỗi tổng 3 lần (ngăn Choáng nhờ Hiệp lực (2) + bị Choáng), tất cả Bản sắc thuộc hai Từ khóa này nhận 1 [YesdragonEnhance] (không tính Choáng cưỡng chế; bao gồm Bản sắc Dự bị)\n\nNếu Bản sắc này có Từ khóa Đặc điểm <Đông bộ>, trước khi Kĩ năng E.G.O \"<noparse>Ô Huyết Khấp Lệ</noparse>\" của đơn vị này bắt đầu tấn công, nhận 1 [YesdragonEnhanceHead]",
+      "summary": ""
     }
   ]
 }
