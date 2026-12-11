@@ -186,104 +186,104 @@
     },
     {
       "id": 9303,
-      "name": "Inverted Scale: Flower-burying Wedge",
-      "desc": "[Effects apply only to #1 Deployed Identity]\nEncounter Start: Gain 1 [YesDragonGift]\n\nDeal +1% damage for every 1% missing HP on self\n\nWhen this Identity takes damage that brings its HP down to 0, the damage does not reduce its HP below 1 for the turn, it recovers from Staggers due to damage, and gains Shield equal to 50% of its max HP (once per Encounter; excluding forced Staggers)\n- Shield gained from this effect does not expire at Turn End\n- When this effect activates, [YesDragonGift] expires\n\nTurn Start: If the affected Identity is The Lord of Hongyuan Hong Lu, apply 1 [YesDragonHostility] (once per turn)\n\nWhen an Identity that has [YesDragonHostility] is hit by an enemy, [YesDragonHostility] expires; then, all ally Skills gain Final Power +2 and deal +20% damage for the rest of the turn",
+      "name": "Nghịch Lân: Mai Hoa Tiêm",
+      "desc": "[Hiệu ứng chỉ áp dụng cho Bản sắc xuất kích #1]\nKhi bắt đầu màn chơi: Nhận 1 [YesDragonGift]\n\nGây +1% sát thương cho mỗi 1% HP đã mất của bản thân\n\nKhi Bản sắc này nhận sát thương khiến HP giảm về 0, sát thương đó không thể khiến HP giảm xuống dưới 1 trong lượt này, Bản sắc đó hồi phục khỏi Choáng do sát thương và nhận Lá chắn bằng 50% HP tối đa (1 lần mỗi màn chơi; không tính Choáng cưỡng chế)\n- Lá chắn nhận được từ hiệu ứng này không hết hạn khi kết thúc lượt\n- Khi hiệu ứng này kích hoạt, [YesDragonGift] hết hạn\n\nKhi bắt đầu lượt: Nếu Bản sắc chịu hiệu ứng là Hong Lu Quân chủ Hồng Viên, áp dụng 1 [YesDragonHostility] (1 lần mỗi lượt)\n\nKhi Bản sắc có [YesDragonHostility] bị kẻ địch đánh trúng, [YesDragonHostility] hết hạn; sau đó, tất cả Kĩ năng của đồng minh nhận Sức mạnh Cuối cùng +2 và gây +20% sát thương trong phần còn lại của lượt",
       "simpleDesc": [
         {
           "abilityID": 9303,
-          "simpleDesc": "Gain [YesDragonGift]"
+          "simpleDesc": "Nhận [YesDragonGift]"
         },
         {
           "abilityID": 93031,
-          "simpleDesc": "Deal more damage based on missing HP on self"
+          "simpleDesc": "Gây thêm sát thương dựa trên HP đã mất của bản thân"
         },
         {
           "abilityID": 93032,
-          "simpleDesc": "HP does not drop below 1; gain Shield"
+          "simpleDesc": "HP không giảm xuống dưới 1; nhận Lá chắn"
         },
         {
           "abilityID": 93033,
-          "simpleDesc": "The Lord of Hongyuan Hong Lu gains [YesDragonHostility]"
+          "simpleDesc": "Hong Lu Quân chủ Hồng Viên nhận [YesDragonHostility]"
         },
         {
           "abilityID": 93034,
-          "simpleDesc": "All allied Skills gain Final Power and deal more damage"
+          "simpleDesc": "Tất cả Kĩ năng của đồng minh nhận Sức mạnh Cuối cùng và gây thêm sát thương"
         }
       ]
     },
     {
       "id": 9304,
-      "name": "Safety Scissors",
-      "desc": "When the ally with the earliest Deployment Order at Turn Start cracks its Coin in a Clash, the Skill gains Clash Power +2 for every broken Coin (max 10)\n\nThe ally with the earliest Deployment Order at Turn Start: At Cracked Unbreakable Coin Attack Start, Final Power +2 and deal +50% damage",
+      "name": "Kéo An toàn",
+      "desc": "Khi đồng minh có thứ tự triển khai sớm nhất vào thời điểm bắt đầu lượt làm phá vỡ Đồng xu của mình trong Đối kháng, Kĩ năng đó nhận Sức mạnh Đối kháng +2 cho mỗi Đồng xu bị phá vỡ (tối đa 10)\n\nĐồng minh có thứ tự triển khai sớm nhất vào thời điểm bắt đầu lượt: Khi bắt đầu Tấn công bằng Đồng xu Không thể phá hủy bị phá vỡ, Sức mạnh Cuối cùng +2 và gây +50% sát thương",
       "simpleDesc": [
         {
           "abilityID": 9304,
-          "simpleDesc": "Gain Clash Power based on broken Coins"
+          "simpleDesc": "Nhận Sức mạnh Đối kháng dựa trên số Đồng xu bị phá vỡ"
         },
         {
           "abilityID": 93041,
-          "simpleDesc": "Cracked Unbreakable Coins gain Final Power and deal more damage"
+          "simpleDesc": "Đồng xu Không thể phá hủy bị phá vỡ nhận Sức mạnh Cuối cùng và gây thêm sát thương"
         }
       ]
     },
     {
       "id": 9305,
-      "name": "Unladen Katanakake",
-      "desc": "Turn Start: Activates when there are 5 or more \"The House of Spiders\" Identities (counts all Identities in the Team)\n\nAllies deal +20% Slash damage\n\n\"The House of Spiders\" units:\n- Skill 1 Clash Power +1\n- Skill 2 Base Power +1\n- Skill 3 Coin Power +(3 / # of Coins) (min 1, rounded down)\n\n[The House of Spiders: Apprentice exclusive effects]\nWhen an Apprentice's Nursefather is in the Team: Skill 3 gains Final Power +2 and deals +20% damage (activates even when the Nursefather is defeated; excluding E.G.O Skills)\n\n[The House of Spiders: Nursefather exclusive effects]\nWhen a Nursefather's Apprentice is in the Team: Skill 3 deals +40% damage (activates even when the Apprentice is defeated; excluding E.G.O Skills)\n\n[Blade of the House of Spiders Ryōshū exclusive effects]\nIf there are no surviving allies, Skills deal +40% damage\nOn final Coin Hit using Rend Space - Echoshear [空間斬 - 殘], deal Slash damage equal to 40% of the Coin's final damage",
+      "name": "Giá Kiếm Trống",
+      "desc": "Khi bắt đầu lượt: Kích hoạt khi có từ 5 Bản sắc \"Mạng Nhện\" trở lên (tính tất cả Bản sắc trong Đội hình)\n\nĐồng minh gây +20% sát thương Trảm kích\n\nCác đơn vị \"Mạng Nhện\":\n- Kĩ năng 1 nhận Sức mạnh Đối kháng +1\n- Kĩ năng 2 nhận Sức mạnh Cơ bản +1\n- Kĩ năng 3 nhận Sức mạnh Đồng xu +(3 / Số Đồng xu) (tối thiểu 1, làm tròn xuống)\n\n[Hiệu ứng dành riêng cho Mạng Nhện: Đồ đệ]\nKhi Cha nuôi của một Đồ đệ có trong Đội hình: Kĩ năng 3 nhận Sức mạnh Cuối cùng +2 và gây +20% sát thương (kích hoạt kể cả khi Cha nuôi đã bị đánh bại; không tính Kĩ năng E.G.O)\n\n[Hiệu ứng dành riêng cho Mạng Nhện: Cha nuôi]\nKhi Đồ đệ của một Cha nuôi có trong Đội hình: Kĩ năng 3 gây +40% sát thương (kích hoạt kể cả khi Đồ đệ đã bị đánh bại; không tính Kĩ năng E.G.O)\n\n[Hiệu ứng dành riêng cho Lưỡi kiếm Mạng Nhện Ryōshū]\nNếu không còn đồng minh nào sống sót, các Kĩ năng gây +40% sát thương\nKhi Đồng xu cuối cùng của \"Không Gian Trảm - Tàn [空間斬 - 殘]\" đánh trúng, gây sát thương Trảm kích bằng 40% sát thương cuối cùng của Đồng xu đó",
       "simpleDesc": [
         {
           "abilityID": 9305,
-          "simpleDesc": "Allies deal more Slash damage"
+          "simpleDesc": "Đồng minh gây thêm sát thương Trảm kích"
         },
         {
           "abilityID": 93051,
-          "simpleDesc": "Skills 1, 2, and 3 gain Power"
+          "simpleDesc": "Kĩ năng 1, 2 và 3 nhận Uy lực"
         },
         {
           "abilityID": 93055,
-          "simpleDesc": "Skill 3 gains Final Power and deals more damage"
+          "simpleDesc": "Kĩ năng 3 nhận Sức mạnh Cuối cùng và gây thêm sát thương"
         },
         {
           "abilityID": 93052,
-          "simpleDesc": "Skill 3 deals more damage"
+          "simpleDesc": "Kĩ năng 3 gây thêm sát thương"
         },
         {
           "abilityID": 93053,
-          "simpleDesc": "Skills deal more damage"
+          "simpleDesc": "Các Kĩ năng gây thêm sát thương"
         },
         {
           "abilityID": 93054,
-          "simpleDesc": "Deal Slash damage based on final damage"
+          "simpleDesc": "Gây sát thương Trảm kích dựa trên sát thương cuối cùng"
         }
       ]
     },
     {
       "id": 9306,
-      "name": "RandomizedCyclicalRewardApparatus",
-      "desc": "Turn Start: Gain (Current Turn Count + Floor Count) [RailWayTwoGift]\n- [RailWayTwoGift] randomly gives one of the following effects (max 15 times):\n  · Deal +10% Wrath damage\n  · Deal +10% Lust damage\n  · Deal +10% Sloth damage\n  · Deal +10% Gluttony damage\n  · Deal +10% Gloom damage\n  · Deal +10% Pride damage\n  · Deal +10% Envy damage",
+      "name": "Thiết bị Phần thưởng Ngẫu nhiên Tuần hoàn",
+      "desc": "Khi bắt đầu lượt: Nhận (Số lượt hiện tại + Số Tầng) [RailWayTwoGift]\n- [RailWayTwoGift] ban ngẫu nhiên một trong các hiệu ứng sau (tối đa 15 lần):\n  · Gây +10% sát thương Phẫn nộ\n  · Gây +10% sát thương Sắc dục\n  · Gây +10% sát thương Lười biếng\n  · Gây +10% sát thương Phàm ăn\n  · Gây +10% sát thương U sầu\n  · Gây +10% sát thương Ngạo mạn\n  · Gây +10% sát thương Đố kỵ",
       "simpleDesc": [
         {
           "abilityID": 9306,
-          "simpleDesc": "Gain [RailWayTwoGift]"
+          "simpleDesc": "Nhận [RailWayTwoGift]"
         }
       ]
     },
     {
       "id": 9307,
-      "name": "The Egg of an Abnormality that Scattered Pink Petals",
-      "desc": "When the ally with the earliest Deployment Order hits an enemy, if no target has [AlriuneGift], inflict [AlriuneGift] on the target of the said attack (once per turn; in Focused Encounters, the Part)\n- The said ally's Base Attack Skills gain Final Power +1 and deal +10% damage against targets that have [AlriuneGift]\n- When a target that has [AlriuneGift] is defeated, remove [AlriuneGift] and deal 1~500 Gluttony damage 3 times to 1 random enemy (once per turn; in Focused Encounters, also activates when the Part is destroyed or severed)",
+      "name": "Trứng của Dị thường Tung Cánh Hoa Hồng Phấn",
+      "desc": "Khi đồng minh có thứ tự triển khai sớm nhất đánh trúng kẻ địch, nếu chưa có mục tiêu nào có [AlriuneGift], gây [AlriuneGift] lên mục tiêu của đòn tấn công đó (1 lần mỗi lượt; trong Trận chiến Tập trung, áp dụng cho Phần)\n- Kĩ năng Tấn công Cơ bản của đồng minh đó nhận Sức mạnh Cuối cùng +1 và gây +10% sát thương lên mục tiêu có [AlriuneGift]\n- Khi mục tiêu có [AlriuneGift] bị đánh bại, xóa [AlriuneGift] và gây 1~500 sát thương Phàm ăn 3 lần lên 1 kẻ địch ngẫu nhiên (1 lần mỗi lượt; trong Trận chiến Tập trung, cũng kích hoạt khi Phần bị phá hủy hoặc cắt đứt)",
       "simpleDesc": [
         {
           "abilityID": 9307,
-          "simpleDesc": "Inflict [AlriuneGift]"
+          "simpleDesc": "Gây [AlriuneGift]"
         },
         {
           "abilityID": 93071,
-          "simpleDesc": "Gain Final Power and deal more damage"
+          "simpleDesc": "Nhận Sức mạnh Cuối cùng và gây thêm sát thương"
         },
         {
           "abilityID": 93072,
-          "simpleDesc": "Deal Gluttony damage to a random enemy"
+          "simpleDesc": "Gây sát thương Phàm ăn lên một kẻ địch ngẫu nhiên"
         }
       ]
     }

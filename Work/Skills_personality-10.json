@@ -3580,14 +3580,14 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Frontal Swirl [前旋斬]",
-          "desc": "When this Skill is Discarded from the leftmost Slot, gain 2 [Breath] and 3 [SipOfAlcoholAlly] (once per turn)\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n[WhenUse] Gain +1 [Breath] Count",
+          "name": "Tiền Toàn Trảm [前旋斬]",
+          "desc": "Khi Kĩ năng này bị loại bỏ khỏi Ô ngoài cùng bên trái, nhận 2 Cường độ [Breath] và 3 [SipOfAlcoholAlly] (1 lần mỗi lượt)\n\n[WhenUse] [Discard] Kĩ năng còn lại trong cùng Ô Kĩ năng\n[WhenUse] Nhận +1 Số lượng [Breath]",
           "coinlist": [
             {},
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain 2 [Breath]"
+                  "desc": "[OnSucceedAttack] Nhận 2 Cường độ [Breath]"
                 }
               ]
             }
@@ -3595,23 +3595,23 @@
         },
         {
           "level": 2,
-          "name": "Frontal Swirl [前旋斬]",
-          "desc": "When this Skill is Discarded from the leftmost Slot, gain 2 [Breath] and 3 [SipOfAlcoholAlly] (once per turn)\n<style=\"highlight\">If this unit's Speed is faster than the target's by 2 or more, Coin Power +1</style>\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n[WhenUse] Gain +1 [Breath] Count",
+          "name": "Tiền Toàn Trảm [前旋斬]",
+          "desc": "Khi Kĩ năng này bị loại bỏ khỏi Ô ngoài cùng bên trái, nhận 2 Cường độ [Breath] và 3 [SipOfAlcoholAlly] (1 lần mỗi lượt)\n<style=\"highlight\">Nếu Tốc độ của đơn vị này cao hơn mục tiêu từ 2 trở lên, Sức mạnh Đồng xu +1</style>\n\n[WhenUse] [Discard] Kĩ năng còn lại trong cùng Ô Kĩ năng\n[WhenUse] Nhận +1 Số lượng [Breath]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">[OnSucceedAttack] Inflict +1 [Burst] Count</style>"
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Gây +1 Số lượng [Burst]</style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "<style=\"highlight\">[OnStartCoin] Deal +([Breath] Potency on self x [Breath] Count on self)% damage (max 10%)</style>"
+                  "desc": "<style=\"highlight\">[OnStartCoin] Gây +(Cường độ [Breath] của bản thân x Số lượng [Breath] của bản thân)% sát thương (tối đa 10%)</style>"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Gain 2 [Breath]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nhận 2 Cường độ [Breath]<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -3619,23 +3619,23 @@
         },
         {
           "level": 4,
-          "name": "Frontal Swirl [前旋斬]",
-          "desc": "When this Skill is Discarded from the leftmost Slot, gain 2 [Breath] and 3 [SipOfAlcoholAlly] (once per turn)\nIf this unit's Speed is faster than the target's by 2 or more, Coin Power +1\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n<style=\"highlight\">[WhenUse] Final Power +1 for every 4 ([Breath] Potency on self + [Burst] Potency on target) (max 3)</style>\n[WhenUse] Gain +1 [Breath] Count",
+          "name": "Tiền Toàn Trảm [前旋斬]",
+          "desc": "Khi Kĩ năng này bị loại bỏ khỏi Ô ngoài cùng bên trái, nhận 2 Cường độ [Breath] và 3 [SipOfAlcoholAlly] (1 lần mỗi lượt)\nNếu Tốc độ của đơn vị này cao hơn mục tiêu từ 2 trở lên, Sức mạnh Đồng xu +1\n\n[WhenUse] [Discard] Kĩ năng còn lại trong cùng Ô Kĩ năng\n<style=\"highlight\">[WhenUse] Sức mạnh Cuối cùng +1 cho mỗi 4 (Cường độ [Breath] của bản thân + Cường độ [Burst] của mục tiêu) (tối đa 3)</style>\n[WhenUse] Nhận +1 Số lượng [Breath]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict <style=\"highlight\">+2</style> [Burst] Count"
+                  "desc": "[OnSucceedAttack] Gây <style=\"highlight\">+2</style> Số lượng [Burst]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnStartCoin] Deal +([Breath] Potency on self x [Breath] Count on self)% damage (max <style=\"highlight\">20%</style>)"
+                  "desc": "[OnStartCoin] Gây +(Cường độ [Breath] của bản thân x Số lượng [Breath] của bản thân)% sát thương (tối đa <style=\"highlight\">20%</style>)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Gain 2 [Breath]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nhận 2 Cường độ [Breath]<style=\"highlight\"></style>"
                 }
               ]
             }
@@ -3648,30 +3648,30 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Drunklaim [取]",
-          "desc": "When this Skill is Discarded from the leftmost Slot, gain 4 [SipOfAlcoholAlly]; and gain 1 [Agility] next turn (once per turn)\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n[WhenUse] Gain 2 [Breath]",
+          "name": "Thủ [取]",
+          "desc": "Khi Kĩ năng này bị loại bỏ khỏi Ô ngoài cùng bên trái, nhận 4 [SipOfAlcoholAlly] và 1 [Agility] vào lượt sau (1 lần mỗi lượt)\n\n[WhenUse] [Discard] Kĩ năng còn lại trong cùng Ô Kĩ năng\n[WhenUse] Nhận 2 Cường độ [Breath]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +1 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Gây +1 Số lượng [Burst]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain 1 [Breath]"
+                  "desc": "[OnSucceedAttack] Nhận 1 Cường độ [Breath]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Burst]"
+                  "desc": "[OnSucceedAttack] Gây 1 [Burst]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] At 4+ [SipOfAlcoholAlly], Reuse this Coin (once per Skill)"
+                  "desc": "[OnSucceedAttack] Nếu có từ 4 [SipOfAlcoholAlly] trở lên, Tái sử dụng Đồng xu này (1 lần mỗi Kĩ năng)"
                 }
               ]
             }
@@ -3679,30 +3679,30 @@
         },
         {
           "level": 2,
-          "name": "Drunklaim [取]",
-          "desc": "When this Skill is Discarded from the leftmost Slot, gain 4 [SipOfAlcoholAlly]; and gain 1 [Agility] next turn (once per turn)\n<style=\"highlight\">If this unit's Speed is higher than the target's, Clash Power +(Speed difference) (max 4)</style>\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n[WhenUse] Gain 2 [Breath]",
+          "name": "Thủ [取]",
+          "desc": "Khi Kĩ năng này bị loại bỏ khỏi Ô ngoài cùng bên trái, nhận 4 [SipOfAlcoholAlly] và 1 [Agility] vào lượt sau (1 lần mỗi lượt)\n<style=\"highlight\">Nếu Tốc độ của đơn vị này cao hơn mục tiêu, Sức mạnh Đối kháng +(chênh lệch Tốc độ) (tối đa 4)</style>\n\n[WhenUse] [Discard] Kĩ năng còn lại trong cùng Ô Kĩ năng\n[WhenUse] Nhận 2 Cường độ [Breath]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +1 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Gây +1 Số lượng [Burst]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain <style=\"highlight\">2</style> [Breath]"
+                  "desc": "[OnSucceedAttack] Nhận <style=\"highlight\">2</style> Cường độ [Breath]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Burst]"
+                  "desc": "[OnSucceedAttack] Gây 1 [Burst]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] At 4+ [SipOfAlcoholAlly], Reuse this Coin (once per Skill)"
+                  "desc": "[OnSucceedAttack] Nếu có từ 4 [SipOfAlcoholAlly] trở lên, Tái sử dụng Đồng xu này (1 lần mỗi Kĩ năng)"
                 }
               ]
             }
@@ -3710,30 +3710,30 @@
         },
         {
           "level": 4,
-          "name": "Drunklaim [取]",
-          "desc": "When this Skill is Discarded from the leftmost Slot, gain 4 [SipOfAlcoholAlly]; and gain 1 [Agility] next turn (once per turn)\nIf this unit's Speed is higher than the target's, Clash Power +(Speed difference) (max 4)\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n<style=\"highlight\">[WhenUse] At 6+ ([Breath] Potency on self + [Burst] Potency on target), Coin Power +1</style>\n[WhenUse] Gain 2 [Breath]",
+          "name": "Thủ [取]",
+          "desc": "Khi Kĩ năng này bị loại bỏ khỏi Ô ngoài cùng bên trái, nhận 4 [SipOfAlcoholAlly] và 1 [Agility] vào lượt sau (1 lần mỗi lượt)\nNếu Tốc độ của đơn vị này cao hơn mục tiêu, Sức mạnh Đối kháng +(chênh lệch Tốc độ) (tối đa 4)\n\n[WhenUse] [Discard] Kĩ năng còn lại trong cùng Ô Kĩ năng\n<style=\"highlight\">[WhenUse] Nếu tổng (Cường độ [Breath] của bản thân + Cường độ [Burst] của mục tiêu) từ 6 trở lên, Sức mạnh Đồng xu +1</style>\n[WhenUse] Nhận 2 Cường độ [Breath]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict <style=\"highlight\">+2</style> [Burst] Count"
+                  "desc": "[OnSucceedAttack] Gây <style=\"highlight\">+2</style> Số lượng [Burst]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Gain 2 [Breath]<style=\"highlight\"></style>"
+                  "desc": "[OnSucceedAttack] Nhận 2 Cường độ [Breath]<style=\"highlight\"></style>"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Burst]"
+                  "desc": "[OnSucceedAttack] Gây 1 [Burst]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] At 4+ [SipOfAlcoholAlly], Reuse this Coin (once per Skill)"
+                  "desc": "[OnSucceedAttack] Nếu có từ 4 [SipOfAlcoholAlly] trở lên, Tái sử dụng Đồng xu này (1 lần mỗi Kĩ năng)"
                 }
               ]
             }
@@ -3746,36 +3746,36 @@
       "levelList": [
         {
           "level": 3,
-          "name": "True Decapitation Deathblow [眞鎭終斬]",
-          "desc": "When this Skill is Discarded from the leftmost Slot, gain 2 [ResultEnhancement] and 6 [SipOfAlcoholAlly] (once per turn)\nIf this unit's Speed is higher than the target's by 2 or more, Coin Power +1\n\n[TurnStartBattle] If no Skill Slot has \"Plastered Sleep, Unrestrained Ripples\" and this unit has both [Hoegwangbanjo] and [DrunkAwakeningAlly], replace this Skill with \"Plastered Sleep, Unrestrained Ripples\" (once per turn; prioritizes the Skill on the leftmost Slot's bottom row on the Dashboard)\n[BeforeUse] If this unit has [DrunkAwakeningAlly], use \"Ultimate True Decapitation Deathblow\" instead (once per turn)\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n[WhenUse] At 6+ ([Breath] Potency on self + [Burst] Potency on target), Coin Power +1\n[WhenUse] If this unit has [SamjaeGeombeop], Final Power +1 and convert all Coins into [SuperCoin]s\n[WhenUse] Gain 3 [Breath]",
+          "name": "Chân Trấn Chung Trảm [眞鎭終斬]",
+          "desc": "Khi Kĩ năng này bị loại bỏ khỏi Ô ngoài cùng bên trái, nhận 2 [ResultEnhancement] và 6 [SipOfAlcoholAlly] (1 lần mỗi lượt)\nNếu Tốc độ của đơn vị này cao hơn mục tiêu từ 2 trở lên, Sức mạnh Đồng xu +1\n\n[TurnStartBattle] Nếu không có Ô Kĩ năng nào chứa \"Túy Thụy Lãng Lãng\" và đơn vị này có cả [Hoegwangbanjo] lẫn [DrunkAwakeningAlly], thay thế Kĩ năng này bằng \"Túy Thụy Lãng Lãng\" (1 lần mỗi lượt; ưu tiên Kĩ năng ở hàng dưới của Ô ngoài cùng bên trái trên bảng điều khiển)\n[BeforeUse] Nếu đơn vị này có [DrunkAwakeningAlly], sử dụng \"Chân - Chân Trấn Chung Trảm\" thay thế (1 lần mỗi lượt)\n\n[WhenUse] [Discard] Kĩ năng còn lại trong cùng Ô Kĩ năng\n[WhenUse] Nếu tổng (Cường độ [Breath] của bản thân + Cường độ [Burst] của mục tiêu) từ 6 trở lên, Sức mạnh Đồng xu +1\n[WhenUse] Nếu đơn vị này có [SamjaeGeombeop], Sức mạnh Cuối cùng +1 và chuyển đổi tất cả Đồng xu thành [SuperCoin]\n[WhenUse] Nhận 3 Cường độ [Breath]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +1 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Gây +1 Số lượng [Burst]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +1 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Gây +1 Số lượng [Burst]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "Deal +30% damage"
+                  "desc": "Gây +30% sát thương"
                 },
                 {
-                  "desc": "[OnStartCoin] Deal +([Breath] Potency on self x [Breath] Count on self)% damage (max 60%)"
+                  "desc": "[OnStartCoin] Gây +(Cường độ [Breath] của bản thân x Số lượng [Breath] của bản thân)% sát thương (tối đa 60%)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Gain 2 [Breath]"
+                  "desc": "[OnSucceedAttack] Nhận 2 Cường độ [Breath]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pride damage equal to 10% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] Gây sát thương Ngạo mạn bằng 10% sát thương cuối cùng của Đồng xu này"
                 }
               ]
             }
@@ -3783,36 +3783,36 @@
         },
         {
           "level": 4,
-          "name": "True Decapitation Deathblow [眞鎭終斬]",
-          "desc": "When this Skill is Discarded from the leftmost Slot, gain 2 [ResultEnhancement] and 6 [SipOfAlcoholAlly] (once per turn)\nIf this unit's Speed is higher than the target's by 2 or more, Coin Power +1\n\n[TurnStartBattle] If no Skill Slot has \"Plastered Sleep, Unrestrained Ripples\" and this unit has both [Hoegwangbanjo] and [DrunkAwakeningAlly], replace this Skill with \"Plastered Sleep, Unrestrained Ripples\" (once per turn; prioritizes the Skill on the leftmost Slot's bottom row on the Dashboard)\n[BeforeUse] If this unit has [DrunkAwakeningAlly], use \"Ultimate True Decapitation Deathblow\" instead (once per turn)\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n<style=\"highlight\">[WhenUse] Coin Power +1 for every 6 ([Breath] Potency on self + [Burst] Potency on target) (max 2)</style>\n[WhenUse] If this unit has [SamjaeGeombeop], Final Power +1 and convert all Coins into [SuperCoin]s\n[WhenUse] Gain 3 [Breath]",
+          "name": "Chân Trấn Chung Trảm [眞鎭終斬]",
+          "desc": "Khi Kĩ năng này bị loại bỏ khỏi Ô ngoài cùng bên trái, nhận 2 [ResultEnhancement] và 6 [SipOfAlcoholAlly] (1 lần mỗi lượt)\nNếu Tốc độ của đơn vị này cao hơn mục tiêu từ 2 trở lên, Sức mạnh Đồng xu +1\n\n[TurnStartBattle] Nếu không có Ô Kĩ năng nào chứa \"Túy Thụy Lãng Lãng\" và đơn vị này có cả [Hoegwangbanjo] lẫn [DrunkAwakeningAlly], thay thế Kĩ năng này bằng \"Túy Thụy Lãng Lãng\" (1 lần mỗi lượt; ưu tiên Kĩ năng ở hàng dưới của Ô ngoài cùng bên trái trên bảng điều khiển)\n[BeforeUse] Nếu đơn vị này có [DrunkAwakeningAlly], sử dụng \"Chân - Chân Trấn Chung Trảm\" thay thế (1 lần mỗi lượt)\n\n[WhenUse] [Discard] Kĩ năng còn lại trong cùng Ô Kĩ năng\n<style=\"highlight\">[WhenUse] Sức mạnh Đồng xu +1 cho mỗi 6 (Cường độ [Breath] của bản thân + Cường độ [Burst] của mục tiêu) (tối đa 2)</style>\n[WhenUse] Nếu đơn vị này có [SamjaeGeombeop], Sức mạnh Cuối cùng +1 và chuyển đổi tất cả Đồng xu thành [SuperCoin]\n[WhenUse] Nhận 3 Cường độ [Breath]",
           "coinlist": [
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict <style=\"highlight\">+2</style> [Burst] Count"
+                  "desc": "[OnSucceedAttack] Gây <style=\"highlight\">+2</style> Số lượng [Burst]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] Inflict +1 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Gây +1 Số lượng [Burst]"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "Deal +<style=\"highlight\">40</style>% damage"
+                  "desc": "Gây +<style=\"highlight\">40</style>% sát thương"
                 },
                 {
-                  "desc": "[OnStartCoin] Deal +([Breath] Potency on self x [Breath] Count on self)% damage (max <style=\"highlight\">100%</style>)"
+                  "desc": "[OnStartCoin] Gây +(Cường độ [Breath] của bản thân x Số lượng [Breath] của bản thân)% sát thương (tối đa <style=\"highlight\">100%</style>)"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Gain 2 [Breath]"
+                  "desc": "[OnSucceedAttack] Nhận 2 Cường độ [Breath]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pride damage equal to <style=\"highlight\">20</style>% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] Gây sát thương Ngạo mạn bằng <style=\"highlight\">20</style>% sát thương cuối cùng của Đồng xu này"
                 }
               ]
             }
@@ -3825,16 +3825,16 @@
       "levelList": [
         {
           "level": 1,
-          "name": "Drunken Shadowwalking [醉影步]",
-          "desc": "[StartBattle] [Discard] the other Skill in the same Skill Slot\n\n[OnSucceedEvade] Gain 1 [Agility] next turn (once per turn)\n\n[OnBattleEnd] Consume [SamjaeGeombeop] to heal 8 SP (once per turn)\n- If this unit was already at max SP when healing SP due to this effect, gain 1 [SlashResultUp] next turn",
+          "name": "Túy Ảnh Bộ [醉影步]",
+          "desc": "[StartBattle] [Discard] Kĩ năng còn lại trong cùng Ô Kĩ năng\n\n[OnSucceedEvade] Nhận 1 [Agility] vào lượt sau (1 lần mỗi lượt)\n\n[OnBattleEnd] Tiêu hao [SamjaeGeombeop] để hồi 8 Tinh thần (1 lần mỗi lượt)\n- Nếu đơn vị này vốn đã đạt Tinh thần tối đa khi hồi Tinh thần do hiệu ứng này, nhận 1 [SlashResultUp] vào lượt sau",
           "coinlist": [
             {}
           ]
         },
         {
           "level": 4,
-          "name": "Drunken Shadowwalking [醉影步]",
-          "desc": "<style=\"highlight\">If this unit's Speed is faster than the attacker's by 2 or more, Coin Power +1</style>\n[StartBattle] [Discard] the other Skill in the same Skill Slot\n\n[OnSucceedEvade] Gain 1 [Agility] next turn (once per turn)\n\n[OnBattleEnd] Consume [SamjaeGeombeop] to heal 8 SP (once per turn)\n- If this unit was already at max SP when healing SP due to this effect, gain 1 [SlashResultUp] next turn",
+          "name": "Túy Ảnh Bộ [醉影步]",
+          "desc": "<style=\"highlight\">Nếu Tốc độ của đơn vị này cao hơn kẻ tấn công từ 2 trở lên, Sức mạnh Đồng xu +1</style>\n[StartBattle] [Discard] Kĩ năng còn lại trong cùng Ô Kĩ năng\n\n[OnSucceedEvade] Nhận 1 [Agility] vào lượt sau (1 lần mỗi lượt)\n\n[OnBattleEnd] Tiêu hao [SamjaeGeombeop] để hồi 8 Tinh thần (1 lần mỗi lượt)\n- Nếu đơn vị này vốn đã đạt Tinh thần tối đa khi hồi Tinh thần do hiệu ứng này, nhận 1 [SlashResultUp] vào lượt sau",
           "coinlist": [
             {}
           ]
@@ -3846,8 +3846,8 @@
       "levelList": [
         {
           "level": 3,
-          "name": "Ultimate True Decapitation Deathblow [眞-眞鎭終斬]",
-          "desc": "External effects cannot trigger this Skill to be Reused\n\n[WhenUse] Final Power +1 for every 6 ([Breath] Potency on self + [Burst] Potency on all targets of this attack) (max 2)\n[WhenUse] Deal +50% damage to the main target for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts)\n[WhenUse] Gain 4 [Breath]\n\n[EndSkill] Consume all [Agility], [SamjaeGeombeop], and [DrunkAwakeningAlly]\n[EndSkill] Gain [Hoegwangbanjo] (once per Encounter)",
+          "name": "Chân - Chân Trấn Chung Trảm [眞-眞鎭終斬]",
+          "desc": "Các hiệu ứng bên ngoài không thể khiến Kĩ năng này được Tái sử dụng\n\n[WhenUse] Sức mạnh Cuối cùng +1 cho mỗi 6 (Cường độ [Breath] của bản thân + Cường độ [Burst] trên tất cả mục tiêu của đòn tấn công này) (tối đa 2)\n[WhenUse] Gây +50% sát thương cho mục tiêu chính cho mỗi Trọng lượng Tấn công vượt quá số mục tiêu thực tế (trong Trận chiến Tập trung, tính theo Phần)\n[WhenUse] Nhận 4 Cường độ [Breath]\n\n[EndSkill] Tiêu hao toàn bộ [Agility], [SamjaeGeombeop] và [DrunkAwakeningAlly]\n[EndSkill] Nhận [Hoegwangbanjo] (1 lần mỗi màn chơi)",
           "coinlist": [
             {
               "coindescs": [
@@ -3855,14 +3855,14 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnStartCoin] If this unit has:\n- [Agility]: Deal +([Agility] on self x 20)% damage to the main target (max 60%)\n- [SamjaeGeombeop]: This Coin gains Final Power +3\n- [DrunkAwakeningAlly]: +0.3 to the main target's Slash Resist. until Attack End",
-                  "summary": "[OnStartCoin] If this unit has [Agility], [SamjaeGeombeop], and [DrunkAwakeningAlly], deal more damage, gain Final Power, and weaken the main target against Slash, respectively"
+                  "desc": "[OnStartCoin] Nếu đơn vị này có:\n- [Agility]: Gây +([Agility] của bản thân x 20)% sát thương cho mục tiêu chính (tối đa 60%)\n- [SamjaeGeombeop]: Đồng xu này nhận Sức mạnh Cuối cùng +3\n- [DrunkAwakeningAlly]: Kháng Trảm kích của mục tiêu chính +0.3 cho đến khi kết thúc Tấn công",
+                  "summary": "[OnStartCoin] Nếu đơn vị này có [Agility], [SamjaeGeombeop] và [DrunkAwakeningAlly], lần lượt gây thêm sát thương, nhận Sức mạnh Cuối cùng và làm mục tiêu chính yếu hơn trước Trảm kích"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 5 [Burst] and +3 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Gây 5 [Burst] và +3 Số lượng [Burst]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pride damage equal to 10% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] Gây sát thương Ngạo mạn bằng 10% sát thương cuối cùng của Đồng xu này"
                 }
               ]
             }
@@ -3870,8 +3870,8 @@
         },
         {
           "level": 4,
-          "name": "Ultimate True Decapitation Deathblow [眞-眞鎭終斬]",
-          "desc": "External effects cannot trigger this Skill to be Reused\n\n[WhenUse] Final Power +1 for every 6 ([Breath] Potency on self + [Burst] Potency on all targets of this attack) (max <style=\"highlight\">4</style>)\n[WhenUse] Deal +50% damage to the main target for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts)\n[WhenUse] Gain 4 [Breath]\n\n[EndSkill] Consume all [Agility], [SamjaeGeombeop], and [DrunkAwakeningAlly]\n[EndSkill] Gain [Hoegwangbanjo] (once per Encounter)",
+          "name": "Chân - Chân Trấn Chung Trảm [眞-眞鎭終斬]",
+          "desc": "Các hiệu ứng bên ngoài không thể khiến Kĩ năng này được Tái sử dụng\n\n[WhenUse] Sức mạnh Cuối cùng +1 cho mỗi 6 (Cường độ [Breath] của bản thân + Cường độ [Burst] trên tất cả mục tiêu của đòn tấn công này) (tối đa <style=\"highlight\">4</style>)\n[WhenUse] Gây +50% sát thương cho mục tiêu chính cho mỗi Trọng lượng Tấn công vượt quá số mục tiêu thực tế (trong Trận chiến Tập trung, tính theo Phần)\n[WhenUse] Nhận 4 Cường độ [Breath]\n\n[EndSkill] Tiêu hao toàn bộ [Agility], [SamjaeGeombeop] và [DrunkAwakeningAlly]\n[EndSkill] Nhận [Hoegwangbanjo] (1 lần mỗi màn chơi)",
           "coinlist": [
             {
               "coindescs": [
@@ -3879,14 +3879,14 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnStartCoin] If this unit has:\n- [Agility]: Deal +([Agility] on self x <style=\"highlight\">30</style>)% damage to the main target (max 60%)\n- [SamjaeGeombeop]: This Coin gains Final Power +<style=\"highlight\">4</style>\n- [DrunkAwakeningAlly]: +<style=\"highlight\">0.5</style> to the main target's Slash Resist. until Attack End",
-                  "summary": "[OnStartCoin] If this unit has [Agility], [SamjaeGeombeop], and [DrunkAwakeningAlly], deal more damage, gain Final Power, and weaken the main target against Slash, respectively"
+                  "desc": "[OnStartCoin] Nếu đơn vị này có:\n- [Agility]: Gây +([Agility] của bản thân x <style=\"highlight\">30</style>)% sát thương cho mục tiêu chính (tối đa 60%)\n- [SamjaeGeombeop]: Đồng xu này nhận Sức mạnh Cuối cùng +<style=\"highlight\">4</style>\n- [DrunkAwakeningAlly]: Kháng Trảm kích của mục tiêu chính +<style=\"highlight\">0.5</style> cho đến khi kết thúc Tấn công",
+                  "summary": "[OnStartCoin] Nếu đơn vị này có [Agility], [SamjaeGeombeop] và [DrunkAwakeningAlly], lần lượt gây thêm sát thương, nhận Sức mạnh Cuối cùng và làm mục tiêu chính yếu hơn trước Trảm kích"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 5 [Burst] and +3 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Gây 5 [Burst] và +3 Số lượng [Burst]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pride damage equal to <style=\"highlight\">20</style>% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] Gây sát thương Ngạo mạn bằng <style=\"highlight\">20</style>% sát thương cuối cùng của Đồng xu này"
                 }
               ]
             }
@@ -3899,9 +3899,9 @@
       "levelList": [
         {
           "level": 3,
-          "name": "Plastered Sleep, Unrestrained Ripples [醉睡浪浪]",
-          "desc": "This Skill cannot be affected by [Discard]\n\n[BeforeUse] If this unit does not have [DrunkAwakeningAlly], replace this Skill with \"True Decapitation Deathblow\"\n\n[WhenUse] Clash Power +(# of types of negative effects on the main target / 2) (max 2)\n[WhenUse] Coin Power +1 for every 6 ([Breath] Potency on self + [Burst] Potency on all targets of this attack) (max 3)\n[WhenUse] Deal +20% damage to the main target for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts)\n[WhenUse] Gain 6 [Breath]\n[WhenUse] Gain 1 [Agility] next turn\n\n[EndSkill] Consume all [Hoegwangbanjo] and [DrunkAwakeningAlly]",
-          "flavor": "The Drunken Palm's secret art and crowning technique. Only two souls in the City are said to have inherited it.",
+          "name": "Túy Thụy Lãng Lãng [醉睡浪浪]",
+          "desc": "Kĩ năng này không thể bị ảnh hưởng bởi [Discard]\n\n[BeforeUse] Nếu đơn vị này không có [DrunkAwakeningAlly], thay thế Kĩ năng này bằng \"Chân Trấn Chung Trảm\"\n\n[WhenUse] Sức mạnh Đối kháng +(số loại hiệu ứng bất lợi trên mục tiêu chính / 2) (tối đa 2)\n[WhenUse] Sức mạnh Đồng xu +1 cho mỗi 6 (Cường độ [Breath] của bản thân + Cường độ [Burst] trên tất cả mục tiêu của đòn tấn công này) (tối đa 3)\n[WhenUse] Gây +20% sát thương cho mục tiêu chính cho mỗi Trọng lượng Tấn công vượt quá số mục tiêu thực tế (trong Trận chiến Tập trung, tính theo Phần)\n[WhenUse] Nhận 6 Cường độ [Breath]\n[WhenUse] Nhận 1 [Agility] vào lượt sau\n\n[EndSkill] Tiêu hao toàn bộ [Hoegwangbanjo] và [DrunkAwakeningAlly]",
+          "flavor": "Bí kỹ và tuyệt chiêu đỉnh cao của Túy Thủ. Người ta đồn rằng chỉ có hai người trong Thành Phố kế thừa được nó.",
           "coinlist": [
             {
               "coindescs": [
@@ -3909,7 +3909,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict +3 [Burst] Count"
+                  "desc": "[OnSucceedAttack] Gây +3 Số lượng [Burst]"
                 }
               ]
             },
@@ -3919,7 +3919,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 5 [Burst]"
+                  "desc": "[OnSucceedAttack] Gây 5 [Burst]"
                 }
               ]
             },
@@ -3929,13 +3929,13 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnStartCoin]\n- Deal +40% damage to the main target\n- This Coin gains Final Power +3\n- +0.3 to the main target's Slash Resist. until Attack End"
+                  "desc": "[OnStartCoin]\n- Gây +40% sát thương cho mục tiêu chính\n- Đồng xu này nhận Sức mạnh Cuối cùng +3\n- Kháng Trảm kích của mục tiêu chính +0.3 cho đến khi kết thúc Tấn công"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pride damage equal to 10% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] Gây sát thương Ngạo mạn bằng 10% sát thương cuối cùng của Đồng xu này"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Vulnerable] next turn"
+                  "desc": "[OnSucceedAttack] Gây 1 [Vulnerable] vào lượt sau"
                 }
               ]
             }
@@ -3943,9 +3943,9 @@
         },
         {
           "level": 4,
-          "name": "Plastered Sleep, Unrestrained Ripples [醉睡浪浪]",
-          "desc": "This Skill cannot be affected by [Discard]\n\n[BeforeUse] If this unit does not have [DrunkAwakeningAlly], replace this Skill with \"True Decapitation Deathblow\"\n\n[WhenUse] Clash Power +(<style=\"highlight\"># of types of negative effects on the main target</style>) (max 2)\n[WhenUse] Coin Power +1 for every 6 ([Breath] Potency on self + [Burst] Potency on all targets of this attack) (max <style=\"highlight\">4</style>)\n[WhenUse] Deal +<style=\"highlight\">40%</style> damage to the main target for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts)\n[WhenUse] Gain 6 [Breath]\n[WhenUse] Gain <style=\"highlight\">2</style> [Agility] next turn\n\n[EndSkill] Consume all [Hoegwangbanjo] and [DrunkAwakeningAlly]",
-          "flavor": "The Drunken Palm's secret art and crowning technique. Only two souls in the City are said to have inherited it.",
+          "name": "Túy Thụy Lãng Lãng [醉睡浪浪]",
+          "desc": "Kĩ năng này không thể bị ảnh hưởng bởi [Discard]\n\n[BeforeUse] Nếu đơn vị này không có [DrunkAwakeningAlly], thay thế Kĩ năng này bằng \"Chân Trấn Chung Trảm\"\n\n[WhenUse] Sức mạnh Đối kháng +(<style=\"highlight\">số loại hiệu ứng bất lợi trên mục tiêu chính</style>) (tối đa 2)\n[WhenUse] Sức mạnh Đồng xu +1 cho mỗi 6 (Cường độ [Breath] của bản thân + Cường độ [Burst] trên tất cả mục tiêu của đòn tấn công này) (tối đa <style=\"highlight\">4</style>)\n[WhenUse] Gây +<style=\"highlight\">40%</style> sát thương cho mục tiêu chính cho mỗi Trọng lượng Tấn công vượt quá số mục tiêu thực tế (trong Trận chiến Tập trung, tính theo Phần)\n[WhenUse] Nhận 6 Cường độ [Breath]\n[WhenUse] Nhận <style=\"highlight\">2</style> [Agility] vào lượt sau\n\n[EndSkill] Tiêu hao toàn bộ [Hoegwangbanjo] và [DrunkAwakeningAlly]",
+          "flavor": "Bí kỹ và tuyệt chiêu đỉnh cao của Túy Thủ. Người ta đồn rằng chỉ có hai người trong Thành Phố kế thừa được nó.",
           "coinlist": [
             {
               "coindescs": [
@@ -3953,7 +3953,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict <style=\"highlight\">+4</style> [Burst] Count"
+                  "desc": "[OnSucceedAttack] Gây <style=\"highlight\">+4</style> Số lượng [Burst]"
                 }
               ]
             },
@@ -3963,7 +3963,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 5 [Burst]"
+                  "desc": "[OnSucceedAttack] Gây 5 [Burst]"
                 }
               ]
             },
@@ -3973,13 +3973,13 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[OnStartCoin]\n- Deal +<style=\"highlight\">60%</style> damage to the main target\n- This Coin gains Final Power +<style=\"highlight\">4</style>\n- +<style=\"highlight\">0.5</style> to the main target's Slash Resist. until Attack End"
+                  "desc": "[OnStartCoin]\n- Gây +<style=\"highlight\">60%</style> sát thương cho mục tiêu chính\n- Đồng xu này nhận Sức mạnh Cuối cùng +<style=\"highlight\">4</style>\n- Kháng Trảm kích của mục tiêu chính +<style=\"highlight\">0.5</style> cho đến khi kết thúc Tấn công"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Deal Pride damage equal to <style=\"highlight\">20</style>% of this Coin's final damage"
+                  "desc": "[OnSucceedAttack] Gây sát thương Ngạo mạn bằng <style=\"highlight\">20</style>% sát thương cuối cùng của Đồng xu này"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflict 1 [Vulnerable] next turn"
+                  "desc": "[OnSucceedAttack] Gây 1 [Vulnerable] vào lượt sau"
                 }
               ]
             }
